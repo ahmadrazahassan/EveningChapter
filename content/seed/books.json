@@ -1,0 +1,4744 @@
+[
+  {
+    "id": "book-midnight-library",
+    "slug": "the-midnight-library",
+    "title": "The Midnight Library",
+    "subtitle": null,
+    "authors": [
+      "Matt Haig"
+    ],
+    "narrators": [
+      "Carey Mulligan"
+    ],
+    "isbn13": "9780525559474",
+    "runtimeMinutes": 530,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2020,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780525559474.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780525559474",
+      "https://en.wikipedia.org/wiki/The_Midnight_Library",
+      "https://www.audiobooks.com/audiobook/midnight-library-a-gma-book-club-pick-a-novel/424521"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/midnight-library-a-gma-book-club-pick-a-novel/424521",
+    "audioReleaseDate": "2020-09-29",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 72100,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-circe",
+    "slug": "circe",
+    "title": "Circe",
+    "subtitle": null,
+    "authors": [
+      "Madeline Miller"
+    ],
+    "narrators": [
+      "Perdita Weeks"
+    ],
+    "isbn13": "9780316556347",
+    "runtimeMinutes": 728,
+    "audioPublisher": "Hachette Audio",
+    "releaseYear": 2018,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780316556347.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780316556347",
+      "https://en.wikipedia.org/wiki/Circe_(novel)",
+      "https://www.audiobooks.com/audiobook/circe/361022"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/circe/361022",
+    "audioReleaseDate": "2018-04-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 60340,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-educated",
+    "slug": "educated",
+    "title": "Educated",
+    "subtitle": "A Memoir",
+    "authors": [
+      "Tara Westover"
+    ],
+    "narrators": [
+      "Julia Whelan"
+    ],
+    "isbn13": "9780399590504",
+    "runtimeMinutes": 730,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2018,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9780399590504.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780399590504",
+      "https://en.wikipedia.org/wiki/Educated_(memoir)",
+      "https://www.audiobooks.com/audiobook/educated-a-memoir/324468"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/educated-a-memoir/324468",
+    "audioReleaseDate": "2018-02-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 129584,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-thursday-murder-club",
+    "slug": "the-thursday-murder-club",
+    "title": "The Thursday Murder Club",
+    "subtitle": null,
+    "authors": [
+      "Richard Osman"
+    ],
+    "narrators": [
+      "Lesley Manville"
+    ],
+    "isbn13": "9781984880963",
+    "runtimeMinutes": 746,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2020,
+    "seriesName": "Thursday Murder Club",
+    "seriesNumber": 1,
+    "genres": [
+      "mystery",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781984880963.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9781984880963",
+      "https://en.wikipedia.org/wiki/The_Thursday_Murder_Club",
+      "https://www.audiobooks.com/audiobook/thursday-murder-club-a-novel/422853"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/thursday-murder-club-a-novel/422853",
+    "audioReleaseDate": "2020-09-22",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 10258,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-dune",
+    "slug": "dune",
+    "title": "Dune",
+    "subtitle": null,
+    "authors": [
+      "Frank Herbert"
+    ],
+    "narrators": [
+      "Scott Brick",
+      "Orlagh Cassidy",
+      "Euan Morton",
+      "Simon Vance"
+    ],
+    "isbn13": "9780441172719",
+    "runtimeMinutes": 1262,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 1965,
+    "seriesName": "Dune",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780441172719.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780441172719",
+      "https://en.wikipedia.org/wiki/Dune_(novel)",
+      "https://www.audiobooks.com/audiobook/dune-book-one-in-the-dune-chronicles/191491"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/dune-book-one-in-the-dune-chronicles/191491",
+    "audioReleaseDate": "2007-05-29",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 127449,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-lessons-in-chemistry",
+    "slug": "lessons-in-chemistry",
+    "title": "Lessons in Chemistry",
+    "subtitle": null,
+    "authors": [
+      "Bonnie Garmus"
+    ],
+    "narrators": [
+      "Miranda Raison"
+    ],
+    "isbn13": "9780385547345",
+    "runtimeMinutes": 715,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2022,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9780385547345.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780385547345",
+      "https://en.wikipedia.org/wiki/Lessons_in_Chemistry_(novel)",
+      "https://www.audiobooks.com/audiobook/lessons-in-chemistry-a-novel/533037"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/lessons-in-chemistry-a-novel/533037",
+    "audioReleaseDate": "2022-04-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 39377,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-hobbit",
+    "slug": "the-hobbit",
+    "title": "The Hobbit",
+    "subtitle": null,
+    "authors": [
+      "J.R.R. Tolkien"
+    ],
+    "narrators": [
+      "Andy Serkis"
+    ],
+    "isbn13": "9780547928227",
+    "runtimeMinutes": 625,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 1937,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780547928227.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780547928227",
+      "https://en.wikipedia.org/wiki/The_Hobbit",
+      "https://www.audiobooks.com/audiobook/hobbit/443053"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/hobbit/443053",
+    "audioReleaseDate": "2020-09-21",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 29383,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-harry-potter-1",
+    "slug": "harry-potter-and-the-sorcerers-stone",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "subtitle": null,
+    "authors": [
+      "J.K. Rowling"
+    ],
+    "narrators": [
+      "Jim Dale"
+    ],
+    "isbn13": "9780590353427",
+    "runtimeMinutes": 498,
+    "audioPublisher": "Pottermore Publishing",
+    "releaseYear": 1997,
+    "seriesName": "Harry Potter",
+    "seriesNumber": 1,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780590353427.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780590353427",
+      "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone",
+      "https://www.audiobooks.com/audiobook/harry-potter-and-the-sorcerers-stone/300770"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/harry-potter-and-the-sorcerers-stone/300770",
+    "audioReleaseDate": "2015-11-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 204486,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-lincoln-in-the-bardo",
+    "slug": "lincoln-in-the-bardo",
+    "title": "Lincoln in the Bardo",
+    "subtitle": null,
+    "authors": [
+      "George Saunders"
+    ],
+    "narrators": [
+      "Nick Offerman",
+      "David Sedaris",
+      "George Saunders",
+      "Full cast"
+    ],
+    "isbn13": "9780812995343",
+    "runtimeMinutes": 445,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2017,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9780812995343.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780812995343",
+      "https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo",
+      "https://www.audiobooks.com/audiobook/lincoln-in-the-bardo-a-novel/281735"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/lincoln-in-the-bardo-a-novel/281735",
+    "audioReleaseDate": "2017-02-14",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 10774,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-becoming",
+    "slug": "becoming",
+    "title": "Becoming",
+    "subtitle": null,
+    "authors": [
+      "Michelle Obama"
+    ],
+    "narrators": [
+      "Michelle Obama"
+    ],
+    "isbn13": "9781524763138",
+    "runtimeMinutes": 1143,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2018,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9781524763138.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9781524763138",
+      "https://en.wikipedia.org/wiki/Becoming_(book)",
+      "https://www.audiobooks.com/audiobook/becoming/344625"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/becoming/344625",
+    "audioReleaseDate": "2018-11-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 183958,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-greenlights",
+    "slug": "greenlights",
+    "title": "Greenlights",
+    "subtitle": null,
+    "authors": [
+      "Matthew McConaughey"
+    ],
+    "narrators": [
+      "Matthew McConaughey"
+    ],
+    "isbn13": "9780593139134",
+    "runtimeMinutes": 411,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2020,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir",
+      "comedy"
+    ],
+    "coverPath": "/covers/9780593139134.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780593139134",
+      "https://en.wikipedia.org/wiki/Greenlights",
+      "https://www.audiobooks.com/audiobook/greenlights/427439"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/greenlights/427439",
+    "audioReleaseDate": "2020-10-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 187200,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-atomic-habits",
+    "slug": "atomic-habits",
+    "title": "Atomic Habits",
+    "subtitle": "An Easy and Proven Way to Build Good Habits and Break Bad Ones",
+    "authors": [
+      "James Clear"
+    ],
+    "narrators": [
+      "James Clear"
+    ],
+    "isbn13": "9780735211292",
+    "runtimeMinutes": 335,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2018,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9780735211292.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780735211292",
+      "https://jamesclear.com/atomic-habits",
+      "https://www.audiobooks.com/audiobook/atomic-habits-workbook-official-companion-to-the-1-worldwide-bestseller/935884"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/atomic-habits-workbook-official-companion-to-the-1-worldwide-bestseller/935884",
+    "audioReleaseDate": "2018-10-16",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 149808,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-where-the-crawdads-sing",
+    "slug": "where-the-crawdads-sing",
+    "title": "Where the Crawdads Sing",
+    "subtitle": null,
+    "authors": [
+      "Delia Owens"
+    ],
+    "narrators": [
+      "Cassandra Campbell"
+    ],
+    "isbn13": "9780735219090",
+    "runtimeMinutes": 732,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2018,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery",
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780735219090.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780735219090",
+      "https://en.wikipedia.org/wiki/Where_the_Crawdads_Sing",
+      "https://www.audiobooks.com/audiobook/where-the-crawdads-sing-reeses-book-club/347112"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/where-the-crawdads-sing-reeses-book-club/347112",
+    "audioReleaseDate": "2018-08-14",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 298079,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-demon-copperhead",
+    "slug": "demon-copperhead",
+    "title": "Demon Copperhead",
+    "subtitle": null,
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Charlie Thurston"
+    ],
+    "isbn13": "9780063251922",
+    "runtimeMinutes": 1263,
+    "audioPublisher": "HarperAudio",
+    "releaseYear": 2022,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780063251922.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780063251922",
+      "https://www.pulitzer.org/prize-winners-by-year/2023",
+      "https://www.audiobooks.com/audiobook/demon-copperhead-a-novel/567334"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/demon-copperhead-a-novel/567334",
+    "audioReleaseDate": "2022-10-18",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 37149,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-sapiens",
+    "slug": "sapiens",
+    "title": "Sapiens",
+    "subtitle": "A Brief History of Humankind",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "narrators": [
+      "Derek Perkins"
+    ],
+    "isbn13": "9780062316097",
+    "runtimeMinutes": 918,
+    "audioPublisher": "HarperAudio",
+    "releaseYear": 2011,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history"
+    ],
+    "coverPath": "/covers/9780062316097.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780062316097",
+      "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind",
+      "https://www.audiobooks.com/audiobook/sapiens-a-brief-history-of-humankind/300313"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/sapiens-a-brief-history-of-humankind/300313",
+    "audioReleaseDate": "2017-08-15",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 57701,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-world-war-z",
+    "slug": "world-war-z",
+    "title": "World War Z",
+    "subtitle": "An Oral History of the Zombie War",
+    "authors": [
+      "Max Brooks"
+    ],
+    "narrators": [
+      "Max Brooks",
+      "Alan Alda",
+      "Mark Hamill",
+      "Full cast"
+    ],
+    "isbn13": "9780307346612",
+    "runtimeMinutes": 725,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2006,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780307346612.jpg",
+    "coverSource": "open_library",
+    "coverCredit": "Cover via Open Library",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://openlibrary.org/isbn/9780307346612",
+      "https://en.wikipedia.org/wiki/World_War_Z",
+      "https://www.audiobooks.com/audiobook/world-war-z-the-complete-edition-an-oral-history-of-the-zombie-war/175384"
+    ],
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/world-war-z-the-complete-edition-an-oral-history-of-the-zombie-war/175384"
+  },
+  {
+    "id": "book-the-silent-patient",
+    "slug": "the-silent-patient",
+    "title": "The Silent Patient",
+    "subtitle": null,
+    "authors": [
+      "Alex Michaelides"
+    ],
+    "narrators": [
+      "Jack Hawkins",
+      "Louise Brealey"
+    ],
+    "isbn13": "9781250301703",
+    "runtimeMinutes": 513,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2019,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781250301703.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/silent-patient/345623",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/1250317533",
+      "https://openlibrary.org/works/OL19096402W",
+      "https://www.audiobooks.com/audiobook/silent-patient/345623"
+    ],
+    "audioReleaseDate": "2019-02-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 91177,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-gone-girl",
+    "slug": "gone-girl",
+    "title": "Gone Girl",
+    "subtitle": null,
+    "authors": [
+      "Gillian Flynn"
+    ],
+    "narrators": [
+      "Julia Whelan",
+      "Kirby Heyborne"
+    ],
+    "isbn13": "9781594136054",
+    "runtimeMinutes": 1197,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2012,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781594136054.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/gone-girl-a-novel/129284",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0085XRNWM",
+      "https://openlibrary.org/works/OL16239762W",
+      "https://www.audiobooks.com/audiobook/gone-girl-a-novel/129284"
+    ],
+    "audioReleaseDate": "2012-06-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 60157,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-housemaid",
+    "slug": "the-housemaid",
+    "title": "The Housemaid",
+    "subtitle": null,
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Lauryn Allman"
+    ],
+    "isbn13": "9781538777930",
+    "runtimeMinutes": 586,
+    "audioPublisher": "Bookouture",
+    "releaseYear": 2022,
+    "seriesName": "The Housemaid",
+    "seriesNumber": 1,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781538777930.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/housemaid-an-absolutely-addictive-psychological-thriller-with-a-jaw-dropping-twist/936938",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B09XRH26TS",
+      "https://openlibrary.org/works/OL27729743W",
+      "https://www.audiobooks.com/audiobook/housemaid-an-absolutely-addictive-psychological-thriller-with-a-jaw-dropping-twist/936938"
+    ],
+    "audioReleaseDate": "2022-04-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 46087,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-and-then-there-were-none",
+    "slug": "and-then-there-were-none",
+    "title": "And Then There Were None",
+    "subtitle": null,
+    "authors": [
+      "Agatha Christie"
+    ],
+    "narrators": [
+      "Dan Stevens"
+    ],
+    "isbn13": "9780671706081",
+    "runtimeMinutes": 361,
+    "audioPublisher": "HarperAudio",
+    "releaseYear": 1939,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780671706081.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/and-then-there-were-none/196629",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B00ENI4SS0",
+      "https://openlibrary.org/works/OL471565W",
+      "https://www.audiobooks.com/audiobook/and-then-there-were-none/196629"
+    ],
+    "audioReleaseDate": "2013-09-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 21258,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-god-of-the-woods",
+    "slug": "the-god-of-the-woods",
+    "title": "The God of the Woods",
+    "subtitle": null,
+    "authors": [
+      "Liz Moore"
+    ],
+    "narrators": [
+      "Saskia Maarleveld"
+    ],
+    "isbn13": "9780008663810",
+    "runtimeMinutes": 875,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery",
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780008663810.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/god-of-the-woods-a-novel/719261",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CLGLVBMH",
+      "https://openlibrary.org/works/OL37827517W",
+      "https://www.audiobooks.com/audiobook/god-of-the-woods-a-novel/719261"
+    ],
+    "audioReleaseDate": "2024-07-02",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 17073,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-not-quite-dead-yet",
+    "slug": "not-quite-dead-yet",
+    "title": "Not Quite Dead Yet",
+    "subtitle": null,
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Alex McKenna"
+    ],
+    "isbn13": "9780241753699",
+    "runtimeMinutes": 866,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780241753699.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/not-quite-dead-yet-a-gma-book-club-pick-a-novel/822603",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DK49P4NQ",
+      "https://openlibrary.org/works/OL42429981W",
+      "https://www.audiobooks.com/audiobook/not-quite-dead-yet-a-gma-book-club-pick-a-novel/822603"
+    ],
+    "audioReleaseDate": "2025-07-22",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 2062,
+      "narration": 3.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-never-flinch",
+    "slug": "never-flinch",
+    "title": "Never Flinch",
+    "subtitle": null,
+    "authors": [
+      "Stephen King"
+    ],
+    "narrators": [
+      "Jessie Mueller",
+      "Stephen King"
+    ],
+    "isbn13": "9781668089330",
+    "runtimeMinutes": 884,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2025,
+    "seriesName": "Holly Gibney",
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781668089330.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/never-flinch-a-novel/847215",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DNGJBZJ5",
+      "https://openlibrary.org/works/OL41942876W",
+      "https://www.audiobooks.com/audiobook/never-flinch-a-novel/847215"
+    ],
+    "audioReleaseDate": "2025-05-27",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.1,
+      "count": 4151,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-fourth-wing",
+    "slug": "fourth-wing",
+    "title": "Fourth Wing",
+    "subtitle": null,
+    "authors": [
+      "Rebecca Yarros"
+    ],
+    "narrators": [
+      "Rebecca Soler",
+      "Teddy Hamilton"
+    ],
+    "isbn13": "9781649374080",
+    "runtimeMinutes": 1322,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2023,
+    "seriesName": "The Empyrean",
+    "seriesNumber": 1,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9781649374080.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/fourth-wing/658936",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0BVD25SYT",
+      "https://openlibrary.org/works/OL29226517W",
+      "https://www.audiobooks.com/audiobook/fourth-wing/658936"
+    ],
+    "audioReleaseDate": "2023-05-02",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 58895,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-onyx-storm",
+    "slug": "onyx-storm",
+    "title": "Onyx Storm",
+    "subtitle": null,
+    "authors": [
+      "Rebecca Yarros"
+    ],
+    "narrators": [
+      "Jasmin Walker",
+      "Justis Bolding",
+      "Teddy Hamilton",
+      "Rebecca Soler"
+    ],
+    "isbn13": "9781705085110",
+    "runtimeMinutes": 1432,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2025,
+    "seriesName": "The Empyrean",
+    "seriesNumber": 3,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9781705085110.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/onyx-storm/769185",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CZFKLZ9M",
+      "https://openlibrary.org/works/OL41943074W",
+      "https://www.audiobooks.com/audiobook/onyx-storm/769185"
+    ],
+    "audioReleaseDate": "2025-01-21",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 40696,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-a-court-of-thorns-and-roses",
+    "slug": "a-court-of-thorns-and-roses",
+    "title": "A Court of Thorns and Roses",
+    "subtitle": null,
+    "authors": [
+      "Sarah J. Maas"
+    ],
+    "narrators": [
+      "Jennifer Ikeda"
+    ],
+    "isbn13": "9781664434455",
+    "runtimeMinutes": 967,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2015,
+    "seriesName": "A Court of Thorns and Roses",
+    "seriesNumber": 1,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9781664434455.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/court-of-thorns-and-roses/233475",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B00WRHY15Y",
+      "https://openlibrary.org/works/OL17352669W",
+      "https://www.audiobooks.com/audiobook/court-of-thorns-and-roses/233475"
+    ],
+    "audioReleaseDate": "2015-05-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 80131,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-mistborn-the-final-empire",
+    "slug": "mistborn-the-final-empire",
+    "title": "The Final Empire",
+    "subtitle": null,
+    "authors": [
+      "Brandon Sanderson"
+    ],
+    "narrators": [
+      "Michael Kramer"
+    ],
+    "isbn13": "9780765360960",
+    "runtimeMinutes": 1479,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2006,
+    "seriesName": "Mistborn",
+    "seriesNumber": 1,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780765360960.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/mistborn-the-final-empire/178420",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B002V0QCYU",
+      "https://openlibrary.org/works/OL5738148W",
+      "https://www.audiobooks.com/audiobook/mistborn-the-final-empire/178420"
+    ],
+    "audioReleaseDate": "2008-12-28",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 98868,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-name-of-the-wind",
+    "slug": "the-name-of-the-wind",
+    "title": "The Name of the Wind",
+    "subtitle": null,
+    "authors": [
+      "Patrick Rothfuss"
+    ],
+    "narrators": [
+      "Nick Podehl"
+    ],
+    "isbn13": "9780756405892",
+    "runtimeMinutes": 1675,
+    "audioPublisher": "Brilliance Audio",
+    "releaseYear": 2007,
+    "seriesName": "Kingkiller Chronicle",
+    "seriesNumber": 1,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780756405892.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/name-of-the-wind/156633",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B002UZMLXM",
+      "https://openlibrary.org/works/OL8479867W",
+      "https://www.audiobooks.com/audiobook/name-of-the-wind/156633"
+    ],
+    "audioReleaseDate": "2009-05-15",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 109586,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-wind-and-truth",
+    "slug": "wind-and-truth",
+    "title": "Wind and Truth",
+    "subtitle": null,
+    "authors": [
+      "Brandon Sanderson"
+    ],
+    "narrators": [
+      "Kate Reading",
+      "Michael Kramer"
+    ],
+    "isbn13": "9781399601320",
+    "runtimeMinutes": 3768,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2024,
+    "seriesName": "The Stormlight Archive",
+    "seriesNumber": 5,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9781399601320.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/wind-and-truth-book-five-of-the-stormlight-archive/735821",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CQ3759C3",
+      "https://openlibrary.org/works/OL37577930W",
+      "https://www.audiobooks.com/audiobook/wind-and-truth-book-five-of-the-stormlight-archive/735821"
+    ],
+    "audioReleaseDate": "2024-12-06",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 23130,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-katabasis",
+    "slug": "katabasis",
+    "title": "Katabasis",
+    "subtitle": null,
+    "authors": [
+      "R. F. Kuang"
+    ],
+    "narrators": [
+      "Morag Sims",
+      "Will Watt"
+    ],
+    "isbn13": "9780063442078",
+    "runtimeMinutes": 1114,
+    "audioPublisher": "HarperAudio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780063442078.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/katabasis-a-novel/849686",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DPJH7WXZ",
+      "https://openlibrary.org/works/OL42397860W",
+      "https://www.audiobooks.com/audiobook/katabasis-a-novel/849686"
+    ],
+    "audioReleaseDate": "2025-08-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.2,
+      "count": 2066,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-bury-our-bones-in-the-midnight-soil",
+    "slug": "bury-our-bones-in-the-midnight-soil",
+    "title": "Bury Our Bones in the Midnight Soil",
+    "subtitle": null,
+    "authors": [
+      "V. E. Schwab"
+    ],
+    "narrators": [
+      "Julia Whelan",
+      "Katie Leung",
+      "Marisa Calin"
+    ],
+    "isbn13": "9781035064656",
+    "runtimeMinutes": 1106,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9781035064656.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/bury-our-bones-in-the-midnight-soil/791082",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0D6S3F9DZ",
+      "https://openlibrary.org/works/OL42419161W",
+      "https://www.audiobooks.com/audiobook/bury-our-bones-in-the-midnight-soil/791082"
+    ],
+    "audioReleaseDate": "2025-06-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 4264,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-sunrise-on-the-reaping",
+    "slug": "sunrise-on-the-reaping",
+    "title": "Sunrise on the Reaping",
+    "subtitle": null,
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "narrators": [
+      "Jefferson White"
+    ],
+    "isbn13": "9780702349072",
+    "runtimeMinutes": 768,
+    "audioPublisher": "Scholastic Audio Books",
+    "releaseYear": 2025,
+    "seriesName": "The Hunger Games",
+    "seriesNumber": null,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780702349072.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/sunrise-on-the-reaping-the-hunger-games/789934",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0D6P455PH",
+      "https://openlibrary.org/works/OL43426400W",
+      "https://www.audiobooks.com/audiobook/sunrise-on-the-reaping-the-hunger-games/789934"
+    ],
+    "audioReleaseDate": "2025-03-18",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 43998,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-hunger-games",
+    "slug": "the-hunger-games",
+    "title": "The Hunger Games",
+    "subtitle": null,
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "narrators": [
+      "Tatiana Maslany"
+    ],
+    "isbn13": "9780545114073",
+    "runtimeMinutes": 635,
+    "audioPublisher": "Scholastic Audio Books",
+    "releaseYear": 2008,
+    "seriesName": "The Hunger Games",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780545114073.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/hunger-games-hunger-games-book-one/354708",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B07HHH7L77",
+      "https://openlibrary.org/works/OL5735363W",
+      "https://www.audiobooks.com/audiobook/hunger-games-hunger-games-book-one/354708"
+    ],
+    "audioReleaseDate": "2018-10-30",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 18037,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-red-rising",
+    "slug": "red-rising",
+    "title": "Red Rising",
+    "subtitle": null,
+    "authors": [
+      "Pierce Brown"
+    ],
+    "narrators": [
+      "Tim Gerard Reynolds"
+    ],
+    "isbn13": "9780593871522",
+    "runtimeMinutes": 972,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2014,
+    "seriesName": "Red Rising",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780593871522.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/red-rising/207032",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B00I2VWW5U",
+      "https://openlibrary.org/works/OL17076473W",
+      "https://www.audiobooks.com/audiobook/red-rising/207032"
+    ],
+    "audioReleaseDate": "2014-01-28",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 82717,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-leviathan-wakes",
+    "slug": "leviathan-wakes",
+    "title": "Leviathan Wakes",
+    "subtitle": null,
+    "authors": [
+      "James S. A. Corey"
+    ],
+    "narrators": [
+      "Jefferson Mays"
+    ],
+    "isbn13": "9781549153020",
+    "runtimeMinutes": 1256,
+    "audioPublisher": "Orbit",
+    "releaseYear": 2011,
+    "seriesName": "The Expanse",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9781549153020.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/leviathan-wakes/294786",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B073H9PF2D",
+      "https://openlibrary.org/works/OL16114008W",
+      "https://www.audiobooks.com/audiobook/leviathan-wakes/294786"
+    ],
+    "audioReleaseDate": "2017-06-30",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 34253,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-all-systems-red",
+    "slug": "all-systems-red",
+    "title": "All Systems Red",
+    "subtitle": null,
+    "authors": [
+      "Martha Wells"
+    ],
+    "narrators": [
+      "Kevin R. Free"
+    ],
+    "isbn13": "9780765397539",
+    "runtimeMinutes": 197,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2017,
+    "seriesName": "Murderbot Diaries",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9780765397539.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/all-systems-red/321154",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B076XSGP65",
+      "https://openlibrary.org/works/OL17914663W",
+      "https://www.audiobooks.com/audiobook/all-systems-red/321154"
+    ],
+    "audioReleaseDate": "2017-10-30",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 22902,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-ministry-of-time",
+    "slug": "the-ministry-of-time",
+    "title": "The Ministry of Time",
+    "subtitle": null,
+    "authors": [
+      "Kaliane Bradley"
+    ],
+    "narrators": [
+      "George Weightman",
+      "Katie Leung"
+    ],
+    "isbn13": "9781668045169",
+    "runtimeMinutes": 622,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "science-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781668045169.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/ministry-of-time-a-novel/719110",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CLGTWK9X",
+      "https://openlibrary.org/works/OL37571815W",
+      "https://www.audiobooks.com/audiobook/ministry-of-time-a-novel/719110"
+    ],
+    "audioReleaseDate": "2024-05-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 2331,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-hitchhikers-guide-to-the-galaxy",
+    "slug": "the-hitchhikers-guide-to-the-galaxy",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "subtitle": null,
+    "authors": [
+      "Douglas Adams"
+    ],
+    "narrators": [
+      "Stephen Fry"
+    ],
+    "isbn13": "9781400052936",
+    "runtimeMinutes": 351,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 1979,
+    "seriesName": "Hitchhiker's Guide to the Galaxy",
+    "seriesNumber": 1,
+    "genres": [
+      "science-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781400052936.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/hitchhikers-guide-to-the-galaxy/52728",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B002VA9SWS",
+      "https://openlibrary.org/works/OL2163649W",
+      "https://www.audiobooks.com/audiobook/hitchhikers-guide-to-the-galaxy/52728"
+    ],
+    "audioReleaseDate": "2005-04-28",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 57059,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-atmosphere",
+    "slug": "atmosphere",
+    "title": "Atmosphere",
+    "subtitle": null,
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "narrators": [
+      "Kristen DiMercurio",
+      "Julia Whelan",
+      "Taylor Jenkins Reid"
+    ],
+    "isbn13": "9781529152975",
+    "runtimeMinutes": 592,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9781529152975.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/atmosphere-a-gma-book-club-pick-a-love-story/829436",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DKZXH1J8",
+      "https://openlibrary.org/works/OL42412330W",
+      "https://www.audiobooks.com/audiobook/atmosphere-a-gma-book-club-pick-a-love-story/829436"
+    ],
+    "audioReleaseDate": "2025-06-03",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 25676,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-james",
+    "slug": "james",
+    "title": "James",
+    "subtitle": null,
+    "authors": [
+      "Percival Everett"
+    ],
+    "narrators": [
+      "Dominic Hoffman"
+    ],
+    "isbn13": "9780385550376",
+    "runtimeMinutes": 469,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9780385550376.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/james-a-novel/697211",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CBCY41WF",
+      "https://openlibrary.org/works/OL36506504W",
+      "https://www.audiobooks.com/audiobook/james-a-novel/697211"
+    ],
+    "audioReleaseDate": "2024-03-19",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 20407,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-women",
+    "slug": "the-women",
+    "title": "The Women",
+    "subtitle": null,
+    "authors": [
+      "Kristin Hannah"
+    ],
+    "narrators": [
+      "Julia Whelan",
+      "Kristin Hannah"
+    ],
+    "isbn13": "9781250178633",
+    "runtimeMinutes": 897,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9781250178633.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/women-a-novel/682201",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0C4Q8SZRW",
+      "https://openlibrary.org/works/OL37247638W",
+      "https://www.audiobooks.com/audiobook/women-a-novel/682201"
+    ],
+    "audioReleaseDate": "2024-02-06",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 60930,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-intermezzo",
+    "slug": "intermezzo",
+    "title": "Intermezzo",
+    "subtitle": null,
+    "authors": [
+      "Sally Rooney"
+    ],
+    "narrators": [
+      "Éanna Hardwicke"
+    ],
+    "isbn13": "9780374602642",
+    "runtimeMinutes": 989,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780374602642.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/intermezzo-a-novel/758841",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CW6N3JFJ",
+      "https://openlibrary.org/works/OL37949460W",
+      "https://www.audiobooks.com/audiobook/intermezzo-a-novel/758841"
+    ],
+    "audioReleaseDate": "2024-09-24",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 1835,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-tomorrow-and-tomorrow-and-tomorrow",
+    "slug": "tomorrow-and-tomorrow-and-tomorrow",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "subtitle": null,
+    "authors": [
+      "Gabrielle Zevin"
+    ],
+    "narrators": [
+      "Jennifer Kim",
+      "Julian Cihi"
+    ],
+    "isbn13": "9781784744649",
+    "runtimeMinutes": 832,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2022,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781784744649.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/tomorrow-and-tomorrow-and-tomorrow-a-novel/552835",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B09KD2RJ5H",
+      "https://openlibrary.org/works/OL26004554W",
+      "https://www.audiobooks.com/audiobook/tomorrow-and-tomorrow-and-tomorrow-a-novel/552835"
+    ],
+    "audioReleaseDate": "2022-07-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 17794,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-remarkably-bright-creatures",
+    "slug": "remarkably-bright-creatures",
+    "title": "Remarkably Bright Creatures",
+    "subtitle": null,
+    "authors": [
+      "Shelby Van Pelt"
+    ],
+    "narrators": [
+      "Marin Ireland",
+      "Michael Urie"
+    ],
+    "isbn13": "9781526649676",
+    "runtimeMinutes": 676,
+    "audioPublisher": "Ecco",
+    "releaseYear": 2022,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781526649676.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/remarkably-bright-creatures-a-novel/544610",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B09DTFJ94X",
+      "https://openlibrary.org/works/OL25382083W",
+      "https://www.audiobooks.com/audiobook/remarkably-bright-creatures-a-novel/544610"
+    ],
+    "audioReleaseDate": "2022-05-03",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 72193,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-covenant-of-water",
+    "slug": "the-covenant-of-water",
+    "title": "The Covenant of Water",
+    "subtitle": null,
+    "authors": [
+      "Abraham Verghese"
+    ],
+    "narrators": [
+      "Abraham Verghese"
+    ],
+    "isbn13": "9781804710432",
+    "runtimeMinutes": 1876,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2023,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9781804710432.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/covenant-of-water/658958",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0BVDVR6XT",
+      "https://openlibrary.org/works/OL29192912W",
+      "https://www.audiobooks.com/audiobook/covenant-of-water/658958"
+    ],
+    "audioReleaseDate": "2023-05-02",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 11956,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-seven-husbands-of-evelyn-hugo",
+    "slug": "the-seven-husbands-of-evelyn-hugo",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "subtitle": null,
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "narrators": [
+      "Alma Cuervo",
+      "Julia Whelan",
+      "Robin Miles"
+    ],
+    "isbn13": "9781398515697",
+    "runtimeMinutes": 730,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2017,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781398515697.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/seven-husbands-of-evelyn-hugo-a-novel/280893",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B072359S7K",
+      "https://openlibrary.org/works/OL18203673W",
+      "https://www.audiobooks.com/audiobook/seven-husbands-of-evelyn-hugo-a-novel/280893"
+    ],
+    "audioReleaseDate": "2017-06-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 100042,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-daisy-jones-and-the-six",
+    "slug": "daisy-jones-and-the-six",
+    "title": "Daisy Jones & The Six",
+    "subtitle": null,
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "narrators": [
+      "Jennifer Beals",
+      "Benjamin Bratt",
+      "Judy Greer",
+      "Pablo Schreiber"
+    ],
+    "isbn13": "9781786331502",
+    "runtimeMinutes": 543,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2019,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781786331502.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/daisy-jones-and-the-six-a-novel/343555",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/1984845306",
+      "https://openlibrary.org/works/OL19922194W",
+      "https://www.audiobooks.com/audiobook/daisy-jones-and-the-six-a-novel/343555"
+    ],
+    "audioReleaseDate": "2019-03-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 42668,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-great-big-beautiful-life",
+    "slug": "great-big-beautiful-life",
+    "title": "Great Big Beautiful Life",
+    "subtitle": null,
+    "authors": [
+      "Emily Henry"
+    ],
+    "narrators": [
+      "Julia Whelan"
+    ],
+    "isbn13": "9780593441299",
+    "runtimeMinutes": 722,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9780593441299.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/great-big-beautiful-life-reeses-book-club/815494",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DGHNSTR6",
+      "https://openlibrary.org/works/OL42394587W",
+      "https://www.audiobooks.com/audiobook/great-big-beautiful-life-reeses-book-club/815494"
+    ],
+    "audioReleaseDate": "2025-04-22",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 16814,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-wedding-people",
+    "slug": "the-wedding-people",
+    "title": "The Wedding People",
+    "subtitle": null,
+    "authors": [
+      "Alison Espach"
+    ],
+    "narrators": [
+      "Helen Laser"
+    ],
+    "isbn13": "9781250349705",
+    "runtimeMinutes": 733,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781250349705.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/wedding-people-a-novel/712475",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CKM5R899",
+      "https://openlibrary.org/works/OL37618227W",
+      "https://www.audiobooks.com/audiobook/wedding-people-a-novel/712475"
+    ],
+    "audioReleaseDate": "2024-07-30",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 23455,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-emperor-of-gladness",
+    "slug": "the-emperor-of-gladness",
+    "title": "The Emperor of Gladness",
+    "subtitle": null,
+    "authors": [
+      "Ocean Vuong"
+    ],
+    "narrators": [
+      "James Aaron Oh"
+    ],
+    "isbn13": "9780593831878",
+    "runtimeMinutes": 845,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780593831878.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/emperor-of-gladness-oprahs-book-club-a-novel/821340",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DJDMKYM1",
+      "https://openlibrary.org/works/OL42394591W",
+      "https://www.audiobooks.com/audiobook/emperor-of-gladness-oprahs-book-club-a-novel/821340"
+    ],
+    "audioReleaseDate": "2025-05-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.2,
+      "count": 1569,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-funny-story",
+    "slug": "funny-story",
+    "title": "Funny Story",
+    "subtitle": null,
+    "authors": [
+      "Emily Henry"
+    ],
+    "narrators": [
+      "Julia Whelan"
+    ],
+    "isbn13": "9780593441213",
+    "runtimeMinutes": 683,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "comedy",
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780593441213.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/funny-story/700642",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0CCPS88R3",
+      "https://openlibrary.org/works/OL37575890W",
+      "https://www.audiobooks.com/audiobook/funny-story/700642"
+    ],
+    "audioReleaseDate": "2024-04-23",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 20135,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-born-a-crime",
+    "slug": "born-a-crime",
+    "title": "Born a Crime",
+    "subtitle": "Stories from a South African Childhood",
+    "authors": [
+      "Trevor Noah"
+    ],
+    "narrators": [
+      "Trevor Noah"
+    ],
+    "isbn13": "9781770105065",
+    "runtimeMinutes": 570,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2016,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781770105065.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/born-a-crime-stories-from-a-south-african-childhood/1054961",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GZ8KF891",
+      "https://openlibrary.org/works/OL17824318W",
+      "https://www.audiobooks.com/audiobook/born-a-crime-stories-from-a-south-african-childhood/1054961"
+    ],
+    "audioReleaseDate": "2026-05-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 4576,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-im-glad-my-mom-died",
+    "slug": "im-glad-my-mom-died",
+    "title": "I'm Glad My Mom Died",
+    "subtitle": null,
+    "authors": [
+      "Jennette McCurdy"
+    ],
+    "narrators": [
+      "Jennette McCurdy"
+    ],
+    "isbn13": "9781982185831",
+    "runtimeMinutes": 386,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2022,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781982185831.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/im-glad-my-mom-died/575271",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B09VHWHJS2",
+      "https://openlibrary.org/works/OL26663382W",
+      "https://www.audiobooks.com/audiobook/im-glad-my-mom-died/575271"
+    ],
+    "audioReleaseDate": "2022-08-09",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 127291,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-crying-in-h-mart",
+    "slug": "crying-in-h-mart",
+    "title": "Crying in H Mart",
+    "subtitle": "A Memoir",
+    "authors": [
+      "Michelle Zauner"
+    ],
+    "narrators": [
+      "Michelle Zauner"
+    ],
+    "isbn13": "9781529033786",
+    "runtimeMinutes": 443,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2021,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9781529033786.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/crying-in-h-mart-a-memoir/449817",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/0593153898",
+      "https://openlibrary.org/works/OL22448002W",
+      "https://www.audiobooks.com/audiobook/crying-in-h-mart-a-memoir/449817"
+    ],
+    "audioReleaseDate": "2021-04-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 13167,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-shoe-dog",
+    "slug": "shoe-dog",
+    "title": "Shoe Dog",
+    "subtitle": "A Memoir by the Creator of Nike",
+    "authors": [
+      "Phil Knight"
+    ],
+    "narrators": [
+      "Norbert Leo Butz"
+    ],
+    "isbn13": "9781471170126",
+    "runtimeMinutes": 801,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2016,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9781471170126.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/shoe-dog-a-memoir-by-the-creator-of-nike/262123",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B01CRM17MS",
+      "https://openlibrary.org/works/OL17825802W",
+      "https://www.audiobooks.com/audiobook/shoe-dog-a-memoir-by-the-creator-of-nike/262123"
+    ],
+    "audioReleaseDate": "2016-04-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 54005,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-bossypants",
+    "slug": "bossypants",
+    "title": "Bossypants",
+    "subtitle": null,
+    "authors": [
+      "Tina Fey"
+    ],
+    "narrators": [
+      "Tina Fey"
+    ],
+    "isbn13": "9781847445162",
+    "runtimeMinutes": 332,
+    "audioPublisher": "Little, Brown & Company",
+    "releaseYear": 2011,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "comedy",
+      "memoir"
+    ],
+    "coverPath": "/covers/9781847445162.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/bossypants/92687",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B004RCBFII",
+      "https://openlibrary.org/works/OL15703704W",
+      "https://www.audiobooks.com/audiobook/bossypants/92687"
+    ],
+    "audioReleaseDate": "2011-04-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 61160,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-killers-of-the-flower-moon",
+    "slug": "killers-of-the-flower-moon",
+    "title": "Killers of the Flower Moon",
+    "subtitle": "The Osage Murders and the Birth of the FBI",
+    "authors": [
+      "David Grann"
+    ],
+    "narrators": [
+      "Will Patton",
+      "Ann Marie Lee",
+      "Danny Campbell"
+    ],
+    "isbn13": "9781471140266",
+    "runtimeMinutes": 544,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2017,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history",
+      "mystery"
+    ],
+    "coverPath": "/covers/9781471140266.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/killers-of-the-flower-moon-the-osage-murders-and-the-birth-of-the-fbi/289297",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B01NAEEJJV",
+      "https://openlibrary.org/works/OL17778665W",
+      "https://www.audiobooks.com/audiobook/killers-of-the-flower-moon-the-osage-murders-and-the-birth-of-the-fbi/289297"
+    ],
+    "audioReleaseDate": "2017-04-18",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 23816,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-everything-is-tuberculosis",
+    "slug": "everything-is-tuberculosis",
+    "title": "Everything Is Tuberculosis",
+    "subtitle": "The History and Persistence of Our Deadliest Infection",
+    "authors": [
+      "John Green"
+    ],
+    "narrators": [
+      "John Green"
+    ],
+    "isbn13": "9781529961447",
+    "runtimeMinutes": 335,
+    "audioPublisher": "Listening Library",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history"
+    ],
+    "coverPath": "/covers/9781529961447.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/everything-is-tuberculosis-the-history-and-persistence-of-our-deadliest-infection/822891",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DK2DQZ7P",
+      "https://openlibrary.org/works/OL42401064W",
+      "https://www.audiobooks.com/audiobook/everything-is-tuberculosis-the-history-and-persistence-of-our-deadliest-infection/822891"
+    ],
+    "audioReleaseDate": "2025-03-18",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 4868,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-empire-of-ai",
+    "slug": "empire-of-ai",
+    "title": "Empire of AI",
+    "subtitle": "Dreams and Nightmares in Sam Altman's OpenAI",
+    "authors": [
+      "Karen Hao"
+    ],
+    "narrators": [
+      "Karen Hao"
+    ],
+    "isbn13": "9780241678923",
+    "runtimeMinutes": 1070,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history"
+    ],
+    "coverPath": "/covers/9780241678923.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/empire-of-ai-dreams-and-nightmares-in-sam-altmans-openai/856725",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DR39GCQZ",
+      "https://openlibrary.org/works/OL42453624W",
+      "https://www.audiobooks.com/audiobook/empire-of-ai-dreams-and-nightmares-in-sam-altmans-openai/856725"
+    ],
+    "audioReleaseDate": "2025-05-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.2,
+      "count": 933,
+      "narration": 4.3,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-psychology-of-money",
+    "slug": "the-psychology-of-money",
+    "title": "The Psychology of Money",
+    "subtitle": "Timeless Lessons on Wealth, Greed, and Happiness",
+    "authors": [
+      "Morgan Housel"
+    ],
+    "narrators": [
+      "Chris Hill"
+    ],
+    "isbn13": "9781804090114",
+    "runtimeMinutes": 354,
+    "audioPublisher": "Harriman House",
+    "releaseYear": 2020,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9781804090114.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/psychology-of-money-timeless-lessons-on-wealth-greed-and-happiness/1021358",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GQD97MPY",
+      "https://openlibrary.org/works/OL21640039W",
+      "https://www.audiobooks.com/audiobook/psychology-of-money-timeless-lessons-on-wealth-greed-and-happiness/1021358"
+    ],
+    "audioReleaseDate": "2026-02-27",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 25847,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-four-thousand-weeks",
+    "slug": "four-thousand-weeks",
+    "title": "Four Thousand Weeks",
+    "subtitle": "Time Management for Mortals",
+    "authors": [
+      "Oliver Burkeman"
+    ],
+    "narrators": [
+      "Oliver Burkeman"
+    ],
+    "isbn13": "9780374715243",
+    "runtimeMinutes": 373,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2021,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9780374715243.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/four-thousand-weeks-time-management-for-mortals/503825",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/1250834384",
+      "https://openlibrary.org/works/OL22355777W",
+      "https://www.audiobooks.com/audiobook/four-thousand-weeks-time-management-for-mortals/503825"
+    ],
+    "audioReleaseDate": "2021-08-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 6597,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-never-split-the-difference",
+    "slug": "never-split-the-difference",
+    "title": "Never Split the Difference",
+    "subtitle": "Negotiating As If Your Life Depended On It",
+    "authors": [
+      "Chris Voss",
+      "Tahl Raz"
+    ],
+    "narrators": [
+      "Michael Kramer"
+    ],
+    "isbn13": "9781847941497",
+    "runtimeMinutes": 487,
+    "audioPublisher": "Harper Business",
+    "releaseYear": 2016,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9781847941497.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/never-split-the-difference-negotiating-as-if-your-life-depended-on-it/263027",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B01CF5O89G",
+      "https://openlibrary.org/works/OL18819818W",
+      "https://www.audiobooks.com/audiobook/never-split-the-difference-negotiating-as-if-your-life-depended-on-it/263027"
+    ],
+    "audioReleaseDate": "2016-05-17",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 66631,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-outlive",
+    "slug": "outlive",
+    "title": "Outlive",
+    "subtitle": "The Science and Art of Longevity",
+    "authors": [
+      "Peter Attia MD",
+      "Bill Gifford"
+    ],
+    "narrators": [
+      "Peter Attia"
+    ],
+    "isbn13": "9781785044540",
+    "runtimeMinutes": 1027,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2023,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9781785044540.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/outlive-the-science-and-art-of-longevity/604297",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0B6444XS3",
+      "https://openlibrary.org/works/OL28148070W",
+      "https://www.audiobooks.com/audiobook/outlive-the-science-and-art-of-longevity/604297"
+    ],
+    "audioReleaseDate": "2023-03-28",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 8797,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-creative-act",
+    "slug": "the-creative-act",
+    "title": "The Creative Act",
+    "subtitle": "A Way of Being",
+    "authors": [
+      "Rick Rubin"
+    ],
+    "narrators": [
+      "Rick Rubin"
+    ],
+    "isbn13": "9780593652886",
+    "runtimeMinutes": 345,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2023,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9780593652886.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/creative-act-a-way-of-being/599631",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0B3L2T9W5",
+      "https://openlibrary.org/works/OL27955361W",
+      "https://www.audiobooks.com/audiobook/creative-act-a-way-of-being/599631"
+    ],
+    "audioReleaseDate": "2023-01-17",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 4959,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-anxious-generation",
+    "slug": "the-anxious-generation",
+    "title": "The Anxious Generation",
+    "subtitle": "How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness",
+    "authors": [
+      "Jonathan Haidt"
+    ],
+    "narrators": [
+      "Sean Pratt",
+      "Jonathan Haidt"
+    ],
+    "isbn13": "9780593655030",
+    "runtimeMinutes": 632,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2024,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement",
+      "history"
+    ],
+    "coverPath": "/covers/9780593655030.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/anxious-generation-how-the-great-rewiring-of-childhood-is-causing-an-epidemic-of-mental-illness/696151",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0C9N1WLYL",
+      "https://openlibrary.org/works/OL37575384W",
+      "https://www.audiobooks.com/audiobook/anxious-generation-how-the-great-rewiring-of-childhood-is-causing-an-epidemic-of-mental-illness/696151"
+    ],
+    "audioReleaseDate": "2024-03-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 7607,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-wager",
+    "slug": "the-wager",
+    "title": "The Wager",
+    "subtitle": "A Tale of Shipwreck, Mutiny and Murder",
+    "authors": [
+      "David Grann"
+    ],
+    "narrators": [
+      "Dion Graham",
+      "David Grann"
+    ],
+    "isbn13": "9780385534260",
+    "runtimeMinutes": 508,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2023,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history"
+    ],
+    "coverPath": "/covers/9780385534260.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/wager-a-tale-of-shipwreck-mutiny-and-murder/618002",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0B9T9GJ5H",
+      "https://openlibrary.org/works/OL42430191W",
+      "https://www.audiobooks.com/audiobook/wager-a-tale-of-shipwreck-mutiny-and-murder/618002"
+    ],
+    "audioReleaseDate": "2023-04-18",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 7281,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-deep-work",
+    "slug": "deep-work",
+    "title": "Deep Work",
+    "subtitle": "Rules for Focused Success in a Distracted World",
+    "authors": [
+      "Cal Newport"
+    ],
+    "narrators": [
+      "Jeff Bottoms"
+    ],
+    "isbn13": "9781455586660",
+    "runtimeMinutes": 464,
+    "audioPublisher": "Grand Central Publishing",
+    "releaseYear": 2016,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "self-improvement"
+    ],
+    "coverPath": "/covers/9781455586660.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-07",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/deep-work-rules-for-focused-success-in-a-distracted-world/249968",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0189PX1RQ",
+      "https://openlibrary.org/works/OL17713267W",
+      "https://www.audiobooks.com/audiobook/deep-work-rules-for-focused-success-in-a-distracted-world/249968"
+    ],
+    "audioReleaseDate": "2016-01-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 16110,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-yesteryear",
+    "slug": "yesteryear",
+    "title": "Yesteryear",
+    "subtitle": null,
+    "authors": [
+      "Caro Claire Burke"
+    ],
+    "narrators": [
+      "Rebecca Lowman"
+    ],
+    "isbn13": "9798217174331",
+    "runtimeMinutes": 827,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9798217174331.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/yesteryear-a-gma-book-club-pick-a-novel/950354",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FKV9JSWV",
+      "https://openlibrary.org/works/OL45177696W",
+      "https://www.kirkusreviews.com/book-reviews/caro-claire-burke/yesteryear/"
+    ],
+    "audioReleaseDate": "2026-04-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 22751,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-calamity-club",
+    "slug": "the-calamity-club",
+    "title": "The Calamity Club",
+    "subtitle": null,
+    "authors": [
+      "Kathryn Stockett"
+    ],
+    "narrators": [
+      "Jenna Lamia",
+      "January LaVoy"
+    ],
+    "isbn13": "9798347810307",
+    "runtimeMinutes": 1724,
+    "audioPublisher": "Spiegel & Grau by Spotify Audiobooks",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9798347810307.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/calamity-club-a-novel/1044099",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FTBK545H",
+      "https://openlibrary.org/works/OL45732307W",
+      "https://www.kirkusreviews.com/book-reviews/kathryn-stockett/the-calamity-club/"
+    ],
+    "audioReleaseDate": "2026-05-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 39731,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-mad-mabel",
+    "slug": "mad-mabel",
+    "title": "Mad Mabel",
+    "subtitle": null,
+    "authors": [
+      "Sally Hepworth"
+    ],
+    "narrators": [
+      "Hannah Fredericksen",
+      "Jenny Seedsman"
+    ],
+    "isbn13": "9781250433824",
+    "runtimeMinutes": 560,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781250433824.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/mad-mabel-a-novel/916022",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F9M49CKG",
+      "https://openlibrary.org/works/OL44477870W",
+      "https://www.kirkusreviews.com/book-reviews/sally-hepworth/mad-mabel/"
+    ],
+    "audioReleaseDate": "2026-04-21",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 24975,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-night-we-met",
+    "slug": "the-night-we-met",
+    "title": "The Night We Met",
+    "subtitle": null,
+    "authors": [
+      "Abby Jimenez"
+    ],
+    "narrators": [
+      "Teresa Palmer",
+      "Zachary Webber"
+    ],
+    "isbn13": "9781668652664",
+    "runtimeMinutes": 592,
+    "audioPublisher": "Forever",
+    "releaseYear": 2026,
+    "seriesName": "Say You'll Remember Me",
+    "seriesNumber": 2,
+    "genres": [
+      "romance"
+    ],
+    "coverPath": "/covers/9781668652664.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/night-we-met/957258",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FN5TBS44",
+      "https://openlibrary.org/works/OL45097505W",
+      "https://www.kirkusreviews.com/book-reviews/abby-jimenez/the-night-we-met/"
+    ],
+    "audioReleaseDate": "2026-03-24",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 7159,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-midnight-train",
+    "slug": "the-midnight-train",
+    "title": "The Midnight Train",
+    "subtitle": null,
+    "authors": [
+      "Matt Haig"
+    ],
+    "narrators": [
+      "James Norton"
+    ],
+    "isbn13": "9798217348527",
+    "runtimeMinutes": 515,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2026,
+    "seriesName": "Midnight Library",
+    "seriesNumber": null,
+    "genres": [
+      "fantasy",
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9798217348527.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/midnight-train-a-novel/978999",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FVNKJ1YY",
+      "https://openlibrary.org/works/OL45341675W",
+      "https://www.kirkusreviews.com/book-reviews/matt-haig/the-midnight-train/"
+    ],
+    "audioReleaseDate": "2026-05-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 1586,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-kiss-slay-replay",
+    "slug": "kiss-slay-replay",
+    "title": "Kiss Slay Replay",
+    "subtitle": null,
+    "authors": [
+      "Rachel Harrison"
+    ],
+    "narrators": [
+      "Charlotte Lobdell"
+    ],
+    "isbn13": "9798217353422",
+    "runtimeMinutes": 627,
+    "audioPublisher": "Penguin Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "horror",
+      "comedy"
+    ],
+    "coverPath": "/covers/9798217353422.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/kiss-slay-replay/1007596",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GG183ZMV",
+      "https://openlibrary.org/works/OL46027459W",
+      "https://www.kirkusreviews.com/book-reviews/rachel-harrison/kiss-slay-replay/"
+    ],
+    "audioReleaseDate": "2026-09-01",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 316,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-release-me",
+    "slug": "release-me",
+    "title": "Release Me",
+    "subtitle": null,
+    "authors": [
+      "Tahereh Mafi"
+    ],
+    "narrators": [
+      "Amanda Forstrom",
+      "Gabriel Michael",
+      "MacLeod Andrews"
+    ],
+    "isbn13": "9780063419087",
+    "runtimeMinutes": 537,
+    "audioPublisher": "Storytide",
+    "releaseYear": 2026,
+    "seriesName": "Shatter Me",
+    "seriesNumber": null,
+    "genres": [
+      "fantasy",
+      "romance"
+    ],
+    "coverPath": "/covers/9780063419087.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/release-me/959997",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FNS6NV6L",
+      "https://openlibrary.org/works/OL45692410W"
+    ],
+    "audioReleaseDate": "2026-04-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 140,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-london-falling",
+    "slug": "london-falling",
+    "title": "London Falling",
+    "subtitle": null,
+    "authors": [
+      "Patrick Radden Keefe"
+    ],
+    "narrators": [
+      "Patrick Radden Keefe"
+    ],
+    "isbn13": "9798217174072",
+    "runtimeMinutes": 779,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history",
+      "mystery"
+    ],
+    "coverPath": "/covers/9798217174072.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/london-falling-a-mysterious-death-in-a-gilded-city-and-a-familys-search-for-truth/950338",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FKVQTQJK",
+      "https://openlibrary.org/works/OL45399274W",
+      "https://www.kirkusreviews.com/book-reviews/patrick-radden-keefe/london-falling-2/"
+    ],
+    "audioReleaseDate": "2026-04-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 2636,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-strangers",
+    "slug": "strangers",
+    "title": "Strangers",
+    "subtitle": null,
+    "authors": [
+      "Belle Burden"
+    ],
+    "narrators": [
+      "Belle Burden"
+    ],
+    "isbn13": "9780593733318",
+    "runtimeMinutes": 423,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9780593733318.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-18",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/strangers-a-memoir-of-marriage/908704",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F6QNX7XN",
+      "https://openlibrary.org/works/OL44815782W",
+      "https://www.kirkusreviews.com/book-reviews/belle-burden/strangers-4/"
+    ],
+    "audioReleaseDate": "2026-01-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 9690,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-aint-nobodys-fool",
+    "slug": "aint-nobodys-fool",
+    "title": "Ain't Nobody's Fool",
+    "subtitle": null,
+    "authors": [
+      "Martha Ackmann"
+    ],
+    "narrators": [
+      "Hannah Church"
+    ],
+    "isbn13": "9781250286857",
+    "runtimeMinutes": 495,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history",
+      "memoir"
+    ],
+    "coverPath": "/covers/9781250286857.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/aint-nobodys-fool-the-life-and-times-of-dolly-parton/905456",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FBCZDPCK",
+      "https://openlibrary.org/works/OL44580809W"
+    ],
+    "audioReleaseDate": "2025-12-30",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 174,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-good-people",
+    "slug": "good-people",
+    "title": "Good People",
+    "subtitle": null,
+    "authors": [
+      "Patmeena Sabit"
+    ],
+    "narrators": [
+      "Full cast"
+    ],
+    "isbn13": "9798217175079",
+    "runtimeMinutes": 607,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "mystery"
+    ],
+    "coverPath": "/covers/9798217175079.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/good-people-a-novel/919736",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F9QY33Y3",
+      "https://openlibrary.org/works/OL45064403W",
+      "https://www.kirkusreviews.com/book-reviews/patmeena-sabit/good-people-2/"
+    ],
+    "audioReleaseDate": "2026-02-03",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 1242,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-famesick",
+    "slug": "famesick",
+    "title": "Famesick",
+    "subtitle": null,
+    "authors": [
+      "Lena Dunham"
+    ],
+    "narrators": [
+      "Lena Dunham"
+    ],
+    "isbn13": "9798217176397",
+    "runtimeMinutes": 706,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir",
+      "comedy"
+    ],
+    "coverPath": "/covers/9798217176397.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/famesick-a-memoir/953811",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FLKFSKH5",
+      "https://openlibrary.org/works/OL45187492W",
+      "https://www.kirkusreviews.com/book-reviews/lena-dunham/famesick/"
+    ],
+    "audioReleaseDate": "2026-04-14",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 3615,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-kin",
+    "slug": "kin",
+    "title": "Kin",
+    "subtitle": null,
+    "authors": [
+      "Tayari Jones"
+    ],
+    "narrators": [
+      "Angel Pean",
+      "Ashley J. Hobbs"
+    ],
+    "isbn13": "9780593913130",
+    "runtimeMinutes": 790,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9780593913130.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/kin-oprahs-book-club-a-novel/972373",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FSLJ7L9R",
+      "https://openlibrary.org/works/OL45346558W",
+      "https://www.kirkusreviews.com/book-reviews/tayari-jones/kin-3/"
+    ],
+    "audioReleaseDate": "2026-02-24",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 4719,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-my-husbands-wife",
+    "slug": "my-husbands-wife",
+    "title": "My Husband's Wife",
+    "subtitle": null,
+    "authors": [
+      "Alice Feeney"
+    ],
+    "narrators": [
+      "Bel Powley",
+      "Henry Rowley",
+      "Richard Armitage"
+    ],
+    "isbn13": "9781250337818",
+    "runtimeMinutes": 538,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781250337818.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/my-husbands-wife-a-novel/905438",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F6FJCXM3",
+      "https://openlibrary.org/works/OL44870937W"
+    ],
+    "audioReleaseDate": "2026-01-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 19295,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-vigil",
+    "slug": "vigil",
+    "title": "Vigil",
+    "subtitle": null,
+    "authors": [
+      "George Saunders"
+    ],
+    "narrators": [
+      "Judy Greer",
+      "Stephen Root",
+      "MacLeod Andrews",
+      "Kimberly Farr",
+      "Mark Bramhall",
+      "Barrett Leddy",
+      "Eric Jason Martin",
+      "Karissa Vacker",
+      "Sunil Malhotra",
+      "Cassandra Campbell",
+      "Kimberly M. Wetherell",
+      "Aaron Goodson",
+      "Maggi-Meg Reed",
+      "Full cast"
+    ],
+    "isbn13": "9798217290192",
+    "runtimeMinutes": 332,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9798217290192.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/vigil-a-novel/946640",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FHWZ6QV3",
+      "https://openlibrary.org/works/OL44876808W",
+      "https://www.kirkusreviews.com/book-reviews/george-saunders/vigil-3/"
+    ],
+    "audioReleaseDate": "2026-01-27",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4,
+      "count": 429,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-half-his-age",
+    "slug": "half-his-age",
+    "title": "Half His Age",
+    "subtitle": null,
+    "authors": [
+      "Jennette McCurdy"
+    ],
+    "narrators": [
+      "Jennette McCurdy"
+    ],
+    "isbn13": "9780593788714",
+    "runtimeMinutes": 274,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780593788714.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/half-his-age-a-novel/960025",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FNFR2KFP",
+      "https://openlibrary.org/works/OL44829733W",
+      "https://www.kirkusreviews.com/book-reviews/jennette-mccurdy/half-his-age/"
+    ],
+    "audioReleaseDate": "2026-01-20",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 2701,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-theo-of-golden",
+    "slug": "theo-of-golden",
+    "title": "Theo of Golden",
+    "subtitle": null,
+    "authors": [
+      "Allen Levi"
+    ],
+    "narrators": [
+      "David Morse"
+    ],
+    "isbn13": "9781668173107",
+    "runtimeMinutes": 792,
+    "audioPublisher": "Simon Maverick",
+    "releaseYear": 2023,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781668173107.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/theo-of-golden-a-novel/977019",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FTT6KFKR",
+      "https://openlibrary.org/works/OL36475397W"
+    ],
+    "audioReleaseDate": "2025-12-02",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 42200,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-whistler",
+    "slug": "whistler",
+    "title": "Whistler",
+    "subtitle": null,
+    "authors": [
+      "Ann Patchett"
+    ],
+    "narrators": [
+      "Ann Patchett"
+    ],
+    "isbn13": "9780063511668",
+    "runtimeMinutes": 644,
+    "audioPublisher": "Harper",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780063511668.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/whistler-a-novel/979684",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FWG3S57F",
+      "https://openlibrary.org/works/OL45619934W",
+      "https://www.kirkusreviews.com/book-reviews/ann-patchett/whistler-2/"
+    ],
+    "audioReleaseDate": "2026-06-02",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 13110,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-dear-debbie",
+    "slug": "dear-debbie",
+    "title": "Dear Debbie",
+    "subtitle": null,
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Julia Whelan",
+      "January LaVoy",
+      "Scott Brick"
+    ],
+    "isbn13": "9798349114472",
+    "runtimeMinutes": 460,
+    "audioPublisher": "Dreamscape Media",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9798349114472.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/dear-debbie/951407",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FJMTS4FZ",
+      "https://openlibrary.org/works/OL44800712W",
+      "https://www.kirkusreviews.com/book-reviews/freida-mcfadden/dear-debbie/"
+    ],
+    "audioReleaseDate": "2026-01-27",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 12598,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-intruder",
+    "slug": "the-intruder",
+    "title": "The Intruder",
+    "subtitle": null,
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Joe Hempel",
+      "Patricia Santomasso",
+      "Tina Wolstencroft"
+    ],
+    "isbn13": "9798349102691",
+    "runtimeMinutes": 499,
+    "audioPublisher": "Dreamscape Media",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9798349102691.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/intruder/916344",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F94K5T88",
+      "https://openlibrary.org/works/OL44220759W",
+      "https://www.kirkusreviews.com/book-reviews/freida-mcfadden/the-intruder-2/"
+    ],
+    "audioReleaseDate": "2025-10-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 11918,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-divorce",
+    "slug": "the-divorce",
+    "title": "The Divorce",
+    "subtitle": null,
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "January LaVoy",
+      "Edoardo Ballerini",
+      "Marin Ireland"
+    ],
+    "isbn13": "9798349169304",
+    "runtimeMinutes": 481,
+    "audioPublisher": "Dreamscape Media",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9798349169304.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/divorce/1014548",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GL9NBTV4",
+      "https://openlibrary.org/works/OL45344754W",
+      "https://www.kirkusreviews.com/book-reviews/freida-mcfadden/the-divorce-3/"
+    ],
+    "audioReleaseDate": "2026-05-26",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 10442,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-its-not-her",
+    "slug": "its-not-her",
+    "title": "It's Not Her",
+    "subtitle": null,
+    "authors": [
+      "Mary Kubica"
+    ],
+    "narrators": [
+      "Jennifer Jill Araya",
+      "Brittany Pressley",
+      "Gary Tiedemann"
+    ],
+    "isbn13": "9780778306337",
+    "runtimeMinutes": 662,
+    "audioPublisher": "Park Row Books",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780778306337.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/its-not-her/907723",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F5YKPFKP",
+      "https://openlibrary.org/works/OL44983777W",
+      "https://www.kirkusreviews.com/book-reviews/mary-kubica/its-not-her/"
+    ],
+    "audioReleaseDate": "2026-02-03",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 6532,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-secrets-we-hide",
+    "slug": "the-secrets-we-hide",
+    "title": "The Secrets We Hide",
+    "subtitle": null,
+    "authors": [
+      "Karin Slaughter"
+    ],
+    "narrators": [
+      "Kathleen Early"
+    ],
+    "isbn13": "9780063458826",
+    "runtimeMinutes": 869,
+    "audioPublisher": "William Morrow",
+    "releaseYear": 2026,
+    "seriesName": "North Falls Thriller",
+    "seriesNumber": 2,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780063458826.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/secrets-we-hide-a-north-falls-thriller/988420",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0G1VCWDTT",
+      "https://openlibrary.org/works/OL45345333W",
+      "https://www.kirkusreviews.com/book-reviews/karin-slaughter/the-secrets-we-hide/"
+    ],
+    "audioReleaseDate": "2026-08-11",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 4971,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-stripped-down",
+    "slug": "stripped-down",
+    "title": "Stripped Down",
+    "subtitle": null,
+    "authors": [
+      "Bunnie Xo"
+    ],
+    "narrators": [
+      "Bunnie Xo"
+    ],
+    "isbn13": "9780063445222",
+    "runtimeMinutes": 505,
+    "audioPublisher": "Dey Street Books",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9780063445222.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/stripped-down-unfiltered-and-unapologetic/916218",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F8R92F46"
+    ],
+    "audioReleaseDate": "2026-02-17",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.9,
+      "count": 8129,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-you-with-the-sad-eyes",
+    "slug": "you-with-the-sad-eyes",
+    "title": "You with the Sad Eyes",
+    "subtitle": null,
+    "authors": [
+      "Christina Applegate"
+    ],
+    "narrators": [
+      "Christina Applegate"
+    ],
+    "isbn13": "9781668653487",
+    "runtimeMinutes": 507,
+    "audioPublisher": "Little, Brown & Company",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9781668653487.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/you-with-the-sad-eyes-a-memoir/944275",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FL2WPR5M",
+      "https://openlibrary.org/works/OL46696930W",
+      "https://www.kirkusreviews.com/book-reviews/christina-applegate/you-with-the-sad-eyes/"
+    ],
+    "audioReleaseDate": "2026-03-03",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 4767,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-ironwood",
+    "slug": "ironwood",
+    "title": "Ironwood",
+    "subtitle": null,
+    "authors": [
+      "Michael Connelly"
+    ],
+    "narrators": [
+      "Will Damron"
+    ],
+    "isbn13": "9781668655771",
+    "runtimeMinutes": 465,
+    "audioPublisher": "Little, Brown & Company",
+    "releaseYear": 2026,
+    "seriesName": "Detective Stilwell",
+    "seriesNumber": 2,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781668655771.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/ironwood-a-catalina-novel/987634",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0G273TJVQ",
+      "https://openlibrary.org/works/OL45345345W",
+      "https://www.kirkusreviews.com/book-reviews/michael-connelly/ironwood/"
+    ],
+    "audioReleaseDate": "2026-05-19",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 2457,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-hollow",
+    "slug": "the-hollow",
+    "title": "The Hollow",
+    "subtitle": null,
+    "authors": [
+      "Michael Connelly"
+    ],
+    "narrators": [
+      "Titus Welliver",
+      "Cameron Monaghan"
+    ],
+    "isbn13": "9780316563857",
+    "runtimeMinutes": 516,
+    "audioPublisher": "Little, Brown & Company",
+    "releaseYear": 2026,
+    "seriesName": "A Harry Bosch Novel",
+    "seriesNumber": 26,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780316563857.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-18",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/hollow-a-harry-bosch-novel/1019994",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GR6S1M2B",
+      "https://openlibrary.org/works/OL46130637W",
+      "https://www.kirkusreviews.com/book-reviews/michael-connelly/the-hollow/"
+    ],
+    "audioReleaseDate": "2026-10-27",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 880,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-partita",
+    "slug": "partita",
+    "title": "Partita",
+    "subtitle": null,
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Megan Tusing"
+    ],
+    "isbn13": "9780063577565",
+    "runtimeMinutes": 863,
+    "audioPublisher": "Harper",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9780063577565.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/partita-a-novel/1019693",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GNPF41M5",
+      "https://openlibrary.org/works/OL45395620W",
+      "https://www.kirkusreviews.com/book-reviews/barbara-kingsolver/partita/"
+    ],
+    "audioReleaseDate": "2026-10-06",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 1174,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-murder-at-the-grand-alpine-hotel",
+    "slug": "murder-at-the-grand-alpine-hotel",
+    "title": "Murder at the Grand Alpine Hotel",
+    "subtitle": null,
+    "authors": [
+      "Lucy Foley",
+      "Agatha Christie"
+    ],
+    "narrators": [
+      "Hayley Atwell",
+      "Lucy Boynton",
+      "Adeel Akhtar",
+      "Mara Wilson",
+      "Hugh Kermode"
+    ],
+    "isbn13": "9780063376724",
+    "runtimeMinutes": 554,
+    "audioPublisher": "William Morrow",
+    "releaseYear": 2026,
+    "seriesName": "New Miss Marple Mysteries",
+    "seriesNumber": 1,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780063376724.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/murder-at-the-grand-alpine-hotel-the-new-miss-marple-mystery/997464",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0G5SNGGLL",
+      "https://openlibrary.org/works/OL45344736W",
+      "https://www.kirkusreviews.com/book-reviews/lucy-foley/murder-at-the-grand-alpine-hotel/"
+    ],
+    "audioReleaseDate": "2026-09-22",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 276,
+      "narration": 4.5,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-astral-library",
+    "slug": "the-astral-library",
+    "title": "The Astral Library",
+    "subtitle": null,
+    "authors": [
+      "Kate Quinn"
+    ],
+    "narrators": [
+      "Kate Quinn",
+      "Saskia Maarleveld"
+    ],
+    "isbn13": "9780063244825",
+    "runtimeMinutes": 555,
+    "audioPublisher": "William Morrow",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "fantasy"
+    ],
+    "coverPath": "/covers/9780063244825.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/astral-library-a-novel/926246",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FLL7K953",
+      "https://openlibrary.org/works/OL44660263W"
+    ],
+    "audioReleaseDate": "2026-02-17",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.1,
+      "count": 1387,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-caller-unknown",
+    "slug": "caller-unknown",
+    "title": "Caller Unknown",
+    "subtitle": null,
+    "authors": [
+      "Gillian McAllister"
+    ],
+    "narrators": [
+      "Juliet Rylance"
+    ],
+    "isbn13": "9780063338500",
+    "runtimeMinutes": 670,
+    "audioPublisher": "William Morrow",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9780063338500.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/caller-unknown-a-novel/924323",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FBC8G7GS",
+      "https://openlibrary.org/works/OL44871228W",
+      "https://www.kirkusreviews.com/book-reviews/gillian-mcallister/caller-unknown/"
+    ],
+    "audioReleaseDate": "2026-05-05",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 3.9,
+      "count": 341,
+      "narration": 4.3,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-mad-wife",
+    "slug": "the-mad-wife",
+    "title": "The Mad Wife",
+    "subtitle": null,
+    "authors": [
+      "Meagan Church"
+    ],
+    "narrators": [
+      "Susan Bennett"
+    ],
+    "isbn13": "9798897568208",
+    "runtimeMinutes": 555,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9798897568208.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/mad-wife/951412",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FK6QB9B4"
+    ],
+    "audioReleaseDate": "2025-11-04",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 3450,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-cold-zero",
+    "slug": "cold-zero",
+    "title": "Cold Zero",
+    "subtitle": null,
+    "authors": [
+      "Brad Thor",
+      "Ward Larsen"
+    ],
+    "narrators": [
+      "Armand Schultz"
+    ],
+    "isbn13": "9781668112946",
+    "runtimeMinutes": 639,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781668112946.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/cold-zero-a-thriller/929298",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FD1762NM",
+      "https://openlibrary.org/works/OL45161529W"
+    ],
+    "audioReleaseDate": "2026-02-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.5,
+      "count": 589,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-peck-and-peck",
+    "slug": "peck-and-peck",
+    "title": "Peck & Peck",
+    "subtitle": null,
+    "authors": [
+      "Bonnie Garmus"
+    ],
+    "narrators": [
+      "Seth Numrich"
+    ],
+    "isbn13": "9781668193181",
+    "runtimeMinutes": 1064,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781668193181.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/peck-and-peck-a-novel/1019701",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GNLPVZFH"
+    ],
+    "audioReleaseDate": "2026-10-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 625,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-american-hagwon",
+    "slug": "american-hagwon",
+    "title": "American Hagwon",
+    "subtitle": null,
+    "authors": [
+      "Min Jin Lee"
+    ],
+    "narrators": [
+      "Yerin Ha"
+    ],
+    "isbn13": "9781549156397",
+    "runtimeMinutes": 1375,
+    "audioPublisher": "Cardinal",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781549156397.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/american-hagwon/1004287",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GF9QTD43",
+      "https://openlibrary.org/works/OL45341740W",
+      "https://www.kirkusreviews.com/book-reviews/min-jin-lee/american-hagwon/"
+    ],
+    "audioReleaseDate": "2026-09-29",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 675,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-daddy-issues",
+    "slug": "daddy-issues",
+    "title": "Daddy Issues",
+    "subtitle": null,
+    "authors": [
+      "Sofia Franklyn"
+    ],
+    "narrators": [
+      "Sofia Franklyn"
+    ],
+    "isbn13": "9781668174517",
+    "runtimeMinutes": 379,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "memoir"
+    ],
+    "coverPath": "/covers/9781668174517.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/daddy-issues-a-memoir/1021971",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GP1KB3T5",
+      "https://openlibrary.org/works/OL46412386W",
+      "https://www.kirkusreviews.com/book-reviews/sofia-franklyn/daddy-issues/"
+    ],
+    "audioReleaseDate": "2026-11-10",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 2315,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-everything-was-beautiful-and-nothing-hurt",
+    "slug": "everything-was-beautiful-and-nothing-hurt",
+    "title": "Everything Was Beautiful and Nothing Hurt",
+    "subtitle": null,
+    "authors": [
+      "Ben Reeves"
+    ],
+    "narrators": [
+      "Mike Frankland"
+    ],
+    "isbn13": "9781668151396",
+    "runtimeMinutes": 457,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781668151396.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/everything-was-beautiful-and-nothing-hurt-a-novel/983674",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FY3DVQ3B",
+      "https://openlibrary.org/works/OL45152451W",
+      "https://www.kirkusreviews.com/book-reviews/ben-reeves/everything-was-beautiful-and-nothing-hurt/"
+    ],
+    "audioReleaseDate": "2026-07-07",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 1223,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-forget-you-saw-her",
+    "slug": "forget-you-saw-her",
+    "title": "Forget You Saw Her",
+    "subtitle": null,
+    "authors": [
+      "Noelle W. Ihli"
+    ],
+    "narrators": [
+      "Andi Arndt",
+      "Carlotta Brentan",
+      "Brittany Pressley"
+    ],
+    "isbn13": "9781668141427",
+    "runtimeMinutes": 551,
+    "audioPublisher": "Simon Maverick",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9781668141427.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/forget-you-saw-her/871951",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DW2516WN",
+      "https://openlibrary.org/works/OL44563718W"
+    ],
+    "audioReleaseDate": "2025-11-04",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 1055,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-daughter-of-egypt",
+    "slug": "daughter-of-egypt",
+    "title": "Daughter of Egypt",
+    "subtitle": null,
+    "authors": [
+      "Marie Benedict"
+    ],
+    "narrators": [
+      "Bessie Carter",
+      "Suehyla El-Attar"
+    ],
+    "isbn13": "9781250330062",
+    "runtimeMinutes": 707,
+    "audioPublisher": "Macmillan Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "history"
+    ],
+    "coverPath": "/covers/9781250330062.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/daughter-of-egypt-a-novel/908099",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F74PFYTX",
+      "https://openlibrary.org/works/OL45713736W",
+      "https://www.kirkusreviews.com/book-reviews/marie-benedict/daughter-of-egypt/"
+    ],
+    "audioReleaseDate": "2026-03-24",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 329,
+      "narration": 4.6,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-if-anyone-builds-it-everyone-dies",
+    "slug": "if-anyone-builds-it-everyone-dies",
+    "title": "If Anyone Builds It, Everyone Dies",
+    "subtitle": null,
+    "authors": [
+      "Eliezer Yudkowsky",
+      "Nate Soares"
+    ],
+    "narrators": [
+      "Rafe Beckley"
+    ],
+    "isbn13": "9781668652657",
+    "runtimeMinutes": 379,
+    "audioPublisher": "Little, Brown & Company",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "history"
+    ],
+    "coverPath": "/covers/9781668652657.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/if-anyone-builds-it-everyone-dies-why-superhuman-ai-would-kill-us-all/887066",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0F2B8J9H5",
+      "https://openlibrary.org/works/OL42542608W",
+      "https://www.kirkusreviews.com/book-reviews/eliezer-yudkowsky/if-anyone-builds-it-everyone-dies/"
+    ],
+    "audioReleaseDate": "2025-09-16",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 1333,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-shes-a-doll",
+    "slug": "shes-a-doll",
+    "title": "She's a Doll",
+    "subtitle": null,
+    "authors": [
+      "Barbara Truelove"
+    ],
+    "narrators": [
+      "Tegan Bourke"
+    ],
+    "isbn13": "9781967967186",
+    "runtimeMinutes": 540,
+    "audioPublisher": "Dreamscape Media",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "horror"
+    ],
+    "coverPath": "/covers/9781967967186.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-18",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/shes-a-doll/1065811",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0H31JY2MM",
+      "https://openlibrary.org/works/OL45977244W"
+    ],
+    "audioReleaseDate": "2026-09-08",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.3,
+      "count": 90,
+      "narration": 4.4,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-correspondent",
+    "slug": "the-correspondent",
+    "title": "The Correspondent",
+    "subtitle": null,
+    "authors": [
+      "Virginia Evans"
+    ],
+    "narrators": [
+      "Maggi-Meg Reed",
+      "Jane Oppenheimer",
+      "Carly Robins",
+      "Jeff Ebner",
+      "David Pittu",
+      "Chris Andrew Ciulla",
+      "Mark Bramhall",
+      "Petrea Burchard",
+      "Robert Petkoff",
+      "Kimberly Farr",
+      "Cerris Morgan-Moyer",
+      "Peter Ganim",
+      "Jade Wheeler",
+      "Various"
+    ],
+    "isbn13": "9798217066377",
+    "runtimeMinutes": 516,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9798217066377.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/correspondent-a-novel/813732",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DG3SGZYN",
+      "https://openlibrary.org/works/OL42414694W",
+      "https://www.kirkusreviews.com/book-reviews/virginia-evans/the-correspondent/"
+    ],
+    "audioReleaseDate": "2025-04-29",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 34072,
+      "narration": 4.9,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-my-friends",
+    "slug": "my-friends",
+    "title": "My Friends",
+    "subtitle": null,
+    "authors": [
+      "Fredrik Backman"
+    ],
+    "narrators": [
+      "Marin Ireland"
+    ],
+    "isbn13": "9781668131602",
+    "runtimeMinutes": 802,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2025,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction"
+    ],
+    "coverPath": "/covers/9781668131602.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/my-friends-a-novel/821978",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DJRQSV9Y",
+      "https://openlibrary.org/works/OL45274947W",
+      "https://www.kirkusreviews.com/book-reviews/fredrik-backman/my-friends-2/"
+    ],
+    "audioReleaseDate": "2025-05-06",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.6,
+      "count": 10320,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-the-secret-of-secrets",
+    "slug": "the-secret-of-secrets",
+    "title": "The Secret of Secrets",
+    "subtitle": null,
+    "authors": [
+      "Dan Brown"
+    ],
+    "narrators": [
+      "Paul Michael"
+    ],
+    "isbn13": "9798217168835",
+    "runtimeMinutes": 1370,
+    "audioPublisher": "Random House Audio",
+    "releaseYear": 2025,
+    "seriesName": "Robert Langdon Series",
+    "seriesNumber": 6,
+    "genres": [
+      "mystery"
+    ],
+    "coverPath": "/covers/9798217168835.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/secret-of-secrets-a-novel/868552",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0DV1119K4",
+      "https://openlibrary.org/works/OL42542598W",
+      "https://www.kirkusreviews.com/book-reviews/dan-brown/the-secret-of-secrets/"
+    ],
+    "audioReleaseDate": "2025-09-09",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 12758,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-is-this-a-cry-for-help",
+    "slug": "is-this-a-cry-for-help",
+    "title": "Is This a Cry for Help?",
+    "subtitle": null,
+    "authors": [
+      "Emily Austin"
+    ],
+    "narrators": [
+      "Natalie Naudus"
+    ],
+    "isbn13": "9781668138540",
+    "runtimeMinutes": 439,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ],
+    "coverPath": "/covers/9781668138540.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/is-this-a-cry-for-help-a-novel/929246",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0FD132DP1",
+      "https://openlibrary.org/works/OL46030375W",
+      "https://www.kirkusreviews.com/book-reviews/emily-austin/is-this-a-cry-for-help/"
+    ],
+    "audioReleaseDate": "2026-01-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.4,
+      "count": 25,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-falling-for-her",
+    "slug": "falling-for-her",
+    "title": "Falling for Her",
+    "subtitle": null,
+    "authors": [
+      "Natasha Madison"
+    ],
+    "narrators": [
+      "Teddy Hamilton",
+      "Samantha Brentmoor"
+    ],
+    "isbn13": "9798228629288",
+    "runtimeMinutes": 497,
+    "audioPublisher": "Blackstone Publishing",
+    "releaseYear": 2026,
+    "seriesName": "The Falling For Series",
+    "seriesNumber": 2,
+    "genres": [
+      "romance"
+    ],
+    "coverPath": "/covers/9798228629288.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/falling-for-her/1023435",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GTNGM699"
+    ],
+    "audioReleaseDate": "2026-10-13",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.7,
+      "count": 112,
+      "narration": 4.7,
+      "checkedAt": "2026-12-17"
+    }
+  },
+  {
+    "id": "book-threshing-day",
+    "slug": "threshing-day",
+    "title": "Threshing Day",
+    "subtitle": null,
+    "authors": [
+      "Rebecca Yarros"
+    ],
+    "narrators": [
+      "Justis Bolding",
+      "Jake Bordeaux",
+      "Chase Brown",
+      "Frankie Corzo",
+      "Giordan Diaz",
+      "Teddy Hamilton",
+      "Laura Knight Keating",
+      "Zion Jang",
+      "Nick Mills",
+      "Robb Moreira",
+      "James Aaron Oh",
+      "Anthony Palmini",
+      "John Skelley",
+      "Jasmin Walker"
+    ],
+    "isbn13": "9798898859060",
+    "runtimeMinutes": 352,
+    "audioPublisher": "Recorded Books",
+    "releaseYear": 2026,
+    "seriesName": "The Empyrean",
+    "seriesNumber": null,
+    "genres": [
+      "fantasy",
+      "romance"
+    ],
+    "coverPath": "/covers/9798898859060.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": false,
+    "audiobooksComCheckedAt": "2026-12-18",
+    "audiobooksComUrl": null,
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GYQHXFKG",
+      "https://openlibrary.org/works/OL45870364W",
+      "https://www.kirkusreviews.com/book-reviews/rebecca-yarros/threshing-day/"
+    ],
+    "audioReleaseDate": "2026-09-29",
+    "listenerRating": {
+      "source": "Audible",
+      "average": 4.8,
+      "count": 10677,
+      "narration": 4.8,
+      "checkedAt": "2026-12-17"
+    },
+    "availabilityNote": "This audiobook reaches Audiobooks.com on December 28, 2026. Until then it is sold elsewhere."
+  },
+  {
+    "id": "book-maya-seed-takes-root",
+    "slug": "maya-seed-takes-root",
+    "title": "MAYA: Seed Takes Root",
+    "subtitle": null,
+    "authors": [
+      "Anand Gandhi",
+      "Zain Memon"
+    ],
+    "narrators": [
+      "Hugo Weaving"
+    ],
+    "isbn13": "9781668157992",
+    "runtimeMinutes": 718,
+    "audioPublisher": "Simon & Schuster Audio",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "science-fiction"
+    ],
+    "coverPath": "/covers/9781668157992.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/maya-seed-takes-root/1023344",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0GQD954X4"
+    ],
+    "audioReleaseDate": "2026-08-25"
+  },
+  {
+    "id": "book-this-movie-doesnt-end-the-way-we-want",
+    "slug": "this-movie-doesnt-end-the-way-we-want",
+    "title": "This Movie Doesn't End the Way We Want",
+    "subtitle": null,
+    "authors": [
+      "Hailey Piper"
+    ],
+    "narrators": [
+      "Jeremy Carlisle Parker"
+    ],
+    "isbn13": "9798331939304",
+    "runtimeMinutes": 654,
+    "audioPublisher": "Tantor Media",
+    "releaseYear": 2026,
+    "seriesName": null,
+    "seriesNumber": null,
+    "genres": [
+      "horror"
+    ],
+    "coverPath": "/covers/9798331939304.jpg",
+    "coverSource": "publisher",
+    "coverCredit": "Audiobook cover art from the publisher",
+    "availableOnAudiobooksCom": true,
+    "audiobooksComCheckedAt": "2026-12-17",
+    "audiobooksComUrl": "https://www.audiobooks.com/audiobook/this-movie-doesnt-end-the-way-we-want/1064201",
+    "factSourceUrls": [
+      "https://www.audible.com/pd/B0H2NNYMLR"
+    ],
+    "audioReleaseDate": "2026-09-15"
+  }
+]

@@ -1,0 +1,369 @@
+[
+  {
+    "id": "plan-abc-1",
+    "serviceId": "svc-audiobooks-com",
+    "name": "1 credit a month",
+    "priceCents": 1495,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 1,
+    "listeningHours": null,
+    "includes": [
+      "One premium credit each month",
+      "Monthly VIP Rewards pick",
+      "Member Deals and a Family Plan",
+      "Credit books stay yours if you cancel"
+    ],
+    "sourceUrl": "https://www.audiobooks.com/pricing",
+    "verifiedAt": "2026-12-18",
+    "sortOrder": 1
+  },
+  {
+    "id": "plan-abc-2",
+    "serviceId": "svc-audiobooks-com",
+    "name": "2 credits a month",
+    "priceCents": null,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 2,
+    "listeningHours": null,
+    "includes": [
+      "Two premium credits each month",
+      "Monthly VIP Rewards selection"
+    ],
+    "sourceUrl": "https://www.audiobooks.com/pricing",
+    "verifiedAt": null,
+    "sortOrder": 2
+  },
+  {
+    "id": "plan-abc-3",
+    "serviceId": "svc-audiobooks-com",
+    "name": "3 credits a month",
+    "priceCents": null,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 3,
+    "listeningHours": null,
+    "includes": [
+      "Three premium credits each month",
+      "Monthly VIP Rewards selection"
+    ],
+    "sourceUrl": "https://www.audiobooks.com/pricing",
+    "verifiedAt": null,
+    "sortOrder": 3
+  },
+  {
+    "id": "plan-audible-pp1",
+    "serviceId": "svc-audible",
+    "name": "Premium Plus",
+    "priceCents": 1495,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 1,
+    "listeningHours": null,
+    "includes": [
+      "One credit each month for any premium title",
+      "Plus Catalog of included titles",
+      "Credit books stay yours if you cancel"
+    ],
+    "sourceUrl": "https://www.audible.com/ep/title-plus",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 1
+  },
+  {
+    "id": "plan-audible-pp2",
+    "serviceId": "svc-audible",
+    "name": "Premium Plus, 2 credits",
+    "priceCents": 2295,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 2,
+    "listeningHours": null,
+    "includes": [
+      "Two credits each month",
+      "Plus Catalog of included titles"
+    ],
+    "sourceUrl": "https://www.audible.com/ep/title-plus",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 2
+  },
+  {
+    "id": "plan-audible-pp-annual",
+    "serviceId": "svc-audible",
+    "name": "Premium Plus annual",
+    "priceCents": 14950,
+    "currency": "USD",
+    "billingPeriod": "year",
+    "region": "US",
+    "creditsPerPeriod": 12,
+    "listeningHours": null,
+    "includes": [
+      "12 credits a year",
+      "Plus Catalog of included titles"
+    ],
+    "sourceUrl": "https://www.audible.com/ep/title-plus",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 3
+  },
+  {
+    "id": "plan-audible-standard",
+    "serviceId": "svc-audible",
+    "name": "Standard",
+    "priceCents": 899,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 1,
+    "listeningHours": null,
+    "includes": [
+      "One title a month, yours while you stay a member",
+      "A smaller included library with some Audible Originals"
+    ],
+    "sourceUrl": "https://www.audible.com/whatis",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 4
+  },
+  {
+    "id": "plan-spotify-premium",
+    "serviceId": "svc-spotify",
+    "name": "Premium Individual",
+    "priceCents": 1299,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": null,
+    "listeningHours": 15,
+    "includes": [
+      "15 hours of audiobook listening a month",
+      "Ad free music and podcasts",
+      "Unused hours do not roll over"
+    ],
+    "sourceUrl": "https://www.spotify.com/us/premium/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 1
+  },
+  {
+    "currency": "USD",
+    "region": "US",
+    "verifiedAt": "2026-12-07",
+    "sourceUrl": "https://www.spotify.com/us/premium/",
+    "id": "plan-spotify-duo",
+    "serviceId": "svc-spotify",
+    "name": "Premium Duo",
+    "priceCents": 1899,
+    "billingPeriod": "month",
+    "creditsPerPeriod": null,
+    "listeningHours": 15,
+    "includes": [
+      "Two Premium accounts",
+      "15 audiobook hours a month for the plan manager only"
+    ],
+    "sortOrder": 2
+  },
+  {
+    "currency": "USD",
+    "region": "US",
+    "verifiedAt": "2026-12-07",
+    "sourceUrl": "https://www.spotify.com/us/premium/",
+    "id": "plan-spotify-family",
+    "serviceId": "svc-spotify",
+    "name": "Premium Family",
+    "priceCents": 2199,
+    "billingPeriod": "month",
+    "creditsPerPeriod": null,
+    "listeningHours": 15,
+    "includes": [
+      "Up to six Premium accounts",
+      "15 audiobook hours a month for the plan manager only"
+    ],
+    "sortOrder": 3
+  },
+  {
+    "currency": "USD",
+    "region": "US",
+    "verifiedAt": "2026-12-07",
+    "sourceUrl": "https://www.spotify.com/us/premium/",
+    "id": "plan-spotify-student",
+    "serviceId": "svc-spotify",
+    "name": "Premium Student",
+    "priceCents": 699,
+    "billingPeriod": "month",
+    "creditsPerPeriod": null,
+    "listeningHours": null,
+    "includes": [
+      "Ad free music and podcasts",
+      "No audiobook hours included"
+    ],
+    "sortOrder": 4
+  },
+  {
+    "id": "plan-spotify-audiobooks-plus",
+    "serviceId": "svc-spotify",
+    "name": "Audiobooks+ add on",
+    "priceCents": null,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": null,
+    "listeningHours": 15,
+    "includes": [
+      "15 more hours a month on top of Premium",
+      "Plan managers can add it for Duo and Family members"
+    ],
+    "sourceUrl": "https://www.spotify.com/us/audiobooks/",
+    "verifiedAt": null,
+    "sortOrder": 5
+  },
+  {
+    "id": "plan-spotify-access",
+    "serviceId": "svc-spotify",
+    "name": "Audiobooks Access",
+    "priceCents": 999,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": null,
+    "listeningHours": 15,
+    "includes": [
+      "15 hours of audiobook listening a month",
+      "For listeners on Spotify's free tier"
+    ],
+    "sourceUrl": "https://www.spotify.com/us/audiobooks/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 6
+  },
+  {
+    "id": "plan-libro-1",
+    "serviceId": "svc-librofm",
+    "name": "1 credit a month",
+    "priceCents": 1499,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 1,
+    "listeningHours": null,
+    "includes": [
+      "One credit each month",
+      "30% off extra audiobooks",
+      "Credits never expire"
+    ],
+    "sourceUrl": "https://libro.fm/membership",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 1
+  },
+  {
+    "id": "plan-libro-2",
+    "serviceId": "svc-librofm",
+    "name": "2 credits a month",
+    "priceCents": 2399,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 2,
+    "listeningHours": null,
+    "includes": [
+      "Two credits each month",
+      "30% off extra audiobooks"
+    ],
+    "sourceUrl": "https://libro.fm/membership",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 2
+  },
+  {
+    "id": "plan-libro-annual",
+    "serviceId": "svc-librofm",
+    "name": "Annual, 12 credits",
+    "priceCents": 16999,
+    "currency": "USD",
+    "billingPeriod": "year",
+    "region": "US",
+    "creditsPerPeriod": 12,
+    "listeningHours": null,
+    "includes": [
+      "12 credits a year"
+    ],
+    "sourceUrl": "https://libro.fm/membership",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 3
+  },
+  {
+    "id": "plan-everand-standard",
+    "serviceId": "svc-everand",
+    "name": "Standard",
+    "priceCents": 1199,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 1,
+    "listeningHours": null,
+    "includes": [
+      "1 premium title a month through unlocks",
+      "More than 20,000 titles included without unlocks",
+      "30 day free trial"
+    ],
+    "sourceUrl": "https://www.everand.com/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 1
+  },
+  {
+    "id": "plan-everand-plus",
+    "serviceId": "svc-everand",
+    "name": "Plus",
+    "priceCents": 1699,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 3,
+    "listeningHours": null,
+    "includes": [
+      "3 unlocks a month",
+      "More than 20,000 titles included without unlocks",
+      "30 day free trial"
+    ],
+    "sourceUrl": "https://www.everand.com/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 2
+  },
+  {
+    "id": "plan-everand-deluxe",
+    "serviceId": "svc-everand",
+    "name": "Deluxe",
+    "priceCents": 2899,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": 5,
+    "listeningHours": null,
+    "includes": [
+      "5 unlocks a month",
+      "More than 20,000 titles included without unlocks",
+      "30 day free trial"
+    ],
+    "sourceUrl": "https://www.everand.com/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 3
+  },
+  {
+    "id": "plan-libby-free",
+    "serviceId": "svc-libby",
+    "name": "Library card",
+    "priceCents": 0,
+    "currency": "USD",
+    "billingPeriod": "month",
+    "region": "US",
+    "creditsPerPeriod": null,
+    "listeningHours": null,
+    "includes": [
+      "Borrow audiobooks and ebooks your library licenses",
+      "Holds for titles that are checked out"
+    ],
+    "sourceUrl": "https://libbyapp.com/",
+    "verifiedAt": "2026-12-07",
+    "sortOrder": 1
+  }
+]

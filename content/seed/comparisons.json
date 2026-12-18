@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cmp-abc-audible",
+    "slug": "audiobooks-com-vs-audible",
+    "serviceA": "audiobooks-com",
+    "serviceB": "audible",
+    "title": "Audiobooks.com vs Audible",
+    "dek": "Both charge $14.95 for one credit a month. The difference is in the extras and what you keep.",
+    "categories": [
+      {
+        "label": "Price for one book a month",
+        "winner": "tie",
+        "note": "Both list $14.95 a month for one credit."
+      },
+      {
+        "label": "Free trial",
+        "winner": "a",
+        "note": "Audiobooks.com includes three titles in its 30 day trial; Audible usually includes one credit."
+      },
+      {
+        "label": "Catalog",
+        "winner": "b",
+        "note": "Audible has Audible Originals and exclusives you will not find on Audiobooks.com."
+      },
+      {
+        "label": "App",
+        "winner": "b",
+        "note": "Audible's app has more extras, such as clips and Alexa support."
+      },
+      {
+        "label": "Sharing with family",
+        "winner": "a",
+        "note": "Audiobooks.com's Family Plan adds two household members with their own bookmarks and permissions; Audible shares libraries between two adults through Amazon Household."
+      },
+      {
+        "label": "Monthly extras",
+        "winner": "tie",
+        "note": "VIP Rewards on Audiobooks.com against the Plus Catalog on Audible Premium Plus."
+      },
+      {
+        "label": "Books on our site",
+        "winner": "tie",
+        "note": "Of the 116 audiobooks we review, 115 were for sale on both when we checked in December 2026."
+      }
+    ],
+    "verdict": "Pick Audiobooks.com if you want a simple credit plan with a free bonus pick each month and a generous trial. Pick Audible if Audible Originals matter to you or you want the most polished app.",
+    "pickA": "You want a bonus VIP pick every month and a three book trial.",
+    "pickB": "You want Audible Originals, Alexa support and the widest choice.",
+    "status": "published",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "cmp-audible-spotify",
+    "slug": "audible-vs-spotify",
+    "serviceA": "audible",
+    "serviceB": "spotify",
+    "title": "Audible vs Spotify",
+    "dek": "Owning books against renting hours. Which one costs less depends on how much you listen.",
+    "categories": [
+      {
+        "label": "Price",
+        "winner": "b",
+        "note": "Spotify Premium is $12.99 and includes music; Audible Premium Plus is $14.95."
+      },
+      {
+        "label": "Keep books after cancelling",
+        "winner": "a",
+        "note": "Premium Plus credit books are yours; Spotify hours leave nothing behind."
+      },
+      {
+        "label": "Heavy listening",
+        "winner": "a",
+        "note": "A long book can use most of Spotify's 15 hours in one go."
+      },
+      {
+        "label": "Catalog",
+        "winner": "a",
+        "note": "Audible has more titles and its own originals."
+      },
+      {
+        "label": "Extras",
+        "winner": "b",
+        "note": "Music and podcasts come with Spotify."
+      }
+    ],
+    "verdict": "If you already pay for Spotify Premium, try the included hours first. If you finish more than one long book a month or want to keep what you listen to, Audible Premium Plus is the better fit.",
+    "pickA": "You want to keep your books and listen to long titles.",
+    "pickB": "You already pay for Premium and listen to one book a month or less.",
+    "status": "published",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "cmp-abc-spotify",
+    "slug": "audiobooks-com-vs-spotify",
+    "serviceA": "audiobooks-com",
+    "serviceB": "spotify",
+    "title": "Audiobooks.com vs Spotify",
+    "dek": "A dedicated audiobook service against audiobooks bundled into your music app.",
+    "categories": [
+      {
+        "label": "Price",
+        "winner": "b",
+        "note": "Spotify Premium is $12.99 with music included; Audiobooks.com is $14.95."
+      },
+      {
+        "label": "Keep books",
+        "winner": "a",
+        "note": "Credit books stay in your Audiobooks.com library after you cancel."
+      },
+      {
+        "label": "Free trial",
+        "winner": "a",
+        "note": "Audiobooks.com offers 30 days with three titles; Spotify trials vary."
+      },
+      {
+        "label": "Long books",
+        "winner": "a",
+        "note": "One credit covers a book of any length; hours run out."
+      },
+      {
+        "label": "Extras",
+        "winner": "b",
+        "note": "Music and podcasts are part of Spotify Premium."
+      }
+    ],
+    "verdict": "Audiobooks.com is the better pick for people who mainly want audiobooks and like keeping them. Spotify makes sense if you already pay for Premium and listen lightly.",
+    "pickA": "Audiobooks are your main thing and you like owning them.",
+    "pickB": "Music comes first and audiobooks are a side habit.",
+    "status": "published",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "cmp-libro-audible",
+    "slug": "libro-fm-vs-audible",
+    "serviceA": "libro-fm",
+    "serviceB": "audible",
+    "title": "Libro.fm vs Audible",
+    "dek": "Nearly the same price for a credit. One supports independent bookstores, the other has the bigger shelf.",
+    "categories": [
+      {
+        "label": "Price for one credit",
+        "winner": "b",
+        "note": "Audible is $14.95 a month; Libro.fm is $14.99."
+      },
+      {
+        "label": "Credits",
+        "winner": "a",
+        "note": "Libro.fm credits never expire."
+      },
+      {
+        "label": "Catalog",
+        "winner": "b",
+        "note": "Audible Originals and exclusives are only on Audible."
+      },
+      {
+        "label": "Free trial",
+        "winner": "b",
+        "note": "Audible usually offers 30 days free; Libro.fm has no standing trial."
+      },
+      {
+        "label": "Who your money supports",
+        "winner": "a",
+        "note": "Libro.fm shares profits with the bookstore you pick."
+      }
+    ],
+    "verdict": "Libro.fm is the choice if supporting independent bookstores matters to you and you want credits that never expire. Audible wins on catalog and on trying before paying.",
+    "pickA": "You want to support a local bookstore and keep flexible credits.",
+    "pickB": "You want the biggest catalog and a free trial first.",
+    "status": "published",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "cmp-everand-audible",
+    "slug": "everand-vs-audible",
+    "serviceA": "everand",
+    "serviceB": "audible",
+    "title": "Everand vs Audible",
+    "dek": "Reading and listening in one app, against a dedicated audiobook service.",
+    "categories": [
+      {
+        "label": "Entry price",
+        "winner": "a",
+        "note": "Everand Standard is $11.99; Audible Premium Plus is $14.95."
+      },
+      {
+        "label": "Ebooks included",
+        "winner": "a",
+        "note": "Everand includes ebooks; Audible is audio first."
+      },
+      {
+        "label": "Keep books",
+        "winner": "b",
+        "note": "Audible Premium Plus credit books are yours; Everand unlocks end with the subscription."
+      },
+      {
+        "label": "Catalog",
+        "winner": "b",
+        "note": "Audible has more audiobooks and its own originals."
+      },
+      {
+        "label": "Premium titles per month",
+        "winner": "a",
+        "note": "Everand Plus gives three unlocks for $16.99."
+      }
+    ],
+    "verdict": "Everand suits people who move between reading and listening and do not need to own anything. Audible suits dedicated listeners who want a permanent library.",
+    "pickA": "You read ebooks as much as you listen.",
+    "pickB": "You want a permanent audiobook library.",
+    "status": "published",
+    "updatedAt": "2026-12-07"
+  }
+]

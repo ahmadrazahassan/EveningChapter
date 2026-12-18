@@ -1,0 +1,1 @@
+A book that everybody likes makes for a short evening. The best choices for a group are the ones where two sensible people can finish the same chapter and fall out over it. We picked these from the reviews: each of them splits listeners, and each has a question at its center that has no right answer.

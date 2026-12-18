@@ -1,0 +1,2600 @@
+[
+  {
+    "id": "rev-atmosphere",
+    "bookId": "book-atmosphere",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A love story set inside the 1980s space shuttle program, built around a mission that goes wrong. Julia Whelan and Kristen DiMercurio share the reading, and Taylor Jenkins Reid adds a note at the end.",
+    "listeningNotes": null,
+    "bestFor": "You like big emotional novels with real history underneath",
+    "skipIf": "You want hard science fiction rather than a romance",
+    "listenIfYouLiked": [
+      "The Seven Husbands of Evelyn Hugo",
+      "Daisy Jones & The Six",
+      "The Martian"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-onyx-storm",
+    "bookId": "book-onyx-storm",
+    "authorId": "editor",
+    "scoreStory": 3.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The third Empyrean book widens the map and raises the stakes for Violet and Xaden, then ends on a cliffhanger. Four narrators carry a long, busy story.",
+    "listeningNotes": null,
+    "bestFor": "You finished Iron Flame and need to know what happens next",
+    "skipIf": "You have not read the first two books, or you dislike cliffhangers",
+    "listenIfYouLiked": [
+      "Fourth Wing",
+      "A Court of Thorns and Roses"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-sunrise-on-the-reaping",
+    "bookId": "book-sunrise-on-the-reaping",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The Hunger Games prequel about Haymitch Abernathy and the Second Quarter Quell. Darker and more political than the original trilogy, and read with real feeling by Jefferson White.",
+    "listeningNotes": null,
+    "bestFor": "You loved the trilogy and want the story behind its saddest character",
+    "skipIf": "You want a hopeful book: this one knows how it ends",
+    "listenIfYouLiked": [
+      "The Hunger Games",
+      "Red Rising"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-katabasis",
+    "bookId": "book-katabasis",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two rival Cambridge graduate students walk into Hell to rescue the professor who made their lives miserable. Clever, strange and very R. F. Kuang.",
+    "listeningNotes": null,
+    "bestFor": "You enjoy dark academia, logic puzzles and myth",
+    "skipIf": "Long passages of academic argument test your patience",
+    "listenIfYouLiked": [
+      "Babel",
+      "Piranesi",
+      "The Name of the Wind"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-great-big-beautiful-life",
+    "bookId": "book-great-big-beautiful-life",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two writers compete for the right to tell a reclusive heiress's life story on a Georgia island. Emily Henry's most layered novel so far, read by Julia Whelan.",
+    "listeningNotes": null,
+    "bestFor": "You want a romance with a family saga folded inside it",
+    "skipIf": "You want pure rom com banter from start to finish",
+    "listenIfYouLiked": [
+      "Funny Story",
+      "The Seven Husbands of Evelyn Hugo"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-god-of-the-woods",
+    "bookId": "book-the-god-of-the-woods",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A girl vanishes from a summer camp in the Adirondacks in 1975, years after her brother disappeared from the same woods. A patient, layered mystery about money, class and families.",
+    "listeningNotes": null,
+    "bestFor": "You like mysteries told from many points of view",
+    "skipIf": "You want a fast thriller with a twist every chapter",
+    "listenIfYouLiked": [
+      "Where the Crawdads Sing",
+      "The Thursday Murder Club"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-everything-is-tuberculosis",
+    "bookId": "book-everything-is-tuberculosis",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "John Green tells the history of the world's deadliest infectious disease through one young patient in Sierra Leone. Warm, angry and clear, read by the author.",
+    "listeningNotes": null,
+    "bestFor": "You like history that explains the present",
+    "skipIf": "You are looking for something light",
+    "listenIfYouLiked": [
+      "Sapiens",
+      "Killers of the Flower Moon"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-bury-our-bones-in-the-midnight-soil",
+    "bookId": "book-bury-our-bones-in-the-midnight-soil",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Three women, three centuries and one hunger: a vampire novel about love, freedom and what it costs. Julia Whelan, Katie Leung and Marisa Calin each voice one woman.",
+    "listeningNotes": null,
+    "bestFor": "You like literary fantasy with a slow, sensual build",
+    "skipIf": "You want a plot driven horror story",
+    "listenIfYouLiked": [
+      "Circe",
+      "The Ministry of Time"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-not-quite-dead-yet",
+    "bookId": "book-not-quite-dead-yet",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Jet Mason survives an attack on Halloween night but has a week to live, so she sets out to solve her own murder. A twisty small town mystery with plenty of dark humor.",
+    "listeningNotes": null,
+    "bestFor": "You like puzzle mysteries with a ticking clock",
+    "skipIf": "You prefer cozy mysteries with no gore at all",
+    "listenIfYouLiked": [
+      "The Thursday Murder Club",
+      "Gone Girl"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-never-flinch",
+    "bookId": "book-never-flinch",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Holly Gibney guards a feminist speaker on tour while a detective hunts a killer bent on revenge. Two cases, one tense Stephen King crime novel.",
+    "listeningNotes": null,
+    "bestFor": "You followed Holly through The Outsider and Holly",
+    "skipIf": "You want supernatural Stephen King: this one is grounded crime",
+    "listenIfYouLiked": [
+      "The Silent Patient",
+      "Gone Girl"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-emperor-of-gladness",
+    "bookId": "book-the-emperor-of-gladness",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A lost young man and an elderly widow with dementia form an unlikely family in a run down Connecticut town. Ocean Vuong writes about work, care and addiction with great tenderness.",
+    "listeningNotes": null,
+    "bestFor": "You love character driven literary fiction",
+    "skipIf": "You need a strong plot to keep going",
+    "listenIfYouLiked": [
+      "Demon Copperhead",
+      "Remarkably Bright Creatures"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-empire-of-ai",
+    "bookId": "book-empire-of-ai",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An investigative history of OpenAI and the costs of the race to build artificial intelligence, from boardrooms in San Francisco to data workers in Kenya. Read by the reporter who wrote it.",
+    "listeningNotes": null,
+    "bestFor": "You want to understand the companies behind the AI boom",
+    "skipIf": "You want a technical guide to how AI works",
+    "listenIfYouLiked": [
+      "The Anxious Generation",
+      "Shoe Dog"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-james",
+    "bookId": "book-james",
+    "authorId": "editor",
+    "scoreStory": 5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Adventures of Huckleberry Finn retold by Jim, who turns out to be the sharpest mind on the river. Funny, furious and unforgettable, and Dominic Hoffman's reading is a highlight.",
+    "listeningNotes": null,
+    "bestFor": "You want one of the most talked about novels of recent years",
+    "skipIf": "Scenes of brutal violence are too much for you right now",
+    "listenIfYouLiked": [
+      "Demon Copperhead",
+      "Lincoln in the Bardo"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-women",
+    "bookId": "book-the-women",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A young nurse from California serves in Vietnam and comes home to a country that will not admit women were there. Big, emotional historical fiction, read by Julia Whelan.",
+    "listeningNotes": null,
+    "bestFor": "You like sweeping historical novels with a strong heroine",
+    "skipIf": "You prefer understated writing",
+    "listenIfYouLiked": [
+      "Where the Crawdads Sing",
+      "The Covenant of Water"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-intermezzo",
+    "bookId": "book-intermezzo",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two very different brothers grieve their father in their own ways. Sally Rooney's warmest novel, read by Éanna Hardwicke.",
+    "listeningNotes": null,
+    "bestFor": "You enjoy close, quiet novels about relationships",
+    "skipIf": "Long internal monologues without quotation marks bother you",
+    "listenIfYouLiked": [
+      "Normal People",
+      "Tomorrow, and Tomorrow, and Tomorrow"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-wedding-people",
+    "bookId": "book-the-wedding-people",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A woman checks into a Newport hotel planning to end her life and finds it booked for a wedding. Sharp, funny and kind about hard things.",
+    "listeningNotes": null,
+    "bestFor": "You like dark comedy with a big heart",
+    "skipIf": "A suicide plot line is a difficult subject for you right now",
+    "listenIfYouLiked": [
+      "Lessons in Chemistry",
+      "Funny Story"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-funny-story",
+    "bookId": "book-funny-story",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two people dumped for each other's partners become roommates in a lakeside Michigan town. Emily Henry at her warmest, read by Julia Whelan.",
+    "listeningNotes": null,
+    "bestFor": "You want a cozy, funny romance",
+    "skipIf": "You do not enjoy romance as a genre",
+    "listenIfYouLiked": [
+      "Great Big Beautiful Life",
+      "Lessons in Chemistry"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-ministry-of-time",
+    "bookId": "book-the-ministry-of-time",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A civil servant is assigned to look after a Victorian polar explorer brought into the present. Part romance, part comedy, part spy story.",
+    "listeningNotes": null,
+    "bestFor": "You like genre mashups with sharp, funny writing",
+    "skipIf": "You want rigorous time travel rules",
+    "listenIfYouLiked": [
+      "The Hitchhiker's Guide to the Galaxy",
+      "Atmosphere"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-wager",
+    "bookId": "book-the-wager",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A British warship wrecks off Patagonia in 1741, and the survivors tell two very different stories about what happened next. True history that plays like a thriller.",
+    "listeningNotes": null,
+    "bestFor": "You like true adventure stories and courtroom drama",
+    "skipIf": "You find naval detail dry",
+    "listenIfYouLiked": [
+      "Killers of the Flower Moon",
+      "Sapiens"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-fourth-wing",
+    "bookId": "book-fourth-wing",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A frail young woman is forced into a war college where cadets bond with dragons or die trying. Fast, romantic and hugely popular, read by Rebecca Soler and Teddy Hamilton.",
+    "listeningNotes": null,
+    "bestFor": "You want a page turner with dragons and romance",
+    "skipIf": "Explicit scenes or heavy romance tropes put you off",
+    "listenIfYouLiked": [
+      "A Court of Thorns and Roses",
+      "Onyx Storm"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-silent-patient",
+    "bookId": "book-the-silent-patient",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A famous painter shoots her husband and never speaks again, and a therapist becomes obsessed with making her talk. A quick, twisty thriller with two well matched narrators.",
+    "listeningNotes": null,
+    "bestFor": "You want a short thriller you can finish in a weekend",
+    "skipIf": "You guess twists easily and hate when you are right",
+    "listenIfYouLiked": [
+      "Gone Girl",
+      "The Housemaid"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-gone-girl",
+    "bookId": "book-gone-girl",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A wife disappears on her fifth anniversary and her husband looks guiltier by the day. Julia Whelan and Kirby Heyborne voice the two unreliable halves of a modern classic.",
+    "listeningNotes": null,
+    "bestFor": "You like dark, clever thrillers about marriage",
+    "skipIf": "You need likable characters",
+    "listenIfYouLiked": [
+      "The Silent Patient",
+      "The Housemaid"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-housemaid",
+    "bookId": "book-the-housemaid",
+    "authorId": "editor",
+    "scoreStory": 3.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A young woman with a prison record takes a live in job with a wealthy Long Island family, and her attic room locks from the outside. Pure, addictive suspense.",
+    "listeningNotes": null,
+    "bestFor": "You want a fast, twisty thriller that does not ask much",
+    "skipIf": "You want polished prose or subtle characters",
+    "listenIfYouLiked": [
+      "The Silent Patient",
+      "Gone Girl"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-and-then-there-were-none",
+    "bookId": "book-and-then-there-were-none",
+    "authorId": "editor",
+    "scoreStory": 5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Ten strangers on an island, a nursery rhyme and no way off. Agatha Christie's best selling mystery, read by Dan Stevens.",
+    "listeningNotes": null,
+    "bestFor": "You want the blueprint for every locked room thriller",
+    "skipIf": "You are put off by dated attitudes in older books",
+    "listenIfYouLiked": [
+      "The Thursday Murder Club",
+      "The Silent Patient"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-a-court-of-thorns-and-roses",
+    "bookId": "book-a-court-of-thorns-and-roses",
+    "authorId": "editor",
+    "scoreStory": 3.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A huntress kills a wolf in the woods and pays for it by being taken to a faerie court. The book that started a romantasy wave, read by Jennifer Ikeda.",
+    "listeningNotes": null,
+    "bestFor": "You enjoy fairy tale retellings and slow burn romance",
+    "skipIf": "You prefer fantasy with less romance and more politics",
+    "listenIfYouLiked": [
+      "Fourth Wing",
+      "Circe"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-mistborn-the-final-empire",
+    "bookId": "book-mistborn-the-final-empire",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A street thief joins a crew planning to overthrow an immortal emperor in a world of ash and mist. A heist story with one of fantasy's best magic systems.",
+    "listeningNotes": null,
+    "bestFor": "You like clever magic systems and found family crews",
+    "skipIf": "You want a short book: this one runs over 24 hours",
+    "listenIfYouLiked": [
+      "The Name of the Wind",
+      "Red Rising"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-name-of-the-wind",
+    "bookId": "book-the-name-of-the-wind",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A legendary hero, now hiding as an innkeeper, tells his own story from the start. Lyrical, absorbing and famously unfinished as a series.",
+    "listeningNotes": null,
+    "bestFor": "You love long, immersive fantasy told in first person",
+    "skipIf": "Waiting years for a third book would drive you mad",
+    "listenIfYouLiked": [
+      "Mistborn",
+      "Katabasis"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-wind-and-truth",
+    "bookId": "book-wind-and-truth",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The fifth Stormlight Archive novel squeezes ten world changing days into a 62 hour audiobook. Kate Reading and Michael Kramer return as narrators.",
+    "listeningNotes": null,
+    "bestFor": "You have read the first four Stormlight books",
+    "skipIf": "You are new to Brandon Sanderson: start elsewhere",
+    "listenIfYouLiked": [
+      "Mistborn",
+      "Dune"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-hunger-games",
+    "bookId": "book-the-hunger-games",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Katniss Everdeen volunteers for a televised fight to the death to save her sister. Still gripping, and Tatiana Maslany gives it a fresh, urgent voice.",
+    "listeningNotes": null,
+    "bestFor": "You want a fast, smart story for teens and adults alike",
+    "skipIf": "Violence involving young people upsets you",
+    "listenIfYouLiked": [
+      "Sunrise on the Reaping",
+      "Red Rising"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-red-rising",
+    "bookId": "book-red-rising",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A miner on Mars learns his whole life was a lie and infiltrates the ruling class to tear it down. Brutal, fast and read with fire by Tim Gerard Reynolds.",
+    "listeningNotes": null,
+    "bestFor": "You want a fast paced space opera with big twists",
+    "skipIf": "Graphic violence is a deal breaker",
+    "listenIfYouLiked": [
+      "The Hunger Games",
+      "Dune"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-leviathan-wakes",
+    "bookId": "book-leviathan-wakes",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A ship captain and a burned out detective follow two threads that lead to something alien in the asteroid belt. The first Expanse novel, read by Jefferson Mays.",
+    "listeningNotes": null,
+    "bestFor": "You like grounded space opera with a noir edge",
+    "skipIf": "You want a single short book: this starts a nine book series",
+    "listenIfYouLiked": [
+      "Red Rising",
+      "All Systems Red"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-all-systems-red",
+    "bookId": "book-all-systems-red",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A security robot that hacked its own controls just wants to watch its shows, but its humans keep almost dying. Short, funny and surprisingly moving.",
+    "listeningNotes": null,
+    "bestFor": "You want a complete story in about three hours",
+    "skipIf": "You want epic world building",
+    "listenIfYouLiked": [
+      "The Hitchhiker's Guide to the Galaxy",
+      "Leviathan Wakes"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-hitchhikers-guide-to-the-galaxy",
+    "bookId": "book-the-hitchhikers-guide-to-the-galaxy",
+    "authorId": "editor",
+    "scoreStory": 5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Earth is demolished for a hyperspace bypass and Arthur Dent is rescued in his dressing gown. Stephen Fry reads one of the funniest books ever written.",
+    "listeningNotes": null,
+    "bestFor": "You want something clever and silly in under six hours",
+    "skipIf": "Absurd humor leaves you cold",
+    "listenIfYouLiked": [
+      "All Systems Red",
+      "The Ministry of Time"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-tomorrow-and-tomorrow-and-tomorrow",
+    "bookId": "book-tomorrow-and-tomorrow-and-tomorrow",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two childhood friends build video games together over thirty years of love, rivalry and loss. A big, warm novel about creative partnership.",
+    "listeningNotes": null,
+    "bestFor": "You like long friendship stories, gaming or not",
+    "skipIf": "You want a fast plot",
+    "listenIfYouLiked": [
+      "Intermezzo",
+      "Lessons in Chemistry"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-remarkably-bright-creatures",
+    "bookId": "book-remarkably-bright-creatures",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A widow who cleans an aquarium at night befriends a giant Pacific octopus who knows more than he lets on. Gentle, funny and quietly moving.",
+    "listeningNotes": null,
+    "bestFor": "You want a comforting story with a clever twist",
+    "skipIf": "Talking animal chapters sound too whimsical",
+    "listenIfYouLiked": [
+      "The Midnight Library",
+      "Lessons in Chemistry"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-covenant-of-water",
+    "bookId": "book-the-covenant-of-water",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Three generations of a family in Kerala, India, live with a strange curse: someone in every generation dies by drowning. Read by the author, a doctor, across 31 hours.",
+    "listeningNotes": null,
+    "bestFor": "You love long family sagas",
+    "skipIf": "You want a short listen",
+    "listenIfYouLiked": [
+      "Demon Copperhead",
+      "Pachinko"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-seven-husbands-of-evelyn-hugo",
+    "bookId": "book-the-seven-husbands-of-evelyn-hugo",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An aging Hollywood star finally tells the truth about her seven marriages to an unknown journalist. Glamorous, sad and very hard to stop.",
+    "listeningNotes": null,
+    "bestFor": "You like old Hollywood and secrets revealed slowly",
+    "skipIf": "You dislike stories told as one long interview",
+    "listenIfYouLiked": [
+      "Daisy Jones & The Six",
+      "Atmosphere"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-daisy-jones-and-the-six",
+    "bookId": "book-daisy-jones-and-the-six",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The rise and split of a 1970s rock band, told as an oral history by a full cast. One of the best examples of a novel that works better as audio.",
+    "listeningNotes": null,
+    "bestFor": "You want a full cast production that feels like a documentary",
+    "skipIf": "You prefer a single narrator",
+    "listenIfYouLiked": [
+      "The Seven Husbands of Evelyn Hugo",
+      "World War Z"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-born-a-crime",
+    "bookId": "book-born-a-crime",
+    "authorId": "editor",
+    "scoreStory": 5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Trevor Noah grew up in apartheid South Africa as the child of a Black mother and a white father, a relationship that was illegal. He reads it himself, switching between languages, and it is both very funny and deeply moving.",
+    "listeningNotes": null,
+    "bestFor": "You want a memoir that is a joy to hear out loud",
+    "skipIf": "You want a comedy special: this is a real life story first",
+    "listenIfYouLiked": [
+      "Greenlights",
+      "Bossypants"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-im-glad-my-mom-died",
+    "bookId": "book-im-glad-my-mom-died",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The former Nickelodeon star writes about childhood fame, an abusive mother and recovery, with a dry wit that keeps it bearable. She reads it herself.",
+    "listeningNotes": null,
+    "bestFor": "You like honest memoirs with dark humor",
+    "skipIf": "Eating disorders are a difficult topic for you",
+    "listenIfYouLiked": [
+      "Educated",
+      "Crying in H Mart"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-crying-in-h-mart",
+    "bookId": "book-crying-in-h-mart",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The musician behind Japanese Breakfast writes about losing her Korean mother and finding her again through food. Read by the author, tender and specific.",
+    "listeningNotes": null,
+    "bestFor": "You want a memoir about grief, food and identity",
+    "skipIf": "You are not ready for a book about a parent with cancer",
+    "listenIfYouLiked": [
+      "Educated",
+      "Becoming"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-shoe-dog",
+    "bookId": "book-shoe-dog",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Nike's founder tells how a running obsessed accountant built a shoe company on borrowed money and nerve. A business memoir that reads like an adventure.",
+    "listeningNotes": null,
+    "bestFor": "You like founder stories with real stakes",
+    "skipIf": "You want business advice in bullet points",
+    "listenIfYouLiked": [
+      "Greenlights",
+      "The Psychology of Money"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-bossypants",
+    "bookId": "book-bossypants",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Tina Fey on growing up, Saturday Night Live, 30 Rock and being a working mother, read by the author. Short and full of jokes that land better out loud.",
+    "listeningNotes": null,
+    "bestFor": "You want a funny, quick memoir",
+    "skipIf": "You want deep reflection rather than comedy",
+    "listenIfYouLiked": [
+      "Born a Crime",
+      "Greenlights"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-killers-of-the-flower-moon",
+    "bookId": "book-killers-of-the-flower-moon",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "In 1920s Oklahoma, members of the Osage Nation are murdered for their oil money, and a young FBI investigates. Three narrators carry three parts of a shocking true story.",
+    "listeningNotes": null,
+    "bestFor": "You like true crime with historical weight",
+    "skipIf": "Detailed accounts of murder are hard for you",
+    "listenIfYouLiked": [
+      "The Wager",
+      "Sapiens"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-psychology-of-money",
+    "bookId": "book-the-psychology-of-money",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Short chapters on why people make strange choices with money, and how to behave better. Clear, calm and useful at any income level.",
+    "listeningNotes": null,
+    "bestFor": "You want practical money thinking without spreadsheets",
+    "skipIf": "You want specific investment picks",
+    "listenIfYouLiked": [
+      "Atomic Habits",
+      "Four Thousand Weeks"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-four-thousand-weeks",
+    "bookId": "book-four-thousand-weeks",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An average life lasts about four thousand weeks, so stop trying to get everything done. A productivity book that argues against productivity, read by the author.",
+    "listeningNotes": null,
+    "bestFor": "You feel buried by to do lists",
+    "skipIf": "You want a step by step system",
+    "listenIfYouLiked": [
+      "Atomic Habits",
+      "Deep Work"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-never-split-the-difference",
+    "bookId": "book-never-split-the-difference",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A former FBI hostage negotiator explains the techniques he used in kidnappings and how they apply to salaries, rent and family arguments.",
+    "listeningNotes": null,
+    "bestFor": "You want practical negotiation tactics",
+    "skipIf": "War stories mixed with business advice annoy you",
+    "listenIfYouLiked": [
+      "Shoe Dog",
+      "Atomic Habits"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-outlive",
+    "bookId": "book-outlive",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A doctor argues medicine should prevent the chronic diseases that kill most of us, and sets out a plan built on exercise, sleep, nutrition and emotional health. Long and detailed, read by the author.",
+    "listeningNotes": null,
+    "bestFor": "You want a deep, practical guide to living well for longer",
+    "skipIf": "Long medical explanations will lose you",
+    "listenIfYouLiked": [
+      "Atomic Habits",
+      "Everything Is Tuberculosis"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-creative-act",
+    "bookId": "book-the-creative-act",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The music producer behind records for Johnny Cash, Adele and many others shares short reflections on making things. Read slowly by Rick Rubin himself.",
+    "listeningNotes": null,
+    "bestFor": "You make anything and want a calm push to keep going",
+    "skipIf": "You want concrete exercises and techniques",
+    "listenIfYouLiked": [
+      "Four Thousand Weeks",
+      "Greenlights"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-anxious-generation",
+    "bookId": "book-the-anxious-generation",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A social psychologist argues that smartphones and social media rewired childhood around 2010, and lays out four practical norms for families and schools.",
+    "listeningNotes": null,
+    "bestFor": "You are a parent, teacher or curious about teen mental health",
+    "skipIf": "You want a neutral survey of every side of the debate",
+    "listenIfYouLiked": [
+      "Deep Work",
+      "Empire of AI"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-deep-work",
+    "bookId": "book-deep-work",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Cal Newport makes the case for long, distraction free focus and gives four rules for building it into a working week.",
+    "listeningNotes": null,
+    "bestFor": "Your days disappear into email and chat",
+    "skipIf": "You already work in long quiet blocks",
+    "listenIfYouLiked": [
+      "Atomic Habits",
+      "Four Thousand Weeks"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-midnight-library",
+    "bookId": "book-midnight-library",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A woman between life and death gets to try the lives she did not live. A gentle novel about regret and second chances, read by Carey Mulligan.",
+    "listeningNotes": null,
+    "bestFor": "You want something reflective that never gets heavy",
+    "skipIf": "You dislike stories built around one big what if",
+    "listenIfYouLiked": [
+      "Remarkably Bright Creatures",
+      "Anxious People by Fredrik Backman"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-circe",
+    "bookId": "book-circe",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The witch from the Odyssey tells her own story, from a lonely childhood among the gods to exile on her island. Lyrical and fierce, read by Perdita Weeks.",
+    "listeningNotes": null,
+    "bestFor": "You love myths retold from a new angle",
+    "skipIf": "You want constant action",
+    "listenIfYouLiked": [
+      "Bury Our Bones in the Midnight Soil",
+      "The Song of Achilles"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-educated",
+    "bookId": "book-educated",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Tara Westover grew up in a survivalist family in Idaho with no school, and taught herself her way to a PhD. Julia Whelan reads an extraordinary memoir.",
+    "listeningNotes": null,
+    "bestFor": "You like memoirs about self invention",
+    "skipIf": "Family violence is hard for you to hear about",
+    "listenIfYouLiked": [
+      "I'm Glad My Mom Died",
+      "Born a Crime"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-thursday-murder-club",
+    "bookId": "book-thursday-murder-club",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Four friends in an English retirement village meet weekly to study cold cases, until a real murder lands on their doorstep. Cozy, funny and read by Lesley Manville.",
+    "listeningNotes": null,
+    "bestFor": "You want a warm mystery with gentle humor",
+    "skipIf": "You want gritty crime",
+    "listenIfYouLiked": [
+      "Not Quite Dead Yet",
+      "And Then There Were None"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-dune",
+    "bookId": "book-dune",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A noble family takes over a desert planet that holds the most valuable substance in the universe, and betrayal follows. A science fiction classic with a multi voice cast.",
+    "listeningNotes": null,
+    "bestFor": "You want a deep, immersive world for long drives",
+    "skipIf": "Invented vocabulary and slow openings put you off",
+    "listenIfYouLiked": [
+      "Red Rising",
+      "Leviathan Wakes"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-lessons-in-chemistry",
+    "bookId": "book-lessons-in-chemistry",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A chemist in the early 1960s is pushed out of her lab and ends up hosting a TV cooking show that teaches real science. Funny, angry and read by Miranda Raison.",
+    "listeningNotes": null,
+    "bestFor": "You like witty novels with a fighter at the center",
+    "skipIf": "Scenes of workplace sexual assault are difficult for you",
+    "listenIfYouLiked": [
+      "The Wedding People",
+      "Remarkably Bright Creatures"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-hobbit",
+    "bookId": "book-the-hobbit",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Bilbo Baggins leaves his comfortable hole for a quest with thirteen dwarves and a wizard. Andy Serkis reads it, Gollum included.",
+    "listeningNotes": null,
+    "bestFor": "You want a family friendly fantasy classic",
+    "skipIf": "You want modern pacing",
+    "listenIfYouLiked": [
+      "Harry Potter and the Sorcerer's Stone",
+      "The Name of the Wind"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-harry-potter-and-the-sorcerers-stone",
+    "bookId": "book-harry-potter-1",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An orphan learns on his eleventh birthday that he is a wizard. Jim Dale's famous reading gives every character a voice.",
+    "listeningNotes": null,
+    "bestFor": "You want a shared listen for the whole family",
+    "skipIf": "You already know it by heart and want something new",
+    "listenIfYouLiked": [
+      "The Hobbit",
+      "The Hunger Games"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-lincoln-in-the-bardo",
+    "bookId": "book-lincoln-in-the-bardo",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Abraham Lincoln visits the crypt of his young son, watched by a crowd of restless ghosts. A Booker Prize winner performed by a cast of 166 voices.",
+    "listeningNotes": null,
+    "bestFor": "You want the most ambitious audio production we know of",
+    "skipIf": "Fragmented, experimental storytelling frustrates you",
+    "listenIfYouLiked": [
+      "James",
+      "Daisy Jones & The Six"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-becoming",
+    "bookId": "book-becoming",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Michelle Obama on her childhood in Chicago, her career, her marriage and eight years in the White House, in her own voice.",
+    "listeningNotes": null,
+    "bestFor": "You want a warm, detailed memoir from the author herself",
+    "skipIf": "You want political inside detail more than personal story",
+    "listenIfYouLiked": [
+      "Born a Crime",
+      "Crying in H Mart"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-greenlights",
+    "bookId": "book-greenlights",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Matthew McConaughey's memoir of journals, road trips and life lessons, performed by the actor with plenty of drawl and sound effects.",
+    "listeningNotes": null,
+    "bestFor": "You want a memoir that works best as audio",
+    "skipIf": "Self help style life lessons make you roll your eyes",
+    "listenIfYouLiked": [
+      "Born a Crime",
+      "Bossypants"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-atomic-habits",
+    "bookId": "book-atomic-habits",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Small changes, repeated, add up to big results. A practical guide to building good habits and breaking bad ones, read by James Clear.",
+    "listeningNotes": null,
+    "bestFor": "You want one practical self improvement book",
+    "skipIf": "You have read a lot of habit books already",
+    "listenIfYouLiked": [
+      "Deep Work",
+      "The Psychology of Money"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-where-the-crawdads-sing",
+    "bookId": "book-where-the-crawdads-sing",
+    "authorId": "editor",
+    "scoreStory": 4,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A girl raised alone in the North Carolina marshes becomes the prime suspect in a local murder. Nature writing and courtroom drama, read by Cassandra Campbell.",
+    "listeningNotes": null,
+    "bestFor": "You like atmospheric stories with a mystery thread",
+    "skipIf": "You want a tight, fast thriller",
+    "listenIfYouLiked": [
+      "The God of the Woods",
+      "The Women"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-demon-copperhead",
+    "bookId": "book-demon-copperhead",
+    "authorId": "editor",
+    "scoreStory": 5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "David Copperfield moved to the Appalachian opioid crisis and told by a boy with a voice you will not forget. A Pulitzer Prize winner, read by Charlie Thurston.",
+    "listeningNotes": null,
+    "bestFor": "You want a big, powerful novel",
+    "skipIf": "Addiction and child neglect are hard topics for you",
+    "listenIfYouLiked": [
+      "James",
+      "The Emperor of Gladness"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-sapiens",
+    "bookId": "book-sapiens",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "How a mostly unremarkable ape came to rule the planet, told in big, provocative strokes. Derek Perkins reads it clearly across 15 hours.",
+    "listeningNotes": null,
+    "bestFor": "You like big picture history that sparks arguments",
+    "skipIf": "You want careful academic nuance",
+    "listenIfYouLiked": [
+      "Everything Is Tuberculosis",
+      "The Wager"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-world-war-z",
+    "bookId": "book-world-war-z",
+    "authorId": "editor",
+    "scoreStory": 4.5,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Survivors of a global zombie war tell their stories to a United Nations investigator. The Complete Edition uses a large cast and plays like a radio documentary.",
+    "listeningNotes": null,
+    "bestFor": "You want a full cast production that is gripping and smart",
+    "skipIf": "Zombie stories are not for you even when they are clever",
+    "listenIfYouLiked": [
+      "Daisy Jones & The Six",
+      "Leviathan Wakes"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-yesteryear",
+    "bookId": "book-yesteryear",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A tradwife influencer wakes up in 1855 and cannot tell if it is a prank, a show or something worse. Sharp, funny and built around a woman you will not like, which is why it won two Goodreads awards and still splits listeners.",
+    "listeningNotes": null,
+    "bestFor": "You enjoy satire and a narrator you would never want to meet",
+    "skipIf": "You need somebody to root for",
+    "listenIfYouLiked": [
+      "Gone Girl",
+      "The Mad Wife"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-calamity-club",
+    "bookId": "book-the-calamity-club",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Three women and an orphanage in Mississippi in 1933, from the author of The Help. Long, crowded and hard to stop, with a two person narration that readers voted audiobook of the year.",
+    "listeningNotes": null,
+    "bestFor": "You want to live with a set of characters for weeks",
+    "skipIf": "You like your historical fiction subtle",
+    "listenIfYouLiked": [
+      "The Women",
+      "Kin"
+    ],
+    "contentNotes": [
+      "child neglect",
+      "poverty"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-mad-mabel",
+    "bookId": "book-mad-mabel",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An 81 year old woman turns out to be the youngest convicted killer in Australian history. A dark, warm comedy about murder that won the 2026 Goodreads award for mystery.",
+    "listeningNotes": null,
+    "bestFor": "You want a crime story that leaves you cheerful",
+    "skipIf": "Strong language bothers you",
+    "listenIfYouLiked": [
+      "The Thursday Murder Club",
+      "Remarkably Bright Creatures"
+    ],
+    "contentNotes": [
+      "deaths in childhood",
+      "strong language"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-night-we-met",
+    "bookId": "book-the-night-we-met",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Larissa goes home with the wrong friend and spends a year finding out. A slow romance about loyalty and money, with two narrators whom romance listeners adore.",
+    "listeningNotes": null,
+    "bestFor": "You like longing, grown up problems and dual narration",
+    "skipIf": "Love triangles make you impatient",
+    "listenIfYouLiked": [
+      "Funny Story",
+      "Great Big Beautiful Life"
+    ],
+    "contentNotes": [
+      "a parent in hospital",
+      "financial hardship"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-threshing-day",
+    "bookId": "book-threshing-day",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Thirteen short stories about the day each cadet met a dragon, with thirteen narrators. A treat for Empyrean fans and nearly meaningless to anyone else.",
+    "listeningNotes": null,
+    "bestFor": "You have finished Onyx Storm and miss these people",
+    "skipIf": "You have not read the three novels",
+    "listenIfYouLiked": [
+      "Fourth Wing",
+      "Onyx Storm"
+    ],
+    "contentNotes": [
+      "violent deaths"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-midnight-train",
+    "bookId": "book-the-midnight-train",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A bookseller dies at 81 and rides back through his own life, unable to change any of it. Set in the world of The Midnight Library, sadder than that book and just as direct about its message.",
+    "listeningNotes": null,
+    "bestFor": "The Midnight Library comforted you",
+    "skipIf": "Sentimental stories annoy you",
+    "listenIfYouLiked": [
+      "The Midnight Library",
+      "Theo of Golden"
+    ],
+    "contentNotes": [
+      "death of the main character"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-kiss-slay-replay",
+    "bookId": "book-kiss-slay-replay",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A wedding, a masked killer and a time loop, used to get over a breakup. Fun, gory and uneven, and it won the Goodreads award for horror anyway.",
+    "listeningNotes": null,
+    "bestFor": "You like horror with jokes",
+    "skipIf": "Graphic killing puts you off",
+    "listenIfYouLiked": [
+      "She's a Doll",
+      "Not Quite Dead Yet"
+    ],
+    "contentNotes": [
+      "graphic violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-release-me",
+    "bookId": "book-release-me",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The second New Republic novel puts an assassin and the enemy she is falling for in the same small space. Full of tension, light on plot, and for readers who already know this world.",
+    "listeningNotes": null,
+    "bestFor": "You have read Watch Me",
+    "skipIf": "You are new to the Shatter Me books",
+    "listenIfYouLiked": [
+      "Fourth Wing",
+      "Sunrise on the Reaping"
+    ],
+    "contentNotes": [
+      "violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-london-falling",
+    "bookId": "book-london-falling",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A teenager who pretended to be a Russian oligarch's son falls from a London tower. Patrick Radden Keefe turns one family's loss into a portrait of a city that stopped asking where money comes from.",
+    "listeningNotes": null,
+    "bestFor": "You want serious true crime read by the reporter himself",
+    "skipIf": "You want a quick story with a firm answer",
+    "listenIfYouLiked": [
+      "The Wager",
+      "Killers of the Flower Moon"
+    ],
+    "contentNotes": [
+      "suicide",
+      "the death of a teenager"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-strangers",
+    "bookId": "book-strangers",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A husband of twenty years walks out in the first weeks of the pandemic and barely says why. Short, controlled and gripping, with a setting so wealthy that some listeners never forgave it.",
+    "listeningNotes": null,
+    "bestFor": "You want a memoir you can finish in two sittings",
+    "skipIf": "Privilege would stop you caring",
+    "listenIfYouLiked": [
+      "Famesick",
+      "Educated"
+    ],
+    "contentNotes": [
+      "divorce"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-aint-nobodys-fool",
+    "bookId": "book-aint-nobodys-fool",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A warm, well sourced biography that takes Dolly Parton seriously. Best for people who know the hits and not much else.",
+    "listeningNotes": null,
+    "bestFor": "You want the whole life in one book",
+    "skipIf": "You already own the Dolly Parton shelf",
+    "listenIfYouLiked": [
+      "Becoming",
+      "Bossypants"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-good-people",
+    "bookId": "book-good-people",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A girl drowns, a community talks, and her family never gets a word in. Told entirely through witnesses and performed by a full cast, it was Audible's audiobook of the year.",
+    "listeningNotes": null,
+    "bestFor": "You want something to argue about afterward",
+    "skipIf": "You need a mystery to be solved",
+    "listenIfYouLiked": [
+      "Daisy Jones & The Six",
+      "The God of the Woods"
+    ],
+    "contentNotes": [
+      "the death of a teenager",
+      "discussion of honor killing"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-famesick",
+    "bookId": "book-famesick",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Lena Dunham on being famous and being ill at the same time, and how similar they turned out to be. Frank, funny and read in a flat voice that you will either love or not.",
+    "listeningNotes": null,
+    "bestFor": "You like memoirs that do not ask to be liked",
+    "skipIf": "Medical detail makes you queasy",
+    "listenIfYouLiked": [
+      "I'm Glad My Mom Died",
+      "You with the Sad Eyes"
+    ],
+    "contentNotes": [
+      "chronic illness and surgery",
+      "addiction"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-kin",
+    "bookId": "book-kin",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two motherless girls from Louisiana grow into very different lives in the Jim Crow South. The most beautiful writing on this year's list, and the winner of the Kirkus Prize.",
+    "listeningNotes": null,
+    "bestFor": "You read for sentences and for friendship",
+    "skipIf": "You want a fast plot",
+    "listenIfYouLiked": [
+      "The Women",
+      "James"
+    ],
+    "contentNotes": [
+      "racism",
+      "loss of a parent"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-my-husbands-wife",
+    "bookId": "book-my-husbands-wife",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A woman comes home from a run to find somebody else living as her. Three actors, sound effects and more twists than the story can quite hold.",
+    "listeningNotes": null,
+    "bestFor": "You read thrillers to be fooled",
+    "skipIf": "You want the plot to add up, or you fall asleep to audiobooks",
+    "listenIfYouLiked": [
+      "Gone Girl",
+      "The Silent Patient"
+    ],
+    "contentNotes": [
+      "strong language"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-vigil",
+    "bookId": "book-vigil",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A spirit comes to comfort a dying oil baron who thinks he has nothing to regret. Short, strange and performed beautifully by Judy Greer, Stephen Root and a cast.",
+    "listeningNotes": null,
+    "bestFor": "You already like George Saunders",
+    "skipIf": "You need things to happen",
+    "listenIfYouLiked": [
+      "Lincoln in the Bardo",
+      "Everything Was Beautiful and Nothing Hurt"
+    ],
+    "contentNotes": [
+      "death and dying"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-half-his-age",
+    "bookId": "book-half-his-age",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A 17 year old pursues her married teacher in Jennette McCurdy's first novel. Raw and uncomfortable on purpose, strongest when it looks at the girl's mother.",
+    "listeningNotes": null,
+    "bestFor": "You can take a difficult subject told from the inside",
+    "skipIf": "A sexual relationship between a teacher and a minor is a hard no",
+    "listenIfYouLiked": [
+      "I'm Glad My Mom Died",
+      "Intermezzo"
+    ],
+    "contentNotes": [
+      "sexual abuse of a minor",
+      "explicit sex"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "mature": true
+  },
+  {
+    "id": "rev-theo-of-golden",
+    "bookId": "book-theo-of-golden",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A stranger buys the portraits in a coffeehouse and gives them to the people in them. Slow, kind and openly moral, it is the word of mouth hit of the year for a reason.",
+    "listeningNotes": null,
+    "bestFor": "You want something gentle for a hard month",
+    "skipIf": "You want tension, or no hint of religion",
+    "listenIfYouLiked": [
+      "Remarkably Bright Creatures",
+      "The Correspondent"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-whistler",
+    "bookId": "book-whistler",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A woman of 53 runs into the stepfather she lost at nine. A quiet, exact novel about people who matter for longer than they stay, read by Ann Patchett herself.",
+    "listeningNotes": null,
+    "bestFor": "You loved Tom Lake or The Dutch House",
+    "skipIf": "You need a performer rather than an author at the microphone",
+    "listenIfYouLiked": [
+      "The Correspondent",
+      "Intermezzo"
+    ],
+    "contentNotes": [
+      "a serious car accident"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-dear-debbie",
+    "bookId": "book-dear-debbie",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "An advice columnist loses her job, her garden feature and her patience on the same day. Freida McFadden in a comic mood, with Julia Whelan and January LaVoy enjoying it.",
+    "listeningNotes": null,
+    "bestFor": "You want a thriller that makes you laugh",
+    "skipIf": "You come to McFadden for menace",
+    "listenIfYouLiked": [
+      "The Housemaid",
+      "Mad Mabel"
+    ],
+    "contentNotes": [
+      "violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-intruder",
+    "bookId": "book-the-intruder",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A teacher, a cabin, a hurricane and a girl with blood on her clothes. One of Freida McFadden's sadder books, and better for it.",
+    "listeningNotes": null,
+    "bestFor": "You want a storm and a locked door",
+    "skipIf": "You do not want to hear about child abuse",
+    "listenIfYouLiked": [
+      "The Housemaid",
+      "It's Not Her"
+    ],
+    "contentNotes": [
+      "child abuse and neglect"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-divorce",
+    "bookId": "book-the-divorce",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A wife thrown out of her own home starts watching the woman who replaced her. Three excellent narrators, none of whose characters can be trusted.",
+    "listeningNotes": null,
+    "bestFor": "You like unreliable narrators in threes",
+    "skipIf": "Bad decisions make you shout at your phone",
+    "listenIfYouLiked": [
+      "Gone Girl",
+      "My Husband's Wife"
+    ],
+    "contentNotes": [
+      "stalking",
+      "violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-its-not-her",
+    "bookId": "book-its-not-her",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A couple is murdered at a lake resort and their daughter is missing. A solid mystery let down, for many listeners, by the way it is read.",
+    "listeningNotes": null,
+    "bestFor": "You can try the sample first",
+    "skipIf": "An overwrought performance would spoil it for you",
+    "listenIfYouLiked": [
+      "The God of the Woods",
+      "The Intruder"
+    ],
+    "contentNotes": [
+      "murder of family members"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-secrets-we-hide",
+    "bookId": "book-the-secrets-we-hide",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two sisters who do not trust each other investigate the murder of a detective in a town full of their relatives. Dark, detailed crime with a narrator fans swear by.",
+    "listeningNotes": null,
+    "bestFor": "You want a long, serious police story",
+    "skipIf": "Violence and strong language are a problem",
+    "listenIfYouLiked": [
+      "Ironwood",
+      "The God of the Woods"
+    ],
+    "contentNotes": [
+      "domestic violence",
+      "a child is shot",
+      "strong language"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-stripped-down",
+    "bookId": "book-stripped-down",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Podcaster Bunnie Xo on abuse, addiction, sex work and getting out. Listeners give it five stars or one, and hardly anything in between.",
+    "listeningNotes": null,
+    "bestFor": "You want it raw and in her own voice",
+    "skipIf": "Explicit sexual detail or swearing would make you stop",
+    "listenIfYouLiked": [
+      "You with the Sad Eyes",
+      "Born a Crime"
+    ],
+    "contentNotes": [
+      "childhood sexual abuse",
+      "addiction",
+      "explicit sexual content"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "mature": true
+  },
+  {
+    "id": "rev-you-with-the-sad-eyes",
+    "bookId": "book-you-with-the-sad-eyes",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Christina Applegate looks back from the bed where multiple sclerosis has put her. Honest to the point of pain, and not really about television.",
+    "listeningNotes": null,
+    "bestFor": "You want truth more than anecdotes",
+    "skipIf": "You are hoping for stories from the set",
+    "listenIfYouLiked": [
+      "I'm Glad My Mom Died",
+      "Famesick"
+    ],
+    "contentNotes": [
+      "child abuse",
+      "addiction",
+      "abusive relationships",
+      "serious illness"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-ironwood",
+    "bookId": "book-ironwood",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A police ambush goes wrong on Catalina Island and leads to a cold case shared with Renée Ballard. Very good procedural, with an ending that stops in mid air.",
+    "listeningNotes": null,
+    "bestFor": "You like the island and the detective",
+    "skipIf": "Cliffhangers make you angry",
+    "listenIfYouLiked": [
+      "The Hollow",
+      "The Secrets We Hide"
+    ],
+    "contentNotes": [
+      "gun violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-hollow",
+    "bookId": "book-the-hollow",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Harry Bosch investigates a death in the children's home where he grew up. The most personal Bosch novel in years, read by the actor who played him.",
+    "listeningNotes": null,
+    "bestFor": "You have been with Bosch for a while",
+    "skipIf": "You have never met him: start at the beginning",
+    "listenIfYouLiked": [
+      "Ironwood",
+      "London Falling"
+    ],
+    "contentNotes": [
+      "abuse of children in care"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-partita",
+    "bookId": "book-partita",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A piano teacher gets a call from the man she gave everything up for. Barbara Kingsolver in a minor key, with real piano recordings inside the audiobook.",
+    "listeningNotes": null,
+    "bestFor": "You love music, or a love story told in hindsight",
+    "skipIf": "You want another Demon Copperhead",
+    "listenIfYouLiked": [
+      "Whistler",
+      "Demon Copperhead"
+    ],
+    "contentNotes": [
+      "suicide of a sibling",
+      "child abuse"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-murder-at-the-grand-alpine-hotel",
+    "bookId": "book-murder-at-the-grand-alpine-hotel",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Lucy Foley sends Miss Marple to a snowbound hotel in the Alps. A clever mystery that feels more like Foley than like Agatha Christie.",
+    "listeningNotes": null,
+    "bestFor": "You want a snowed in mystery with a strong cast",
+    "skipIf": "You are devoted to the original Miss Marple",
+    "listenIfYouLiked": [
+      "And Then There Were None",
+      "The Thursday Murder Club"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-astral-library",
+    "bookId": "book-the-astral-library",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A foster care survivor finds a library where you can move into a book. A lovely idea, handled a little too quickly, and narrated by the excellent Saskia Maarleveld.",
+    "listeningNotes": null,
+    "bestFor": "You have strong feelings about libraries",
+    "skipIf": "You want Kate Quinn the historical novelist",
+    "listenIfYouLiked": [
+      "The Midnight Library",
+      "Is This a Cry for Help?"
+    ],
+    "contentNotes": [
+      "strong language"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-caller-unknown",
+    "bookId": "book-caller-unknown",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A mother must commit a crime to get her kidnapped daughter back, and that is only the first half. Strong on love, weak on Texas.",
+    "listeningNotes": null,
+    "bestFor": "You care more about relationships than procedure",
+    "skipIf": "Slow starts and shaky accents bother you",
+    "listenIfYouLiked": [
+      "The Intruder",
+      "Not Quite Dead Yet"
+    ],
+    "contentNotes": [
+      "kidnapping",
+      "gun violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-mad-wife",
+    "bookId": "book-the-mad-wife",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A perfect 1950s housewife starts to notice things, and people start to notice her. A sad, angry novel about what used to be called hysteria.",
+    "listeningNotes": null,
+    "bestFor": "You want historical fiction with a twist",
+    "skipIf": "You are looking for something hopeful",
+    "listenIfYouLiked": [
+      "Lessons in Chemistry",
+      "Yesteryear"
+    ],
+    "contentNotes": [
+      "mental illness after childbirth",
+      "medical mistreatment"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-cold-zero",
+    "bookId": "book-cold-zero",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A sabotaged airliner goes down near the North Pole with something on board that three governments want. More survival story than spy thriller.",
+    "listeningNotes": null,
+    "bestFor": "You want ice, engines and a race",
+    "skipIf": "You came for Scot Harvath",
+    "listenIfYouLiked": [
+      "The Wager",
+      "Project Hail Mary"
+    ],
+    "contentNotes": [
+      "violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-peck-and-peck",
+    "bookId": "book-peck-and-peck",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A young man goes to work for a poetry magazine run by feuding twins who burn what they reject. Charming or exhausting, depending on the listener, and the numbers show it.",
+    "listeningNotes": null,
+    "bestFor": "You have a weakness for small, doomed magazines",
+    "skipIf": "You want Lessons in Chemistry again",
+    "listenIfYouLiked": [
+      "Lessons in Chemistry",
+      "Remarkably Bright Creatures"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-american-hagwon",
+    "bookId": "book-american-hagwon",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A Korean family loses everything in 1997 and starts again in California, inside the world of private tutoring schools. Min Jin Lee's first novel since Pachinko, read superbly according to almost everybody.",
+    "listeningNotes": null,
+    "bestFor": "You love long family sagas",
+    "skipIf": "You want Pachinko again",
+    "listenIfYouLiked": [
+      "The Covenant of Water",
+      "Kin"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-daddy-issues",
+    "bookId": "book-daddy-issues",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Sofia Franklyn tells her side of the Call Her Daddy split, and quite a lot about what came before. Quick, candid and one sided, as she would admit.",
+    "listeningNotes": null,
+    "bestFor": "You have lost a best friend in public or in private",
+    "skipIf": "Vocal fry drives you out of the room",
+    "listenIfYouLiked": [
+      "Strangers",
+      "Stripped Down"
+    ],
+    "contentNotes": [
+      "abusive relationships",
+      "drug use"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "mature": true
+  },
+  {
+    "id": "rev-everything-was-beautiful-and-nothing-hurt",
+    "bookId": "book-everything-was-beautiful-and-nothing-hurt",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Death lives in a small British flat and makes friends with the midwife across the hall. A gentle, very sad novel about ordinary lives ending.",
+    "listeningNotes": null,
+    "bestFor": "You want a good cry",
+    "skipIf": "You are in fresh grief, or you listen to fall asleep",
+    "listenIfYouLiked": [
+      "The Midnight Train",
+      "Vigil"
+    ],
+    "contentNotes": [
+      "many deaths, some described closely"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-forget-you-saw-her",
+    "bookId": "book-forget-you-saw-her",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A woman searches for the daughter she gave up at birth, guided by dreams that may not be dreams. A ghost story with a thriller's pace.",
+    "listeningNotes": null,
+    "bestFor": "You liked The Lovely Bones",
+    "skipIf": "You want a purely realistic mystery",
+    "listenIfYouLiked": [
+      "The God of the Woods",
+      "It's Not Her"
+    ],
+    "contentNotes": [
+      "violence against women",
+      "adoption and loss"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-daughter-of-egypt",
+    "bookId": "book-daughter-of-egypt",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "The woman who was first into Tutankhamun's tomb goes looking for an erased female pharaoh. Absorbing history with a narration that divides listeners.",
+    "listeningNotes": null,
+    "bestFor": "You like novels that send you to the encyclopedia",
+    "skipIf": "Dual timelines tire you out",
+    "listenIfYouLiked": [
+      "Circe",
+      "The Wager"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-if-anyone-builds-it-everyone-dies",
+    "bookId": "book-if-anyone-builds-it-everyone-dies",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Two researchers argue that superhuman AI would kill everyone, and that nobody should build it. Clear, alarming and disputed by people who work in the field.",
+    "listeningNotes": null,
+    "bestFor": "You want the strongest version of the argument",
+    "skipIf": "You want data more than reasoning",
+    "listenIfYouLiked": [
+      "Empire of AI",
+      "The Anxious Generation"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-shes-a-doll",
+    "bookId": "book-shes-a-doll",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A murdered girl comes back as a porcelain doll to deal with the boy who did it. Gleeful, furious and still waiting to be discovered.",
+    "listeningNotes": null,
+    "bestFor": "You like horror that is on your side",
+    "skipIf": "Slow, painful revenge is not your idea of fun",
+    "listenIfYouLiked": [
+      "Kiss Slay Replay",
+      "Not Quite Dead Yet"
+    ],
+    "contentNotes": [
+      "violence against women",
+      "graphic revenge"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-maya-seed-takes-root",
+    "bookId": "book-maya-seed-takes-root",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A world where the internet grows on trees and the people who tend them decide what everyone wants. Ambitious science fiction read by Hugo Weaving.",
+    "listeningNotes": null,
+    "bestFor": "You enjoy learning a new world from scratch",
+    "skipIf": "You listen while doing something else",
+    "listenIfYouLiked": [
+      "Dune",
+      "Red Rising"
+    ],
+    "contentNotes": [],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-this-movie-doesnt-end-the-way-we-want",
+    "bookId": "book-this-movie-doesnt-end-the-way-we-want",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Three girls went to see a film and one came out. Thirty years later she goes looking for it. A promising cursed film story with no track record yet.",
+    "listeningNotes": null,
+    "bestFor": "You like being early",
+    "skipIf": "You wait for reviews before you spend a credit",
+    "listenIfYouLiked": [
+      "Kiss Slay Replay",
+      "She's a Doll"
+    ],
+    "contentNotes": [
+      "missing children",
+      "graphic horror"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-correspondent",
+    "bookId": "book-the-correspondent",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A retired lawyer in her seventies reveals herself through the letters she sends, and the ones she does not. Funny, sharp and quietly devastating, with a cast of readers.",
+    "listeningNotes": null,
+    "bestFor": "You want one book to give to everybody",
+    "skipIf": "A quiet first hour would lose you",
+    "listenIfYouLiked": [
+      "Whistler",
+      "Theo of Golden"
+    ],
+    "contentNotes": [
+      "the death of a child",
+      "grief"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-my-friends",
+    "bookId": "book-my-friends",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A girl inherits a famous painting and the story of the four teenagers behind it. Fredrik Backman at full strength, which is more than some people can take.",
+    "listeningNotes": null,
+    "bestFor": "You liked Anxious People and own tissues",
+    "skipIf": "You find Backman too much already",
+    "listenIfYouLiked": [
+      "Tomorrow, and Tomorrow, and Tomorrow",
+      "Theo of Golden"
+    ],
+    "contentNotes": [
+      "child abuse",
+      "addiction",
+      "death of a friend"
+    ],
+    "bestSpeed": null,
+    "featured": true,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-the-secret-of-secrets",
+    "bookId": "book-the-secret-of-secrets",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "Robert Langdon in Prague, in love and in trouble, in a thriller about where the mind lives. Very long and very much what you expect.",
+    "listeningNotes": null,
+    "bestFor": "You enjoyed The Da Vinci Code",
+    "skipIf": "You have no patience for lectures",
+    "listenIfYouLiked": [
+      "The Wager",
+      "Sapiens"
+    ],
+    "contentNotes": [
+      "violence"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-is-this-a-cry-for-help",
+    "bookId": "book-is-this-a-cry-for-help",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A librarian comes back from a breakdown to a row about banned books. Calm on the surface, funny underneath and kind throughout.",
+    "listeningNotes": null,
+    "bestFor": "You like odd, logical heroines",
+    "skipIf": "You want a tidy plot",
+    "listenIfYouLiked": [
+      "The Astral Library",
+      "The Wedding People"
+    ],
+    "contentNotes": [
+      "mental illness",
+      "the death of a former partner"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rev-falling-for-her",
+    "bookId": "book-falling-for-her",
+    "authorId": "editor",
+    "scoreStory": null,
+    "scoreNarration": null,
+    "scoreProduction": null,
+    "verdict": "A rich runaway wife becomes the worst nanny a small town detective has ever hired. Spicy, silly comfort for people who know they like this sort of thing.",
+    "listeningNotes": null,
+    "bestFor": "You read for banter",
+    "skipIf": "You have never enjoyed a romance",
+    "listenIfYouLiked": [
+      "The Night We Met",
+      "Funny Story"
+    ],
+    "contentNotes": [
+      "explicit sex"
+    ],
+    "bestSpeed": null,
+    "featured": false,
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "mature": true
+  }
+]

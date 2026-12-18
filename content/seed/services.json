@@ -1,0 +1,621 @@
+[
+  {
+    "id": "svc-audiobooks-com",
+    "slug": "audiobooks-com",
+    "name": "Audiobooks.com",
+    "websiteUrl": "https://www.audiobooks.com/",
+    "affiliateLinkSlug": "audiobooks-com",
+    "logoPath": "/logos/audiobooks-com.png",
+    "tagline": "One premium book a month to keep, plus a monthly pick from a members only shelf.",
+    "bestFor": "Best for one book a month",
+    "skipIf": "You finish three or more books every month and want one flat price.",
+    "model": "credits",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU"
+    ],
+    "regionNote": "Sold in many countries. Prices on this site are for the United States.",
+    "ownerCompany": "Storytel Group",
+    "freeTrialDays": 30,
+    "trialTerms": "The standard offer is a 30 day free trial with your first premium audiobook plus two bonus VIP Rewards titles. On December 18, 2026 the site was also running a limited time offer for new customers: two months for $1 in total, with one audiobook and one VIP book each month, then $14.95 a month. Cancel during a free trial and you lose the books picked with trial credits.",
+    "keepsBooksAfterCancel": true,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 4,
+        "note": "$14.95 for a book you keep is the going rate, and the VIP Rewards pick adds a second listen most months."
+      },
+      {
+        "criterion": "catalog",
+        "score": 4,
+        "note": "Big publisher catalogs are well covered. Audible Originals and Audible exclusives are not there."
+      },
+      {
+        "criterion": "app",
+        "score": 4,
+        "note": "Covers the basics: speed control, sleep timer, downloads, CarPlay and Android Auto."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 4,
+        "note": "One, two and three credit plans, top up credits when you run out, and books bought with credits stay yours if you cancel."
+      },
+      {
+        "criterion": "trial",
+        "score": 4.5,
+        "note": "A 30 day trial with three titles to try, and cancelling is allowed at any time."
+      },
+      {
+        "criterion": "extras",
+        "score": 4.5,
+        "note": "VIP Rewards each month, Member Deals, a Family Plan and more than 10,000 free titles in the app."
+      }
+    ],
+    "verdict": "Audiobooks.com is a straightforward credit service: one premium book a month for $14.95, yours to keep, with a free VIP Rewards pick, Member Deals and a Family Plan on top. It suits steady listeners who finish one or two books a month and do not need Audible Originals.",
+    "pros": [
+      "Books bought with credits stay in your library after you cancel",
+      "A free VIP Rewards title every month on top of your credit",
+      "Family Plan: add two people in your household to your account",
+      "Member Deals with two audiobooks for one credit",
+      "30 day trial includes three titles"
+    ],
+    "cons": [
+      "No Audible Originals or Audible exclusives",
+      "Cancel during the trial and the trial books go too",
+      "Website memberships cannot be cancelled inside the app",
+      "VIP Rewards titles disappear if you leave"
+    ],
+    "trialNotes": null,
+    "pastel": "mint",
+    "illustrationPath": "/images/service-audiobooks-com.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-18",
+    "factsVerifiedAt": "2026-12-18",
+    "factSourceUrls": [
+      "https://www.audiobooks.com/pricing",
+      "https://www.audiobooks.com/faqs",
+      "https://www.audiobooks.com/2monthsfor1",
+      "https://www.publishersweekly.com/pw/by-topic/industry-news/industry-deals/article/87893-sweden-s-storytel-buys-audiobooks-com.html"
+    ],
+    "sortOrder": 1
+  },
+  {
+    "id": "svc-audible",
+    "slug": "audible",
+    "name": "Audible",
+    "websiteUrl": "https://www.audible.com/",
+    "affiliateLinkSlug": "audible",
+    "logoPath": "/logos/audible.svg",
+    "tagline": "The largest name in audiobooks, with Audible Originals and two very different plans.",
+    "bestFor": "Best for Audible Originals",
+    "skipIf": "You want to keep every book after cancelling but pick the cheaper Standard plan.",
+    "model": "mixed",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU",
+      "DE",
+      "FR",
+      "IT",
+      "ES",
+      "IN",
+      "JP",
+      "BR"
+    ],
+    "regionNote": "Sold in many countries. Prices on this site are for the United States.",
+    "ownerCompany": "Amazon",
+    "freeTrialDays": 30,
+    "trialTerms": "New members usually get 30 days free. Amazon Prime members and returning members sometimes see different offers, so check the sign up page before you start.",
+    "keepsBooksAfterCancel": true,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 3.5,
+        "note": "Premium Plus costs the same as most credit plans; Standard is cheaper but you lose its books when you leave."
+      },
+      {
+        "criterion": "catalog",
+        "score": 5,
+        "note": "The widest choice we know of, plus Audible Originals you will not find elsewhere."
+      },
+      {
+        "criterion": "app",
+        "score": 4.5,
+        "note": "Polished player with clips, bookmarks, chapter lists and Alexa support."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 3.5,
+        "note": "Two very different plans, but unused credits are generally lost when you cancel."
+      },
+      {
+        "criterion": "trial",
+        "score": 4,
+        "note": "A clear 30 day trial for most new members; cancelling happens on the website."
+      },
+      {
+        "criterion": "extras",
+        "score": 4.5,
+        "note": "Premium Plus includes the Plus Catalog of included titles, originals and podcasts."
+      }
+    ],
+    "verdict": "Audible has the biggest shelf and the best app, and Premium Plus at $14.95 lets you keep every credit book for good. The newer $8.99 Standard plan is cheaper, but its monthly book is only yours while you stay subscribed, so read the fine print before choosing it.",
+    "pros": [
+      "Huge catalog, including Audible Originals",
+      "Premium Plus books are yours to keep after cancelling",
+      "Plus Catalog of included titles with Premium Plus",
+      "Strong app with Alexa, CarPlay and Android Auto support"
+    ],
+    "cons": [
+      "Standard plan books disappear when you cancel",
+      "Unused credits are generally lost when you cancel",
+      "Cancelling happens on the website, not in the iPhone app",
+      "Audible Plus closed to new members in March 2026"
+    ],
+    "trialNotes": null,
+    "pastel": "butter",
+    "illustrationPath": "/images/service-audible.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://www.audible.com/ep/title-plus",
+      "https://www.audible.com/whatis",
+      "https://help.audible.com/s/article/before-you-cancel-your-audible-membership",
+      "https://9to5mac.com/2026/03/03/audible-expands-subscription-options-with-cheaper-standard-membership-tier/"
+    ],
+    "sortOrder": 2
+  },
+  {
+    "id": "svc-spotify",
+    "slug": "spotify",
+    "name": "Spotify",
+    "websiteUrl": "https://www.spotify.com/us/audiobooks/",
+    "affiliateLinkSlug": "spotify",
+    "logoPath": "/logos/spotify.svg",
+    "tagline": "Premium comes with 15 hours of audiobooks a month, right next to your music.",
+    "bestFor": "Already pay for Spotify",
+    "skipIf": "You listen to more than one long book a month and do not want to buy extra hours.",
+    "model": "hours",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU",
+      "IE",
+      "NZ",
+      "FR",
+      "DE",
+      "NL",
+      "SE"
+    ],
+    "regionNote": "Audiobooks in Premium are offered in selected countries. Prices on this site are for the United States.",
+    "ownerCompany": "Spotify Technology S.A.",
+    "freeTrialDays": null,
+    "trialTerms": "On December 7, 2026 Spotify offered new Premium Individual members three months for $0, ending December 31, 2026, then $12.99 a month. Offers change often, so check the Premium page.",
+    "keepsBooksAfterCancel": false,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 4.5,
+        "note": "If you already pay for Premium, 15 hours of audiobooks costs you nothing extra."
+      },
+      {
+        "criterion": "catalog",
+        "score": 4,
+        "note": "Spotify says the subscriber catalog runs past 250,000 titles, with many bestsellers included."
+      },
+      {
+        "criterion": "app",
+        "score": 4,
+        "note": "Good player inside an app you already know, though audiobooks share space with music and podcasts."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 3,
+        "note": "Hours reset monthly and do not roll over; extra hours cost more."
+      },
+      {
+        "criterion": "trial",
+        "score": 3,
+        "note": "Premium trials come and go; there is no audiobook specific trial."
+      },
+      {
+        "criterion": "extras",
+        "score": 4.5,
+        "note": "Music and podcasts in the same subscription."
+      }
+    ],
+    "verdict": "For people who already pay for Spotify Premium, the 15 included hours are a real perk and cover one average length book most months. Heavy listeners will hit the cap quickly, and nothing stays with you if you cancel.",
+    "pros": [
+      "15 hours of audiobooks included with Premium",
+      "Music, podcasts and audiobooks in one app",
+      "Audiobooks+ add on for listeners who want more hours"
+    ],
+    "cons": [
+      "Hours run out fast on long books",
+      "No books to keep after you cancel",
+      "On Duo and Family plans only the plan manager gets audiobook hours",
+      "Premium Student does not include audiobook hours"
+    ],
+    "trialNotes": null,
+    "pastel": "lavender",
+    "illustrationPath": "/images/service-spotify.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://www.spotify.com/us/premium/",
+      "https://support.spotify.com/us/article/audiobooks-premium-plans/",
+      "https://support.spotify.com/us/article/audiobooks-plus/",
+      "https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/"
+    ],
+    "sortOrder": 3
+  },
+  {
+    "id": "svc-librofm",
+    "slug": "libro-fm",
+    "name": "Libro.fm",
+    "websiteUrl": "https://libro.fm/",
+    "affiliateLinkSlug": "libro-fm",
+    "logoPath": "/logos/libro-fm.png",
+    "tagline": "A credit membership that shares its profits with the independent bookstore you choose.",
+    "bestFor": "Supports local bookstores",
+    "skipIf": "You want a long free trial before you pay anything.",
+    "model": "credits",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU",
+      "NZ",
+      "IE"
+    ],
+    "regionNote": "Prices vary by country. Prices on this site are for the United States.",
+    "ownerCompany": "Libro.fm",
+    "freeTrialDays": null,
+    "trialTerms": "No standing free trial. Libro.fm runs sign up promotions from time to time, so check the membership page.",
+    "keepsBooksAfterCancel": true,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 3.5,
+        "note": "$14.99 a month for one credit, plus 30% off extra purchases for members."
+      },
+      {
+        "criterion": "catalog",
+        "score": 4,
+        "note": "Wide publisher catalog. No Audible Originals or Audible exclusives."
+      },
+      {
+        "criterion": "app",
+        "score": 3.5,
+        "note": "Simple and dependable player with the essentials."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 4.5,
+        "note": "Credits never expire, and an annual plan arrived in January 2026."
+      },
+      {
+        "criterion": "trial",
+        "score": 2.5,
+        "note": "No standing free trial, which makes trying it a paid decision."
+      },
+      {
+        "criterion": "extras",
+        "score": 4,
+        "note": "Each purchase supports the independent bookstore you pick."
+      }
+    ],
+    "verdict": "Libro.fm costs about the same as other credit plans and sends part of every purchase to an independent bookstore you choose. Credits never expire and your books stay yours. The trade off is no standing free trial.",
+    "pros": [
+      "Supports the independent bookstore you choose",
+      "Credits never expire",
+      "Books stay in your library for good",
+      "Annual plan for 12 credits"
+    ],
+    "cons": [
+      "No standing free trial",
+      "No Audible Originals",
+      "Fewer app extras than Audible"
+    ],
+    "trialNotes": null,
+    "pastel": "sky",
+    "illustrationPath": "/images/service-librofm.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://libro.fm/membership",
+      "https://support.libro.fm/support/solutions/articles/48001182729-how-do-memberships-work-",
+      "https://www.publishersweekly.com/pw/print/20260126/99512-libro-fm-launches-annual-subscription-reports-strong-growth-in-2025.html"
+    ],
+    "sortOrder": 4
+  },
+  {
+    "id": "svc-storytel",
+    "slug": "storytel",
+    "name": "Storytel",
+    "websiteUrl": "https://www.storytel.com/",
+    "affiliateLinkSlug": "storytel",
+    "logoPath": "/logos/storytel.png",
+    "tagline": "A streaming style audiobook app from Sweden, sold in about 28 countries across Europe, the Middle East, Asia and Latin America.",
+    "bestFor": "Listeners outside the US",
+    "skipIf": "You live in the United States. Storytel's US business runs as Audiobooks.com.",
+    "model": "mixed",
+    "regions": [
+      "SE",
+      "NO",
+      "FI",
+      "IS",
+      "EE",
+      "NL",
+      "BE",
+      "DE",
+      "FR",
+      "ES",
+      "IT",
+      "PL",
+      "BG",
+      "TR",
+      "IL",
+      "AE",
+      "SA",
+      "EG",
+      "IN",
+      "ID",
+      "SG",
+      "TH",
+      "KR",
+      "BR",
+      "MX",
+      "AR",
+      "CL",
+      "CO"
+    ],
+    "regionNote": "Not offered in the United States, the United Kingdom, Canada or Australia. Storytel serves the US through Audiobooks.com, which it owns.",
+    "ownerCompany": "Storytel Group",
+    "freeTrialDays": null,
+    "trialTerms": "Trial length and plans differ by country. Check the Storytel site for your market.",
+    "keepsBooksAfterCancel": false,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 4,
+        "note": "Streaming style plans can be good value in the markets where they are sold."
+      },
+      {
+        "criterion": "catalog",
+        "score": 3.5,
+        "note": "Strong local language catalogs; English selection depends on the country."
+      },
+      {
+        "criterion": "app",
+        "score": 4,
+        "note": "Clean streaming app with offline downloads and a kids mode."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 4,
+        "note": "Monthly plans you can change or stop."
+      },
+      {
+        "criterion": "trial",
+        "score": 3,
+        "note": "Trials exist in many markets but terms vary."
+      },
+      {
+        "criterion": "extras",
+        "score": 3.5,
+        "note": "Ebooks are included in some markets."
+      }
+    ],
+    "verdict": "Storytel is worth a look if you live in one of its markets and listen in a local language as well as English. It is not offered in the United States, where the same company runs Audiobooks.com instead.",
+    "pros": [
+      "Strong local language catalogs",
+      "Streaming style listening in many markets",
+      "Offline downloads"
+    ],
+    "cons": [
+      "Not offered in the United States",
+      "Plans and prices differ by country",
+      "Nothing to keep after you cancel"
+    ],
+    "trialNotes": null,
+    "pastel": "peach",
+    "illustrationPath": "/images/service-storytel.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://www.storytel.com/store-select",
+      "https://en.wikipedia.org/wiki/Storytel",
+      "https://www.publishersweekly.com/pw/by-topic/industry-news/industry-deals/article/87893-sweden-s-storytel-buys-audiobooks-com.html"
+    ],
+    "sortOrder": 5
+  },
+  {
+    "id": "svc-everand",
+    "slug": "everand",
+    "name": "Everand",
+    "websiteUrl": "https://www.everand.com/",
+    "affiliateLinkSlug": "everand",
+    "logoPath": "/logos/everand.png",
+    "tagline": "Ebooks and audiobooks in one app, with monthly unlocks for premium titles.",
+    "bestFor": "Reading and listening",
+    "skipIf": "You want to keep the books you finish.",
+    "model": "mixed",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU"
+    ],
+    "regionNote": "Prices on this site are for the United States.",
+    "ownerCompany": "Scribd, Inc.",
+    "freeTrialDays": 30,
+    "trialTerms": "Everand lists a 30 day free trial on every plan, with one premium title included during the trial. After the trial the plan you chose renews at its monthly price.",
+    "keepsBooksAfterCancel": false,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 3.5,
+        "note": "Standard at $11.99 includes one monthly title through unlocks; Plus at $16.99 includes three."
+      },
+      {
+        "criterion": "catalog",
+        "score": 4,
+        "note": "More than 20,000 audiobooks, ebooks and podcasts are included without unlocks, and unlocks reach a library Everand puts at 1.5 million books."
+      },
+      {
+        "criterion": "app",
+        "score": 4,
+        "note": "One app for reading and listening, with offline downloads."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 3,
+        "note": "Unlocked titles stay available only while you subscribe."
+      },
+      {
+        "criterion": "trial",
+        "score": 4,
+        "note": "A 30 day trial on every plan, with one premium title included."
+      },
+      {
+        "criterion": "extras",
+        "score": 4,
+        "note": "Ebooks in the same plan are the main extra."
+      }
+    ],
+    "verdict": "Everand is a good match if you switch between reading and listening and do not need to own anything. Monthly unlocks limit how many premium titles you get, so check which tier fits before you pay.",
+    "pros": [
+      "Ebooks and audiobooks in one subscription",
+      "Three tiers, from 1 to 5 unlocks a month",
+      "More than 20,000 titles included without unlocks",
+      "30 day free trial"
+    ],
+    "cons": [
+      "Unlocked titles go when you cancel",
+      "Premium titles are limited by monthly unlocks",
+      "Deluxe at $28.99 costs more than two Audible credits"
+    ],
+    "trialNotes": null,
+    "pastel": "pink",
+    "illustrationPath": "/images/service-everand.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://www.everand.com/",
+      "https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/98426-scribd-s-everand-adds-deluxe-subscription-tier.html"
+    ],
+    "sortOrder": 6
+  },
+  {
+    "id": "svc-libby",
+    "slug": "libby",
+    "name": "Libby",
+    "websiteUrl": "https://libbyapp.com/",
+    "affiliateLinkSlug": "libby",
+    "logoPath": "/logos/libby.png",
+    "tagline": "Borrow audiobooks free from your public library, straight to your phone.",
+    "bestFor": "Free with a library card",
+    "skipIf": "You hate waiting lists for popular new releases.",
+    "model": "library",
+    "regions": [
+      "US",
+      "CA",
+      "GB",
+      "AU",
+      "NZ"
+    ],
+    "regionNote": "Works with participating public libraries. What you can borrow depends on your library.",
+    "ownerCompany": "OverDrive",
+    "freeTrialDays": null,
+    "trialTerms": "Libby is free. You need a card from a participating library.",
+    "keepsBooksAfterCancel": false,
+    "offlineListening": true,
+    "scores": [
+      {
+        "criterion": "value",
+        "score": 5,
+        "note": "Free with a library card. Hard to beat."
+      },
+      {
+        "criterion": "catalog",
+        "score": 3.5,
+        "note": "Depends entirely on what your library licenses; popular titles have waits."
+      },
+      {
+        "criterion": "app",
+        "score": 4.5,
+        "note": "Friendly app with downloads, speed control, a sleep timer and holds."
+      },
+      {
+        "criterion": "flexibility",
+        "score": 3,
+        "note": "Loans end on a timer and popular books need holds."
+      },
+      {
+        "criterion": "trial",
+        "score": 5,
+        "note": "Nothing to cancel and nothing to pay."
+      },
+      {
+        "criterion": "extras",
+        "score": 4,
+        "note": "Ebooks and magazines from the same library card."
+      }
+    ],
+    "verdict": "If you have a library card, start here. Libby costs nothing, and many libraries carry deep audiobook collections. Expect waiting lists for new bestsellers.",
+    "pros": [
+      "Free with a participating library card",
+      "Ebooks and magazines too",
+      "Send ebooks to Kindle at US libraries",
+      "Clean app with downloads, holds and tags"
+    ],
+    "cons": [
+      "Waiting lists for popular titles",
+      "Loans expire on a timer",
+      "Catalog depends on your library"
+    ],
+    "trialNotes": null,
+    "pastel": "sand",
+    "illustrationPath": "/images/service-libby.png",
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "factsVerifiedAt": "2026-12-07",
+    "factSourceUrls": [
+      "https://libbyapp.com/",
+      "https://help.libbyapp.com/en-us/6144.htm",
+      "https://help.libbyapp.com/en-us/6103.htm",
+      "https://help.libbyapp.com/en-us/6289.htm"
+    ],
+    "sortOrder": 7
+  }
+]

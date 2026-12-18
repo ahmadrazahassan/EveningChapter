@@ -1,0 +1,38 @@
+[
+  {
+    "id": "credits",
+    "label": "A book a month",
+    "name": "Credit plans",
+    "explainer": "Credit plans give you one book to keep each month. They suit you if you finish one or two books a month and like owning what you buy.",
+    "illustrationPath": "/images/listen-credits.png",
+    "planIds": ["plan-abc-1", "plan-audible-pp1"],
+    "planBlurbs": [
+      "One premium book a month to keep, plus a VIP Rewards pick.",
+      "One credit a month plus the Plus Catalog of included titles."
+    ]
+  },
+  {
+    "id": "heavy",
+    "label": "As much as I can",
+    "name": "More listening",
+    "explainer": "If you get through more than two books a month, look at two credit plans or listening hours. Two credits give you two books to keep; hours are cheaper but nothing stays with you.",
+    "illustrationPath": "/images/listen-unlimited.png",
+    "planIds": ["plan-audible-pp2", "plan-spotify-premium"],
+    "planBlurbs": [
+      "Two credits a month, and every credit book is yours to keep.",
+      "15 hours of audiobooks a month, plus your music and podcasts."
+    ]
+  },
+  {
+    "id": "free",
+    "label": "Free or nearly free",
+    "name": "Low cost",
+    "explainer": "A library card gets you free audiobooks through Libby, with waiting lists for new hits. If you want something paid but cheap, a smaller plan is the next step.",
+    "illustrationPath": "/images/listen-free.png",
+    "planIds": ["plan-libby-free", "plan-audible-standard"],
+    "planBlurbs": [
+      "Borrow audiobooks from your public library at no cost.",
+      "One book a month for less, but it goes away if you cancel."
+    ]
+  }
+]

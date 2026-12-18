@@ -1,0 +1,636 @@
+[
+  {
+    "id": "post-new-audiobooks-january-2027",
+    "slug": "new-audiobooks-january-2027",
+    "kind": "post",
+    "title": "New audiobooks to look forward to in early 2027",
+    "seoTitle": "New audiobooks coming in January and February 2027",
+    "dek": "Eight releases with their dates, narrators and lengths, taken from the catalog on December 18, 2026.",
+    "category": "News",
+    "pastel": "peach",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "threshing-day",
+      "a-court-of-thorns-and-roses",
+      "katabasis"
+    ],
+    "sources": [
+      {
+        "label": "The 82 most anticipated books of 2027, Goodreads",
+        "url": "https://www.goodreads.com/blog/show/3169-the-82-most-anticipated-books-of-2027"
+      },
+      {
+        "label": "Most anticipated January 2027 books, The Bookish Bulletin",
+        "url": "https://www.thebookishbulletin.com/blog/most-anticipated-january-2027-books"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 1
+  },
+  {
+    "id": "post-goodreads-choice-2026-audiobooks",
+    "slug": "goodreads-choice-2026-audiobooks",
+    "kind": "post",
+    "title": "The 2026 Goodreads Choice winners, and who reads them",
+    "seoTitle": "Goodreads Choice Awards 2026 winners on audiobook",
+    "dek": "Every winner we have reviewed, with the narrator, the length and whether the recording does the book justice.",
+    "category": "News",
+    "pastel": "butter",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "yesteryear",
+      "the-calamity-club",
+      "mad-mabel",
+      "london-falling",
+      "strangers",
+      "the-midnight-train",
+      "the-night-we-met",
+      "kiss-slay-replay",
+      "release-me",
+      "threshing-day",
+      "aint-nobodys-fool"
+    ],
+    "sources": [
+      {
+        "label": "Goodreads Choice Awards 2026",
+        "url": "https://www.goodreads.com/choiceawards/best-books-2026"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 2
+  },
+  {
+    "id": "post-audie-awards-2026-winners",
+    "slug": "audie-awards-2026-winners",
+    "kind": "post",
+    "title": "The 2026 Audie Award winners, and which to hear first",
+    "seoTitle": "Audie Awards 2026: winners and where to start",
+    "dek": "The audiobook industry's own prizes, with the four winners we have reviewed and what listeners made of them.",
+    "category": "News",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "sunrise-on-the-reaping",
+      "the-correspondent",
+      "atmosphere",
+      "everything-is-tuberculosis"
+    ],
+    "sources": [
+      {
+        "label": "2026 Audie Award winners, Audio Publishers Association",
+        "url": "https://www.audiopub.org/2026-audie-winner-press-release"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 3
+  },
+  {
+    "id": "post-last-minute-audiobook-gifts",
+    "slug": "last-minute-audiobook-gifts",
+    "kind": "post",
+    "title": "Last minute audiobook gifts that arrive by email",
+    "seoTitle": "Last minute audiobook gifts for Christmas 2026",
+    "dek": "What each service lets you give, what it costs and the small print, checked a week before Christmas.",
+    "category": "News",
+    "pastel": "pink",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "libro-fm"
+    ],
+    "bookSlugs": [
+      "the-correspondent",
+      "theo-of-golden",
+      "born-a-crime",
+      "the-hobbit",
+      "mad-mabel",
+      "atomic-habits"
+    ],
+    "sources": [
+      {
+        "label": "Audible gift center",
+        "url": "https://www.audible.com/mk/g/giftcenter"
+      },
+      {
+        "label": "How to gift an audiobook, Libro.fm",
+        "url": "https://blog.libro.fm/how-to-gift-an-audiobook/"
+      },
+      {
+        "label": "Audiobooks.com FAQ",
+        "url": "https://www.audiobooks.com/faqs"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 4
+  },
+  {
+    "id": "post-listener-reviews-study",
+    "slug": "listener-reviews-study",
+    "kind": "post",
+    "title": "We counted 5,460 audiobook reviews. This is what ruins a listen",
+    "seoTitle": "What ruins an audiobook? 5,460 reviews counted",
+    "dek": "Narrators get the blame, slow books do the damage and the number of voices makes no difference at all.",
+    "category": "Our research",
+    "pastel": "lavender",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "not-quite-dead-yet",
+      "the-wager",
+      "where-the-crawdads-sing",
+      "dune",
+      "born-a-crime",
+      "the-calamity-club"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 5
+  },
+  {
+    "id": "post-audiobook-cost-per-hour",
+    "slug": "audiobook-cost-per-hour",
+    "kind": "post",
+    "title": "What an hour of audiobook really costs",
+    "seoTitle": "Audiobook cost per hour: 116 books compared",
+    "dek": "We divided the price of one credit by the length of 116 audiobooks. The cheapest hour costs 24 cents and the dearest $4.55.",
+    "category": "Our research",
+    "pastel": "sky",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "audible"
+    ],
+    "bookSlugs": [
+      "wind-and-truth",
+      "the-covenant-of-water",
+      "the-calamity-club",
+      "the-name-of-the-wind",
+      "all-systems-red",
+      "half-his-age"
+    ],
+    "sources": [
+      {
+        "label": "Audiobooks.com pricing, checked December 18, 2026",
+        "url": "https://www.audiobooks.com/pricing"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 6
+  },
+  {
+    "id": "post-audiobook-statistics-2026",
+    "slug": "audiobook-statistics-2026",
+    "kind": "post",
+    "title": "Audiobook statistics for 2026, with their sources",
+    "seoTitle": "Audiobook statistics 2026 (with sources)",
+    "dek": "How many people listen, how much they spend and what they think of synthetic voices. Every figure links to where it came from.",
+    "category": "Our research",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [],
+    "bookSlugs": [
+      "the-calamity-club",
+      "yesteryear",
+      "mad-mabel"
+    ],
+    "sources": [
+      {
+        "label": "APA Sales and Consumer Surveys, June 5, 2026",
+        "url": "https://www.audiopub.org/surveys"
+      },
+      {
+        "label": "Library Journal infoDOCKET report on the APA surveys",
+        "url": "https://www.infodocket.com/2026/06/05/audio-publishers-association-reports-audiobook-sales-jump-9-to-2-43-billion/"
+      },
+      {
+        "label": "APA press release, March 2, 2026",
+        "url": "https://www.audiopub.org/2026-audie-winner-press-release"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 7
+  },
+  {
+    "id": "post-is-listening-to-audiobooks-reading",
+    "slug": "is-listening-to-audiobooks-reading",
+    "kind": "post",
+    "title": "Does listening to an audiobook count as reading?",
+    "seoTitle": "Is listening to audiobooks the same as reading?",
+    "dek": "For understanding a story, the research says it barely matters. For studying a difficult text, the page still has an edge.",
+    "category": "Our research",
+    "pastel": "peach",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "educated",
+      "sapiens",
+      "the-anxious-generation",
+      "deep-work"
+    ],
+    "sources": [
+      {
+        "label": "Listening Ears or Reading Eyes, Clinton-Lisell, Review of Educational Research",
+        "url": "https://doi.org/10.3102/00346543211060871"
+      },
+      {
+        "label": "Does Reading While Listening to Text Improve Comprehension, Clinton-Lisell, 2023",
+        "url": "https://commons.und.edu/ehb-fac/75"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 8
+  },
+  {
+    "id": "post-harry-bosch-audiobooks-in-order",
+    "slug": "harry-bosch-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Harry Bosch audiobooks in order, and who reads them",
+    "seoTitle": "Harry Bosch audiobooks in order (and who reads each)",
+    "dek": "All 26 books, seven lead narrators and a simple answer to where you should start.",
+    "category": "Series in order",
+    "pastel": "sky",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "the-hollow",
+      "ironwood"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 9
+  },
+  {
+    "id": "post-acotar-audiobooks-in-order",
+    "slug": "acotar-audiobooks-in-order",
+    "kind": "post",
+    "title": "A Court of Thorns and Roses audiobooks in order, and which recording to buy",
+    "seoTitle": "ACOTAR audiobooks in order: which recording to buy",
+    "dek": "Six books, three different recordings and a seventh due on January 12. Choose the recording first.",
+    "category": "Series in order",
+    "pastel": "pink",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "a-court-of-thorns-and-roses",
+      "fourth-wing",
+      "onyx-storm"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 10
+  },
+  {
+    "id": "post-fourth-wing-audiobooks-in-order",
+    "slug": "fourth-wing-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Fourth Wing audiobooks in order",
+    "seoTitle": "Fourth Wing audiobooks in order (Empyrean series)",
+    "dek": "Three novels, one collection of stories and a dramatized edition. Here is what to hear, and when.",
+    "category": "Series in order",
+    "pastel": "lavender",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "fourth-wing",
+      "onyx-storm",
+      "threshing-day"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 11
+  },
+  {
+    "id": "post-red-rising-audiobooks-in-order",
+    "slug": "red-rising-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Red Rising audiobooks in order",
+    "seoTitle": "Red Rising audiobooks in order, with lengths",
+    "dek": "Two arcs, six books and the point at which one narrator becomes five.",
+    "category": "Series in order",
+    "pastel": "peach",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "red-rising"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 12
+  },
+  {
+    "id": "post-murderbot-audiobooks-in-order",
+    "slug": "murderbot-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Murderbot audiobooks in order, without wasting credits",
+    "seoTitle": "Murderbot audiobooks in order (8 books)",
+    "dek": "Eight books, one narrator and a reading order with one small trap. Most of them are too short for a credit.",
+    "category": "Series in order",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "all-systems-red"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 13
+  },
+  {
+    "id": "post-thursday-murder-club-audiobooks-in-order",
+    "slug": "thursday-murder-club-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Thursday Murder Club audiobooks in order",
+    "seoTitle": "Thursday Murder Club audiobooks in order",
+    "dek": "Five books, two narrators and a sixth on the way in September 2027.",
+    "category": "Series in order",
+    "pastel": "butter",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "the-thursday-murder-club"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 14
+  },
+  {
+    "id": "post-housemaid-audiobooks-in-order",
+    "slug": "housemaid-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Housemaid audiobooks in order",
+    "seoTitle": "The Housemaid audiobooks in order (Freida McFadden)",
+    "dek": "Three novels and one short story, plus what to hear next from Freida McFadden.",
+    "category": "Series in order",
+    "pastel": "pink",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "the-housemaid",
+      "the-intruder",
+      "dear-debbie",
+      "the-divorce"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 15
+  },
+  {
+    "id": "post-mistborn-audiobooks-in-order",
+    "slug": "mistborn-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Mistborn audiobooks in order",
+    "seoTitle": "Mistborn audiobooks in order (both eras)",
+    "dek": "Seven novels in two eras, one secret story and where to put it. Michael Kramer reads them all.",
+    "category": "Series in order",
+    "pastel": "lavender",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "mistborn-the-final-empire",
+      "wind-and-truth"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 16
+  },
+  {
+    "id": "post-hunger-games-audiobooks-in-order",
+    "slug": "hunger-games-audiobooks-in-order",
+    "kind": "post",
+    "title": "The Hunger Games audiobooks in order",
+    "seoTitle": "Hunger Games audiobooks in order: all 5 books",
+    "dek": "Five books, two ways to order them and two recordings of the trilogy.",
+    "category": "Series in order",
+    "pastel": "peach",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "the-hunger-games",
+      "sunrise-on-the-reaping"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 17
+  },
+  {
+    "id": "post-audiobooks-com-free-trial",
+    "slug": "audiobooks-com-free-trial",
+    "kind": "post",
+    "title": "The Audiobooks.com free trial, explained day by day",
+    "seoTitle": "Audiobooks.com free trial: how it works",
+    "dek": "What you get, when you are charged and what happens to the books if you leave. Checked on December 18, 2026.",
+    "category": "Listening",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "the-calamity-club",
+      "good-people",
+      "dune"
+    ],
+    "sources": [
+      {
+        "label": "Audiobooks.com pricing",
+        "url": "https://www.audiobooks.com/pricing"
+      },
+      {
+        "label": "Audiobooks.com FAQ",
+        "url": "https://www.audiobooks.com/faqs"
+      },
+      {
+        "label": "Two months for $1 offer",
+        "url": "https://www.audiobooks.com/2monthsfor1"
+      }
+    ],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 18
+  },
+  {
+    "id": "post-how-long-do-audiobooks-take",
+    "slug": "how-long-do-audiobooks-take",
+    "kind": "post",
+    "title": "How long does an audiobook take?",
+    "seoTitle": "How long is the average audiobook?",
+    "dek": "The average is 12 hours. Here is how that breaks down by genre, and what speed and a daily habit do to it.",
+    "category": "Listening",
+    "pastel": "butter",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "bookSlugs": [
+      "all-systems-red",
+      "and-then-there-were-none",
+      "mad-mabel",
+      "the-women",
+      "wind-and-truth"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 19
+  },
+  {
+    "id": "post-audiobook-words-explained",
+    "slug": "audiobook-words-explained",
+    "kind": "post",
+    "title": "Audiobook words, explained",
+    "seoTitle": "Audiobook glossary: 22 terms explained",
+    "dek": "Unabridged, credit, full cast, DRM and the rest, in plain English.",
+    "category": "Listening",
+    "pastel": "sky",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "libby"
+    ],
+    "bookSlugs": [
+      "daisy-jones-and-the-six",
+      "lincoln-in-the-bardo",
+      "dune"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 20
+  },
+  {
+    "id": "post-how-to-start-with-audiobooks",
+    "slug": "how-to-start-with-audiobooks",
+    "kind": "post",
+    "title": "How to start with audiobooks and not lose the thread",
+    "seoTitle": "How to get into audiobooks: a beginner's guide",
+    "dek": "Seven small decisions that make the first book a good one, from choosing the story to getting back into it after a red light.",
+    "category": "Listening",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "libby"
+    ],
+    "bookSlugs": [
+      "born-a-crime",
+      "remarkably-bright-creatures",
+      "the-hobbit",
+      "and-then-there-were-none"
+    ],
+    "sources": [],
+    "listItems": [],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 21
+  }
+]

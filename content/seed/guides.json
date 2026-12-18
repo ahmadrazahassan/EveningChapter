@@ -1,0 +1,795 @@
+[
+  {
+    "id": "list-best-2026",
+    "slug": "best-audiobooks-of-2026",
+    "kind": "list",
+    "title": "The best audiobooks of 2026",
+    "dek": "Fifteen new releases, picked from award results, critics and listener ratings, with a warning wherever people disagree.",
+    "category": "Lists",
+    "pastel": "butter",
+    "illustrationPath": "/images/listen-unlimited.png",
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "yesteryear",
+        "blurb": "A tradwife influencer wakes up in 1855. It won two Goodreads awards this year, for fiction and for best debut, and its heroine is so unpleasant that people cannot stop arguing about her."
+      },
+      {
+        "bookSlug": "the-calamity-club",
+        "blurb": "Kathryn Stockett returns after The Help with three women and an orphanage in Mississippi in 1933. Goodreads readers voted it audiobook of the year."
+      },
+      {
+        "bookSlug": "good-people",
+        "blurb": "Audible named this its best audiobook of 2026. A full cast of neighbors, teachers and friends explain what happened to a drowned girl, and none of them agree."
+      },
+      {
+        "bookSlug": "mad-mabel",
+        "blurb": "She is 81, she lives alone and she was once the youngest convicted killer in Australia. The funniest murder story of the year, and the Goodreads winner for mystery."
+      },
+      {
+        "bookSlug": "kin",
+        "blurb": "Tayari Jones follows two motherless girls out of Louisiana in the Jim Crow years. Winner of the Kirkus Prize, and the one to pick if you care about sentences."
+      },
+      {
+        "bookSlug": "london-falling",
+        "blurb": "Patrick Radden Keefe reads his own account of a teenager who lied about who he was and died for it. The true crime book of the year, and a sad one."
+      },
+      {
+        "bookSlug": "american-hagwon",
+        "blurb": "Min Jin Lee's first novel since Pachinko. A Korean family loses everything in 1997 and starts again in California. Long, and worth the length."
+      },
+      {
+        "bookSlug": "the-hollow",
+        "blurb": "Harry Bosch goes back to the children's home where he grew up. Best if you already know him, and read by the actor who played him."
+      },
+      {
+        "bookSlug": "whistler",
+        "blurb": "Ann Patchett reads her own novel about a woman who meets her long lost stepfather again. Quiet, short on plot and very moving."
+      },
+      {
+        "bookSlug": "strangers",
+        "blurb": "A marriage ends in one conversation in March 2020. Belle Burden tells it without shouting, which makes it hit harder."
+      },
+      {
+        "bookSlug": "the-midnight-train",
+        "blurb": "For everybody who loved The Midnight Library. A bookseller looks back over his life and is not allowed to touch it."
+      },
+      {
+        "bookSlug": "everything-was-beautiful-and-nothing-hurt",
+        "blurb": "Death takes a small flat and makes friends with the midwife next door. Listeners adore it. Do not play it in the week of a funeral."
+      },
+      {
+        "bookSlug": "partita",
+        "blurb": "Barbara Kingsolver writes about music, and the recording includes real piano. A smaller book than Demon Copperhead, and a lovely one."
+      },
+      {
+        "bookSlug": "dear-debbie",
+        "blurb": "An advice columnist has finally had enough. Freida McFadden in a playful mood, with Julia Whelan and January LaVoy."
+      },
+      {
+        "bookSlug": "kiss-slay-replay",
+        "blurb": "A bridesmaid, a masked killer and a day that keeps starting again. Reviews are mixed, but nothing else this year is as silly in a good way."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 0
+  },
+  {
+    "id": "guide-credits",
+    "slug": "how-audiobook-credits-work",
+    "kind": "guide",
+    "title": "How audiobook credits work, and when they are worth it",
+    "dek": "A credit is a token for one book. Here is the cost per book at one, two and three books a month, using today's checked prices.",
+    "category": "Money",
+    "pastel": "butter",
+    "illustrationPath": "/images/guide-credits.png",
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "audible",
+      "libro-fm"
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 1
+  },
+  {
+    "id": "guide-cancel",
+    "slug": "how-to-cancel-without-losing-books",
+    "kind": "guide",
+    "title": "How to cancel Audible, Audiobooks.com and Spotify audiobooks without losing your books",
+    "dek": "What you keep, what you lose and the exact place each service hides its cancel button.",
+    "category": "How to",
+    "pastel": "peach",
+    "illustrationPath": "/images/guide-cancel.png",
+    "relatedServiceSlugs": [
+      "audible",
+      "audiobooks-com",
+      "spotify"
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 2,
+    "seoTitle": "How to cancel an audiobook app and keep your books"
+  },
+  {
+    "id": "guide-libby",
+    "slug": "free-audiobooks-with-libby",
+    "kind": "guide",
+    "title": "Free audiobooks with your library card: a simple Libby setup",
+    "dek": "Five minutes of setup, then free audiobooks on your phone. Plus how to live with waiting lists.",
+    "category": "Free listening",
+    "pastel": "sky",
+    "illustrationPath": "/images/guide-library.png",
+    "relatedServiceSlugs": [
+      "libby"
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 3
+  },
+  {
+    "id": "guide-abc-vs-audible",
+    "slug": "audiobooks-com-vs-audible-which-to-pick",
+    "kind": "guide",
+    "title": "Audiobooks.com vs Audible: which one should you pick?",
+    "dek": "Same price for one credit, different strengths. A short way to decide in under five minutes.",
+    "category": "Compare",
+    "pastel": "lavender",
+    "illustrationPath": "/images/guide-compare.png",
+    "relatedServiceSlugs": [
+      "audiobooks-com",
+      "audible"
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 4
+  },
+  {
+    "id": "guide-spotify-hours",
+    "slug": "how-far-do-spotify-audiobook-hours-go",
+    "kind": "guide",
+    "title": "How far do Spotify's included audiobook hours go?",
+    "dek": "Premium includes 15 hours a month. Here is what that covers, what happens when it runs out and when to buy more.",
+    "category": "Money",
+    "pastel": "mint",
+    "illustrationPath": "/images/guide-hours.png",
+    "relatedServiceSlugs": [
+      "spotify"
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 5
+  },
+  {
+    "id": "list-road-trips",
+    "slug": "best-audiobooks-for-road-trips",
+    "kind": "list",
+    "title": "The best audiobooks for long road trips",
+    "dek": "Books that hold a car full of people, from family adventures to mysteries everyone can follow.",
+    "category": "Lists",
+    "pastel": "pink",
+    "illustrationPath": "/images/guide-roadtrip.png",
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "the-hobbit",
+        "blurb": "A classic adventure that works for every age in the car. Andy Serkis, who played Gollum on screen, reads it, so the riddle game in the dark is a highlight."
+      },
+      {
+        "bookSlug": "harry-potter-and-the-sorcerers-stone",
+        "blurb": "The obvious family pick for a reason. Jim Dale is famous for giving each character in the series a voice of their own."
+      },
+      {
+        "bookSlug": "the-thursday-murder-club",
+        "blurb": "A cozy mystery with plenty of jokes and no gore. The puzzle gives the whole car something to argue about at rest stops."
+      },
+      {
+        "bookSlug": "the-hitchhikers-guide-to-the-galaxy",
+        "blurb": "Under six hours of jokes read by Stephen Fry. It fits a single day of driving and everyone old enough for silly humor will laugh."
+      },
+      {
+        "bookSlug": "sunrise-on-the-reaping",
+        "blurb": "For teens and adults who loved The Hunger Games. About 13 hours, so it fills a two day drive."
+      },
+      {
+        "bookSlug": "daisy-jones-and-the-six",
+        "blurb": "A full cast plays every member of a 1970s band, so it sounds like a music documentary. Best for adults."
+      },
+      {
+        "bookSlug": "world-war-z",
+        "blurb": "For adults only. Told as a series of short interviews by a large cast, so it is easy to pause and pick up again after a stop."
+      },
+      {
+        "bookSlug": "born-a-crime",
+        "blurb": "Trevor Noah reads his own childhood stories, many of them very funny. Fine for teenagers and a great conversation starter."
+      },
+      {
+        "bookSlug": "the-wager",
+        "blurb": "True adventure at sea in about eight and a half hours. Survival, mutiny and a courtroom twist keep everyone listening."
+      },
+      {
+        "bookSlug": "dune",
+        "blurb": "Save this one for the really long drive. It runs about 21 hours and rewards long, uninterrupted listening."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "sortOrder": 6
+  },
+  {
+    "id": "list-audiobooks-read-by-the-author",
+    "slug": "audiobooks-read-by-the-author",
+    "kind": "list",
+    "title": "The best audiobooks read by their authors",
+    "seoTitle": "Best audiobooks read by the author",
+    "dek": "Twelve books where the writer was the right person for the microphone, and a note on when that goes wrong.",
+    "category": "Lists",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "born-a-crime",
+        "blurb": "Trevor Noah moves between the languages he grew up with, which is something the printed page cannot do. Forty nine of the 50 listener reviews we read give it five stars."
+      },
+      {
+        "bookSlug": "becoming",
+        "blurb": "Nineteen hours with Michelle Obama, at the pace of a long conversation. The Chicago chapters are the best of it."
+      },
+      {
+        "bookSlug": "greenlights",
+        "blurb": "Matthew McConaughey whispers, growls and shouts his way through his own diaries. You will know within ten minutes whether you can live with it."
+      },
+      {
+        "bookSlug": "im-glad-my-mom-died",
+        "blurb": "Jennette McCurdy reads quickly and keeps her voice level, which makes the worst moments worse. It averages 4.9."
+      },
+      {
+        "bookSlug": "london-falling",
+        "blurb": "Patrick Radden Keefe reports on the death of a teenager in London, and reads it like a reporter. Calm, exact and very sad."
+      },
+      {
+        "bookSlug": "strangers",
+        "blurb": "Belle Burden's husband left in March 2020. She tells it in seven hours and never raises her voice."
+      },
+      {
+        "bookSlug": "you-with-the-sad-eyes",
+        "blurb": "Christina Applegate recorded this while living with multiple sclerosis. It is painful, honest and not about television."
+      },
+      {
+        "bookSlug": "everything-is-tuberculosis",
+        "blurb": "John Green won the 2026 Audie Award for narration by an author with this one. It takes five and a half hours."
+      },
+      {
+        "bookSlug": "four-thousand-weeks",
+        "blurb": "Oliver Burkeman is kind about the fact that you will never finish your list. A good voice for a bad Monday."
+      },
+      {
+        "bookSlug": "atomic-habits",
+        "blurb": "James Clear keeps it short and clear. He mentions his website more often than you would like."
+      },
+      {
+        "bookSlug": "whistler",
+        "blurb": "A novel, read by Ann Patchett herself. Plain and unhurried, like the book."
+      },
+      {
+        "bookSlug": "the-covenant-of-water",
+        "blurb": "Abraham Verghese is a doctor, a novelist and, it turns out, very good with accents. Thirty one hours."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 20
+  },
+  {
+    "id": "list-short-audiobooks",
+    "slug": "short-audiobooks",
+    "kind": "list",
+    "title": "Short audiobooks you can finish in a weekend",
+    "seoTitle": "Best short audiobooks (under 6.5 hours)",
+    "dek": "Eleven books under six and a half hours, from a three hour novella to a Christie classic.",
+    "category": "Lists",
+    "pastel": "butter",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "all-systems-red",
+        "blurb": "Three hours and 17 minutes with a security android that would rather watch its shows. The start of a wonderful series."
+      },
+      {
+        "bookSlug": "bossypants",
+        "blurb": "Tina Fey on comedy, bosses and photo shoots. She drops her voice on the punchlines, so use headphones."
+      },
+      {
+        "bookSlug": "vigil",
+        "blurb": "George Saunders sends a spirit to a dying oil baron who regrets nothing. Judy Greer leads the cast."
+      },
+      {
+        "bookSlug": "atomic-habits",
+        "blurb": "The most practical book about habits we know. Pick one idea and try it for two weeks."
+      },
+      {
+        "bookSlug": "everything-is-tuberculosis",
+        "blurb": "John Green explains why people still die of something we can cure."
+      },
+      {
+        "bookSlug": "the-creative-act",
+        "blurb": "Rick Rubin on making things, in 78 short sections with a gong between them."
+      },
+      {
+        "bookSlug": "the-hitchhikers-guide-to-the-galaxy",
+        "blurb": "Stephen Fry reads Douglas Adams. Not for heavy traffic, because the joke is always at the end of the sentence."
+      },
+      {
+        "bookSlug": "the-psychology-of-money",
+        "blurb": "Short stories about why clever people lose money and patient ones do not."
+      },
+      {
+        "bookSlug": "and-then-there-were-none",
+        "blurb": "Ten guests, one island and a killer. Six hours of the plot that everybody has borrowed since."
+      },
+      {
+        "bookSlug": "four-thousand-weeks",
+        "blurb": "A book about time management for people who are tired of time management."
+      },
+      {
+        "bookSlug": "if-anyone-builds-it-everyone-dies",
+        "blurb": "The strongest version of the argument against building superhuman AI. Read our review for the other side."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 21
+  },
+  {
+    "id": "list-best-full-cast-audiobooks",
+    "slug": "best-full-cast-audiobooks",
+    "kind": "list",
+    "title": "The best full cast audiobooks",
+    "seoTitle": "Best full cast audiobooks",
+    "dek": "Eight recordings that use more than one voice for a reason, with a warning about one of them.",
+    "category": "Lists",
+    "pastel": "lavender",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "the-correspondent",
+        "blurb": "A novel in letters with 15 readers, and the winner of the 2026 Audie Award for ensemble performance. Start here."
+      },
+      {
+        "bookSlug": "daisy-jones-and-the-six",
+        "blurb": "The story of a band, told in interviews. At least two listeners stopped to look them up. They are not real."
+      },
+      {
+        "bookSlug": "good-people",
+        "blurb": "A girl has drowned and everybody in the community has a theory. Audible's audiobook of the year for 2026."
+      },
+      {
+        "bookSlug": "world-war-z",
+        "blurb": "Survivors of the zombie war report to the United Nations. Be sure to choose the Complete Edition."
+      },
+      {
+        "bookSlug": "lincoln-in-the-bardo",
+        "blurb": "A president grieves in a cemetery full of ghosts, played by 166 people. Brilliant, and hard to follow for the first hour."
+      },
+      {
+        "bookSlug": "vigil",
+        "blurb": "George Saunders again, shorter and easier. Judy Greer and Stephen Root lead."
+      },
+      {
+        "bookSlug": "murder-at-the-grand-alpine-hotel",
+        "blurb": "Miss Marple in the snow, with Hayley Atwell and Lucy Boynton among the readers."
+      },
+      {
+        "bookSlug": "dune",
+        "blurb": "The warning. The cast comes and goes, sometimes in the middle of a chapter. Most people get used to it, and the book is worth it."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 22
+  },
+  {
+    "id": "list-long-audiobooks-worth-a-credit",
+    "slug": "long-audiobooks-worth-a-credit",
+    "kind": "list",
+    "title": "Long audiobooks that are worth a whole credit",
+    "seoTitle": "Best long audiobooks for one credit",
+    "dek": "Twelve books over 20 hours, chosen because people finish them.",
+    "category": "Lists",
+    "pastel": "sky",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "wind-and-truth",
+        "blurb": "Almost 63 hours, and the fifth book of a series. Only for people who have done the first four."
+      },
+      {
+        "bookSlug": "the-covenant-of-water",
+        "blurb": "Three generations of a family in Kerala, with a secret about water. Many people nearly quit halfway and are glad they did not."
+      },
+      {
+        "bookSlug": "the-calamity-club",
+        "blurb": "Kathryn Stockett's Mississippi in 1933, rated 4.9 for both the book and the voices. Our first choice on this page."
+      },
+      {
+        "bookSlug": "the-name-of-the-wind",
+        "blurb": "Beautiful sentences and an unfinished story. Know that the third book does not exist yet."
+      },
+      {
+        "bookSlug": "mistborn-the-final-empire",
+        "blurb": "A heist in a world where metal gives you powers. The trilogy is complete."
+      },
+      {
+        "bookSlug": "onyx-storm",
+        "blurb": "The third Empyrean novel. Do not start here."
+      },
+      {
+        "bookSlug": "american-hagwon",
+        "blurb": "Min Jin Lee follows a family from Seoul to California. Her first novel since Pachinko."
+      },
+      {
+        "bookSlug": "the-secret-of-secrets",
+        "blurb": "Robert Langdon in Prague. Exactly what you expect, for 23 hours."
+      },
+      {
+        "bookSlug": "fourth-wing",
+        "blurb": "Dragons, exams and a slow romance that stops being slow at hour 15."
+      },
+      {
+        "bookSlug": "demon-copperhead",
+        "blurb": "A boy grows up in the opioid years in Appalachia. Nobody has a bad word for Charlie Thurston's reading."
+      },
+      {
+        "bookSlug": "dune",
+        "blurb": "The grandparent of modern science fiction. Give it three hours before you judge."
+      },
+      {
+        "bookSlug": "leviathan-wakes",
+        "blurb": "Book one of The Expanse. The pace changes for good near the middle."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 23
+  },
+  {
+    "id": "list-best-book-club-audiobooks",
+    "slug": "best-book-club-audiobooks",
+    "kind": "list",
+    "title": "Audiobooks to argue about in a book club",
+    "seoTitle": "Best book club audiobooks for 2026 and 2027",
+    "dek": "Ten books that people disagree about, which is what a book club needs.",
+    "category": "Lists",
+    "pastel": "peach",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "good-people",
+        "blurb": "Did the family do it, or did the neighbors need them to? The book never says, and people get quite heated."
+      },
+      {
+        "bookSlug": "yesteryear",
+        "blurb": "Ask the group whether they felt sorry for Natalie. Then ask why not."
+      },
+      {
+        "bookSlug": "james",
+        "blurb": "Compare it with Huckleberry Finn, and ask whether the ending goes too far."
+      },
+      {
+        "bookSlug": "the-correspondent",
+        "blurb": "Is Sybil honest with anybody? A good choice for a group with different ages."
+      },
+      {
+        "bookSlug": "kin",
+        "blurb": "Two friends take different roads out of the same town. Winner of the Kirkus Prize."
+      },
+      {
+        "bookSlug": "demon-copperhead",
+        "blurb": "Long, so give people six weeks. The question is who failed him first."
+      },
+      {
+        "bookSlug": "lessons-in-chemistry",
+        "blurb": "Half the room will love the dog. The other half will want to talk about religion."
+      },
+      {
+        "bookSlug": "the-god-of-the-woods",
+        "blurb": "Print our list of characters before you start. Then talk about money."
+      },
+      {
+        "bookSlug": "educated",
+        "blurb": "Who gets to decide what happened in a family?"
+      },
+      {
+        "bookSlug": "london-falling",
+        "blurb": "True crime without an answer, and a hard look at where the money in London comes from."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 24
+  },
+  {
+    "id": "list-best-mystery-thriller-audiobooks",
+    "slug": "best-mystery-thriller-audiobooks",
+    "kind": "list",
+    "title": "The best mystery and thriller audiobooks",
+    "seoTitle": "Best mystery and thriller audiobooks of 2026",
+    "dek": "Ten that work by ear, from a warm comedy about murder to a very cold marriage.",
+    "category": "Lists",
+    "pastel": "sky",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "mad-mabel",
+        "blurb": "She is 81 and was once the youngest killer in Australia. The happiest murder story you will hear this year."
+      },
+      {
+        "bookSlug": "the-hollow",
+        "blurb": "Harry Bosch investigates the home where he grew up, read by the actor who plays him."
+      },
+      {
+        "bookSlug": "the-god-of-the-woods",
+        "blurb": "Two children from one rich family vanish, 14 years apart. Slow, deep and worth it."
+      },
+      {
+        "bookSlug": "gone-girl",
+        "blurb": "Two narrators, both lying. Still the standard for this kind of thing."
+      },
+      {
+        "bookSlug": "the-secrets-we-hide",
+        "blurb": "Karin Slaughter at her darkest, in a town where everybody is related."
+      },
+      {
+        "bookSlug": "and-then-there-were-none",
+        "blurb": "Six hours long and perfectly built. Keep the list of ten names from our review nearby."
+      },
+      {
+        "bookSlug": "the-thursday-murder-club",
+        "blurb": "Four pensioners and a dead builder. Good for a car full of different ages."
+      },
+      {
+        "bookSlug": "the-silent-patient",
+        "blurb": "Everything depends on one twist, so stay away from spoilers."
+      },
+      {
+        "bookSlug": "the-housemaid",
+        "blurb": "Plain writing, huge momentum. For a flight."
+      },
+      {
+        "bookSlug": "the-intruder",
+        "blurb": "Freida McFadden with more heart than usual, and a storm outside."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 25
+  },
+  {
+    "id": "list-best-memoir-audiobooks",
+    "slug": "best-memoir-audiobooks",
+    "kind": "list",
+    "title": "The best memoir audiobooks",
+    "seoTitle": "Best memoir audiobooks, old and new",
+    "dek": "Ten lives worth hearing about, eight of them told by the people who lived them, from Trevor Noah to Belle Burden.",
+    "category": "Lists",
+    "pastel": "pink",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "born-a-crime",
+        "blurb": "Growing up in South Africa as the living proof of a crime. Funny until it is not."
+      },
+      {
+        "bookSlug": "im-glad-my-mom-died",
+        "blurb": "A child star explains the title. Eating disorders are described in detail, so take care."
+      },
+      {
+        "bookSlug": "educated",
+        "blurb": "No school until seventeen, then Cambridge. Julia Whelan reads it."
+      },
+      {
+        "bookSlug": "strangers",
+        "blurb": "The end of a marriage in 2020. Short and hard to stop."
+      },
+      {
+        "bookSlug": "crying-in-h-mart",
+        "blurb": "Michelle Zauner on her mother, illness and Korean food. Read very quietly."
+      },
+      {
+        "bookSlug": "becoming",
+        "blurb": "The White House years are careful. The childhood chapters are wonderful."
+      },
+      {
+        "bookSlug": "famesick",
+        "blurb": "Lena Dunham on fame and chronic illness, and how alike they felt."
+      },
+      {
+        "bookSlug": "you-with-the-sad-eyes",
+        "blurb": "Christina Applegate, looking back from her bed, with nothing left to protect."
+      },
+      {
+        "bookSlug": "greenlights",
+        "blurb": "Tall tales from Texas. Some of them may even be true."
+      },
+      {
+        "bookSlug": "shoe-dog",
+        "blurb": "How Nike nearly failed every month for 18 years. Norbert Leo Butz reads it."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 26
+  },
+  {
+    "id": "list-best-fantasy-audiobooks",
+    "slug": "best-fantasy-audiobooks",
+    "kind": "list",
+    "title": "The best fantasy audiobooks",
+    "seoTitle": "Best fantasy audiobooks",
+    "dek": "Ten worlds to get lost in, sorted by how much of your year they will take.",
+    "category": "Lists",
+    "pastel": "lavender",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "harry-potter-and-the-sorcerers-stone",
+        "blurb": "Jim Dale, eight hours, and a rating of 4.9 from more than 200,000 listeners."
+      },
+      {
+        "bookSlug": "the-hobbit",
+        "blurb": "Andy Serkis performs it as if he were a whole theater. Rob Inglis is the calmer choice for bedtime."
+      },
+      {
+        "bookSlug": "circe",
+        "blurb": "A minor witch from the Odyssey gets her own life. Perdita Weeks is superb, and sometimes very quiet."
+      },
+      {
+        "bookSlug": "a-court-of-thorns-and-roses",
+        "blurb": "The start of the series that everybody is talking about. Choose your recording before you buy."
+      },
+      {
+        "bookSlug": "bury-our-bones-in-the-midnight-soil",
+        "blurb": "Three women, three centuries and three narrators. It is about vampires, whatever the description says."
+      },
+      {
+        "bookSlug": "katabasis",
+        "blurb": "Two students go to Hell to rescue their professor. Clever first, painful later."
+      },
+      {
+        "bookSlug": "fourth-wing",
+        "blurb": "A school for dragon riders where the exams kill you."
+      },
+      {
+        "bookSlug": "mistborn-the-final-empire",
+        "blurb": "The best magic system in the business, and a finished trilogy."
+      },
+      {
+        "bookSlug": "the-name-of-the-wind",
+        "blurb": "Wonderful to listen to, and still missing its ending."
+      },
+      {
+        "bookSlug": "wind-and-truth",
+        "blurb": "The end of a very long road. Start with The Way of Kings."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 27
+  },
+  {
+    "id": "list-best-first-audiobooks",
+    "slug": "best-first-audiobooks",
+    "kind": "list",
+    "title": "The best first audiobooks for people who have never tried one",
+    "seoTitle": "Best audiobooks for beginners",
+    "dek": "Nine easy places to start, each with a clear voice and a story that pulls you along.",
+    "category": "Lists",
+    "pastel": "mint",
+    "illustrationPath": null,
+    "relatedServiceSlugs": [
+      "audiobooks-com"
+    ],
+    "listItems": [
+      {
+        "bookSlug": "born-a-crime",
+        "blurb": "One man, one microphone and nine and a half hours of stories. It is very hard to dislike."
+      },
+      {
+        "bookSlug": "remarkably-bright-creatures",
+        "blurb": "A widow, a young man and an octopus who knows too much. Marin Ireland reads it, and it averages 4.8."
+      },
+      {
+        "bookSlug": "and-then-there-were-none",
+        "blurb": "Short, famous and impossible to leave in the middle."
+      },
+      {
+        "bookSlug": "the-housemaid",
+        "blurb": "Not great literature, but you will sit in the car to finish the chapter."
+      },
+      {
+        "bookSlug": "the-hobbit",
+        "blurb": "For people who know the films and want to be read to."
+      },
+      {
+        "bookSlug": "the-midnight-library",
+        "blurb": "A simple idea told in short chapters. The opening is sad, so choose another if you are low."
+      },
+      {
+        "bookSlug": "daisy-jones-and-the-six",
+        "blurb": "If a single voice sends you to sleep, try twenty."
+      },
+      {
+        "bookSlug": "atomic-habits",
+        "blurb": "For somebody who says they only read useful books."
+      },
+      {
+        "bookSlug": "all-systems-red",
+        "blurb": "Science fiction for people who think they do not like it. Three hours."
+      }
+    ],
+    "status": "published",
+    "authorId": "editor",
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "sortOrder": 28
+  }
+]

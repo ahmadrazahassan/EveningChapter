@@ -1,0 +1,1 @@
+Mysteries suit audio, because you cannot flip to the last page. They also punish a wandering mind, since the clue is always in the sentence you missed. We chose books where the voices help you keep people apart.

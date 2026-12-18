@@ -1,0 +1,9 @@
+[
+  { "slug": "audiobooks-com", "serviceSlug": "audiobooks-com", "destinationUrl": "https://www.audiobooks.com/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "audible", "serviceSlug": "audible", "destinationUrl": "https://amzn.to/47f7Kq4", "deepLinkTemplate": null, "isAffiliate": true, "direct": true, "active": true },
+  { "slug": "spotify", "serviceSlug": "spotify", "destinationUrl": "https://www.spotify.com/us/audiobooks/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "libro-fm", "serviceSlug": "libro-fm", "destinationUrl": "https://libro.fm/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "storytel", "serviceSlug": "storytel", "destinationUrl": "https://www.storytel.com/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "everand", "serviceSlug": "everand", "destinationUrl": "https://www.everand.com/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "libby", "serviceSlug": "libby", "destinationUrl": "https://libbyapp.com/", "deepLinkTemplate": null, "isAffiliate": false, "active": true }
+]

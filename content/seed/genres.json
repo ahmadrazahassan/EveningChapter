@@ -1,0 +1,92 @@
+[
+  {
+    "id": "genre-mystery",
+    "slug": "mystery",
+    "name": "Mystery",
+    "shape": "hexagon",
+    "color": "primary",
+    "intro": "Detectives, missing people and marriages with secrets. Every review says how the book is told and how many narrators share the job.",
+    "sortOrder": 1
+  },
+  {
+    "id": "genre-memoir",
+    "slug": "memoir",
+    "name": "Memoir",
+    "shape": "roundsquare",
+    "color": "butter",
+    "intro": "Most of these are read by the person who lived them. Each review says who is at the microphone and what listeners thought of it.",
+    "sortOrder": 2
+  },
+  {
+    "id": "genre-fantasy",
+    "slug": "fantasy",
+    "name": "Fantasy",
+    "shape": "flower",
+    "color": "lavender",
+    "intro": "Dragons, gods, witches and at least one talking train. Check the length before you spend a credit: some of these run past 60 hours.",
+    "sortOrder": 3
+  },
+  {
+    "id": "genre-literary-fiction",
+    "slug": "literary-fiction",
+    "name": "Literary fiction",
+    "shape": "doublecircle",
+    "color": "sky",
+    "intro": "Prize winners, book club picks and the novels people argue about.",
+    "sortOrder": 4
+  },
+  {
+    "id": "genre-history",
+    "slug": "history",
+    "name": "History",
+    "shape": "pill",
+    "color": "peach",
+    "intro": "True stories, from shipwrecks and unsolved deaths to the race to build AI.",
+    "sortOrder": 5
+  },
+  {
+    "id": "genre-comedy",
+    "slug": "comedy",
+    "name": "Comedy",
+    "shape": "starblob",
+    "color": "pink",
+    "intro": "Novels and memoirs with jokes in them, including a few about very serious things.",
+    "sortOrder": 6
+  },
+  {
+    "id": "genre-science-fiction",
+    "slug": "science-fiction",
+    "name": "Science fiction",
+    "shape": "circle",
+    "color": "mint",
+    "intro": "Desert planets, robots with opinions and oral histories of the end of the world.",
+    "sortOrder": 7
+  },
+  {
+    "id": "genre-self-improvement",
+    "slug": "self-improvement",
+    "name": "Self improvement",
+    "shape": "arch",
+    "color": "sand",
+    "intro": "Practical books that suit a commute: one clear idea at a time, easy to come back to.",
+    "sortOrder": 8
+  },
+  {
+    "id": "genre-romance",
+    "slug": "romance",
+    "name": "Romance",
+    "shape": "flower",
+    "color": "pink",
+    "intro": "Slow burns, second chances and a fair amount of pining. Reviews note how explicit each book is when a source says so.",
+    "sortOrder": 9
+  },
+  {
+    "id": "genre-horror",
+    "slug": "horror",
+    "name": "Horror",
+    "shape": "hexagon",
+    "color": "peach",
+    "intro": "Killer dolls, cursed films and one very bad wedding. Content notes sit at the end of each review.",
+    "sortOrder": 10
+  }
+]

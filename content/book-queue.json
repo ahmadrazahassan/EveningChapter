@@ -1,0 +1,413 @@
+[
+  {
+    "slug": "yesteryear",
+    "title": "Yesteryear",
+    "author": "Caro Claire Burke",
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "the-calamity-club",
+    "title": "The Calamity Club",
+    "author": "Kathryn Stockett",
+    "genres": [
+      "literary-fiction",
+      "history"
+    ]
+  },
+  {
+    "slug": "mad-mabel",
+    "title": "Mad Mabel",
+    "author": "Sally Hepworth",
+    "genres": [
+      "mystery",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "the-night-we-met",
+    "title": "The Night We Met",
+    "author": "Abby Jimenez",
+    "genres": [
+      "romance"
+    ]
+  },
+  {
+    "slug": "threshing-day",
+    "title": "Threshing Day",
+    "author": "Rebecca Yarros",
+    "genres": [
+      "fantasy",
+      "romance"
+    ],
+    "isCollection": true
+  },
+  {
+    "slug": "the-midnight-train",
+    "title": "The Midnight Train",
+    "author": "Matt Haig",
+    "genres": [
+      "fantasy",
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "kiss-slay-replay",
+    "title": "Kiss Slay Replay",
+    "author": "Rachel Harrison",
+    "genres": [
+      "horror",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "release-me",
+    "title": "Release Me",
+    "author": "Tahereh Mafi",
+    "genres": [
+      "fantasy",
+      "romance"
+    ]
+  },
+  {
+    "slug": "london-falling",
+    "title": "London Falling",
+    "author": "Patrick Radden Keefe",
+    "genres": [
+      "history",
+      "mystery"
+    ]
+  },
+  {
+    "slug": "strangers",
+    "title": "Strangers",
+    "author": "Belle Burden",
+    "genres": [
+      "memoir"
+    ],
+    "keywords": "Strangers A Memoir of Marriage"
+  },
+  {
+    "slug": "aint-nobodys-fool",
+    "title": "Ain't Nobody's Fool",
+    "author": "Martha Ackmann",
+    "genres": [
+      "history",
+      "memoir"
+    ]
+  },
+  {
+    "slug": "good-people",
+    "title": "Good People",
+    "author": "Patmeena Sabit",
+    "genres": [
+      "literary-fiction",
+      "mystery"
+    ]
+  },
+  {
+    "slug": "famesick",
+    "title": "Famesick",
+    "author": "Lena Dunham",
+    "genres": [
+      "memoir",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "kin",
+    "title": "Kin",
+    "author": "Tayari Jones",
+    "genres": [
+      "literary-fiction",
+      "history"
+    ]
+  },
+  {
+    "slug": "my-husbands-wife",
+    "title": "My Husband's Wife",
+    "author": "Alice Feeney",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "vigil",
+    "title": "Vigil",
+    "author": "George Saunders",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "half-his-age",
+    "title": "Half His Age",
+    "author": "Jennette McCurdy",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "theo-of-golden",
+    "title": "Theo of Golden",
+    "author": "Allen Levi",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "whistler",
+    "title": "Whistler",
+    "author": "Ann Patchett",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "dear-debbie",
+    "title": "Dear Debbie",
+    "author": "Freida McFadden",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-intruder",
+    "title": "The Intruder",
+    "author": "Freida McFadden",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-divorce",
+    "title": "The Divorce",
+    "author": "Freida McFadden",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "its-not-her",
+    "title": "It's Not Her",
+    "author": "Mary Kubica",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-secrets-we-hide",
+    "title": "The Secrets We Hide",
+    "author": "Karin Slaughter",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "stripped-down",
+    "title": "Stripped Down",
+    "author": "Bunnie Xo",
+    "genres": [
+      "memoir"
+    ]
+  },
+  {
+    "slug": "you-with-the-sad-eyes",
+    "title": "You with the Sad Eyes",
+    "author": "Christina Applegate",
+    "genres": [
+      "memoir"
+    ]
+  },
+  {
+    "slug": "ironwood",
+    "title": "Ironwood",
+    "author": "Michael Connelly",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-hollow",
+    "title": "The Hollow",
+    "author": "Michael Connelly",
+    "genres": [
+      "mystery"
+    ],
+    "keywords": "The Hollow A Harry Bosch Novel"
+  },
+  {
+    "slug": "partita",
+    "title": "Partita",
+    "author": "Barbara Kingsolver",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "murder-at-the-grand-alpine-hotel",
+    "title": "Murder at the Grand Alpine Hotel",
+    "author": "Lucy Foley",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-astral-library",
+    "title": "The Astral Library",
+    "author": "Kate Quinn",
+    "genres": [
+      "fantasy"
+    ]
+  },
+  {
+    "slug": "caller-unknown",
+    "title": "Caller Unknown",
+    "author": "Gillian McAllister",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "the-mad-wife",
+    "title": "The Mad Wife",
+    "author": "Meagan Church",
+    "genres": [
+      "literary-fiction",
+      "history"
+    ]
+  },
+  {
+    "slug": "cold-zero",
+    "title": "Cold Zero",
+    "author": "Brad Thor",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "peck-and-peck",
+    "title": "Peck and Peck",
+    "author": "Bonnie Garmus",
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "american-hagwon",
+    "title": "American Hagwon",
+    "author": "Min Jin Lee",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "daddy-issues",
+    "title": "Daddy Issues",
+    "author": "Sofia Franklyn",
+    "genres": [
+      "memoir"
+    ]
+  },
+  {
+    "slug": "everything-was-beautiful-and-nothing-hurt",
+    "title": "Everything Was Beautiful and Nothing Hurt",
+    "author": "Ben Reeves",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "forget-you-saw-her",
+    "title": "Forget You Saw Her",
+    "author": "Noelle W. Ihli",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "daughter-of-egypt",
+    "title": "Daughter of Egypt",
+    "author": "Marie Benedict",
+    "genres": [
+      "literary-fiction",
+      "history"
+    ]
+  },
+  {
+    "slug": "if-anyone-builds-it-everyone-dies",
+    "title": "If Anyone Builds It, Everyone Dies",
+    "author": "Eliezer Yudkowsky",
+    "genres": [
+      "history"
+    ]
+  },
+  {
+    "slug": "shes-a-doll",
+    "title": "She's a Doll",
+    "author": "Barbara Truelove",
+    "genres": [
+      "horror"
+    ]
+  },
+  {
+    "slug": "maya-seed-takes-root",
+    "title": "MAYA: Seed Takes Root",
+    "author": "Anand Gandhi",
+    "genres": [
+      "science-fiction"
+    ]
+  },
+  {
+    "slug": "this-movie-doesnt-end-the-way-we-want",
+    "title": "This Movie Doesn't End the Way We Want",
+    "author": "Hailey Piper",
+    "genres": [
+      "horror"
+    ]
+  },
+  {
+    "slug": "the-correspondent",
+    "title": "The Correspondent",
+    "author": "Virginia Evans",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "my-friends",
+    "title": "My Friends",
+    "author": "Fredrik Backman",
+    "genres": [
+      "literary-fiction"
+    ]
+  },
+  {
+    "slug": "the-secret-of-secrets",
+    "title": "The Secret of Secrets",
+    "author": "Dan Brown",
+    "genres": [
+      "mystery"
+    ]
+  },
+  {
+    "slug": "is-this-a-cry-for-help",
+    "title": "Is This a Cry for Help?",
+    "author": "Emily Austin",
+    "genres": [
+      "literary-fiction",
+      "comedy"
+    ]
+  },
+  {
+    "slug": "falling-for-her",
+    "title": "Falling for Her",
+    "author": "Natasha Madison",
+    "genres": [
+      "romance"
+    ]
+  }
+]
