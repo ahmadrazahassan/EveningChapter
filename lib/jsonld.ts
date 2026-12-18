@@ -8,7 +8,7 @@ const author = () =>
     ? { '@type': 'Organization', name: siteName }
     : { '@type': 'Person', '@id': `${siteUrl}/about#editor`, name: site.author.name, jobTitle: site.author.role, url: `${siteUrl}/about`, ...(site.author.links.length ? { sameAs: site.author.links.map((l) => l.url) } : {}) };
 
-const publisher = () => ({ '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: siteName, url: siteUrl, logo: `${siteUrl}/icon.svg` });
+const publisher = () => ({ '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: siteName, url: siteUrl, logo: `${siteUrl}/brand/evening-chapter-mark.png` });
 
 export const organizationLd = () => ({
   '@context': 'https://schema.org',

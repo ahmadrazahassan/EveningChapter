@@ -19,7 +19,7 @@ import { TopSheet } from '@/components/layout/TopSheet';
 import { ButtonLink } from '@/components/ui/Button';
 import { Reveal } from '@/components/ui/Reveal';
 import {
-  getBooks, getFaqs, getGenres, getGuides, getHeadlinePlan, getListenStyles, getHomeShelves, getPosts, getServices, getSiteLastUpdated,
+  getBooks, getFaqs, getGenres, getGuides, getHeadlinePlan, getListenStyles, getHomeShelves, getPosts, getServices,
 } from '@/lib/data';
 import { formatDate, formatMoney, periodLabel } from '@/lib/format';
 import { organizationLd, websiteLd } from '@/lib/jsonld';
@@ -43,8 +43,8 @@ export const metadata = {
 };
 
 export default async function HomePage() {
-  const [shelves, updated, services, styles, all, genres, guides, posts, faqs] = await Promise.all([
-    getHomeShelves(), getSiteLastUpdated(), getServices(), getListenStyles(), getBooks(),
+  const [shelves, services, styles, all, genres, guides, posts, faqs] = await Promise.all([
+    getHomeShelves(), getServices(), getListenStyles(), getBooks(),
     getGenres({ withCounts: true }), getGuides({ limit: 3 }), getPosts({ limit: 6 }), getFaqs('home'),
   ]);
   const rows = await Promise.all(services.map(async (s) => ({ service: s, plan: await getHeadlinePlan(s.id) })));
@@ -79,7 +79,7 @@ export default async function HomePage() {
 
       {/* 7.1 + 7.2: header and hero share the first sheet */}
       <TopSheet>
-        <Hero updated={updated} />
+        <Hero books={all} />
       </TopSheet>
 
       {/* 7.3 Our picks */}

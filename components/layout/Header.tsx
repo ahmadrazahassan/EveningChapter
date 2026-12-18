@@ -18,8 +18,8 @@ export const navItems = [
 
 export function Brand({ small = false }: { small?: boolean }) {
   return (
-    <Link href="/" className="flex items-center gap-2.5 rounded-lg" aria-label={`${siteName} home`}>
-      <LogoMark size={small ? 24 : 28} />
+    <Link href="/" className="flex items-center gap-2 rounded-lg" aria-label={`${siteName} home`}>
+      <LogoMark size={small ? 30 : 34} />
       <span className={`whitespace-nowrap font-display font-semibold tracking-[-0.02em] text-ink ${small ? 'text-[15px] min-[360px]:text-[17px]' : 'text-[15px] min-[360px]:text-[17px] sm:text-[19px]'}`}>{siteName}</span>
     </Link>
   );

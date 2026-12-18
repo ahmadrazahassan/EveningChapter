@@ -13,10 +13,11 @@ export function coverAlt(book: Pick<Book, 'title' | 'authors'>) {
  * Height is fixed and width follows the native aspect ratio.
  */
 export function Cover({
-  book, height, priority = false, className = '', decorative = false, sizes, fluid,
+  book, height, priority = false, eager = false, className = '', decorative = false, sizes, fluid,
 }: {
   book: Pick<Book, 'title' | 'authors' | 'coverPath' | 'isbn13'>;
-  height: number; priority?: boolean; className?: string; decorative?: boolean; sizes?: string;
+  /** Use eager for several covers at the top of a page, priority for the one big cover. */
+  height: number; priority?: boolean; eager?: boolean; className?: string; decorative?: boolean; sizes?: string;
   /** CSS height (for example a clamp()) used instead of the fixed height; width follows. */
   fluid?: string;
 }) {
@@ -39,6 +40,7 @@ export function Cover({
       width={width}
       height={height}
       priority={priority}
+      loading={eager ? 'eager' : undefined}
       sizes={sizes ?? `${width}px`}
       className={`cover-img ${className}`}
       style={fluid ? { height: fluid, width: 'auto' } : { width, height }}

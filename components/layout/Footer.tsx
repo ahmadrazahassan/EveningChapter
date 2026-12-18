@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { GenreShape } from '@/components/illustrations/GenreShape';
+import { LogoMark } from '@/components/illustrations/Logo';
 import { getCurrentYear } from '@/lib/data';
 import { isPlaceholder, site, siteName } from '@/site.config';
 
@@ -32,7 +33,7 @@ export async function Footer() {
     <footer className="sheet mb-3 mt-3 md:mb-4 md:mt-4">
       <div className="container-site pb-10 pt-14 md:pt-16">
         <div className="flex flex-col items-center justify-between gap-5 md:flex-row">
-          <span className="t-micro text-muted">{siteName}</span>
+          <Link href="/" aria-label={`${siteName} home`} className="rounded-lg"><LogoMark size={44} /></Link>
           <ul className="flex flex-wrap justify-center gap-x-7 gap-y-2">
             {top.map((l) => (
               <li key={l.href}><Link href={l.href} className="text-sm font-medium text-ink hover:underline hover:decoration-primary hover:decoration-2 hover:underline-offset-4">{l.label}</Link></li>

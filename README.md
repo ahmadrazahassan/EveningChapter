@@ -34,6 +34,7 @@ Open http://localhost:3000.
 ## Where things live
 
 - `site.config.ts`: your name, address, email and other owner settings
+- `public/brand`: the logo with a transparent background, as SVG and PNG, in black and in white
 - `content/seed/`: services, plans, books, reviews, guides, comparisons, FAQs
 - `content/seed/bodies/`: long form review and guide text in Markdown
 - `content/pages/`: About, Privacy, Terms and the other trust pages

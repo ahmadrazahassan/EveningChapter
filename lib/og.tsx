@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ImageResponse } from 'next/og';
+import { markPaths } from '@/components/illustrations/Logo';
 import { siteName } from '@/site.config';
 
 export const ogSize = { width: 1200, height: 630 };
@@ -22,9 +23,10 @@ export function ogCard({ eyebrow, title, note, coverPath }: { eyebrow: string; t
       <div style={{ width: '100%', height: '100%', background: '#F1F1F1', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: 72 }}>
         <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', height: '100%', width: cover ? 620 : 1000 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, fontSize: 30, fontWeight: 600, color: '#111' }}>
-            <div style={{ width: 34, height: 34, borderRadius: 10, background: '#111', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <div style={{ width: 12, height: 12, borderRadius: 99, background: '#14E25B' }} />
-            </div>
+            <svg width={46} height={46} viewBox="0 0 64 64">
+              <path fill="#111111" d={markPaths.moon} />
+              <path fill="#14E25B" d={markPaths.bookmark} />
+            </svg>
             {siteName}
           </div>
           <div style={{ display: 'flex', flexDirection: 'column' }}>
