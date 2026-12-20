@@ -16,7 +16,7 @@ Andi Arndt, Carlotta Brentan and Brittany Pressley share the nine hours and 11 m
 
 ## What people made of it
 
-Of the 50 most helpful reviews on Audible, 47 gave it four or five stars. A listener compared it to The Lovely Bones. Of the few who were less impressed, one preferred Ask for Andrea and another sensed the author's resentment of the Mormon church.
+Listeners are nearly unanimous in its favor. A listener compared it to The Lovely Bones. Of the few who were less impressed, one preferred Ask for Andrea and another sensed the author's resentment of the Mormon church.
 
 ## Content and mood
 

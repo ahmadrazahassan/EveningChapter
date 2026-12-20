@@ -1,13 +1,11 @@
 Rebecca Yarros has planned five Empyrean novels, and three are out. The order is simple. The newest release is the one that confuses people, because it is set before the others.
 
-| | Audiobook | Read by | Length | Listeners |
-|---|---|---|---|---|
-| 1 | [Fourth Wing](/books/fourth-wing) | Rebecca Soler and Teddy Hamilton | 22 hr 2 min | 4.7 |
-| 2 | Iron Flame | Rebecca Soler and Teddy Hamilton | 28 hr 16 min | 4.8 |
-| 3 | [Onyx Storm](/books/onyx-storm) | Jasmin Walker and others | 23 hr 52 min | 4.7 |
-| Stories | [Threshing Day](/books/threshing-day) | Justis Bolding and others | 5 hr 52 min | 4.8 |
-
-The last column is the average rating on Audible, copied on December 18, 2026.
+| | Audiobook | Read by | Length |
+|---|---|---|---|
+| 1 | [Fourth Wing](/books/fourth-wing) | Rebecca Soler and Teddy Hamilton | 22 hr 2 min |
+| 2 | Iron Flame | Rebecca Soler and Teddy Hamilton | 28 hr 16 min |
+| 3 | [Onyx Storm](/books/onyx-storm) | Jasmin Walker and others | 23 hr 52 min |
+| Stories | [Threshing Day](/books/threshing-day) | Justis Bolding and others | 5 hr 52 min |
 
 ## Where Threshing Day fits
 
@@ -19,17 +17,17 @@ It came out on September 29, 2026 and reaches Audiobooks.com on December 28.
 
 Rebecca Soler and Teddy Hamilton read the first two books. Onyx Storm adds Jasmin Walker and Justis Bolding, and Hamilton does much less. Fans noticed, and a few are still cross about it.
 
-In Fourth Wing, 18 of the 50 listener reviews we read mention that the narrator sounds as if she has a cold. Most of those people gave the book four or five stars anyway.
+In Fourth Wing, many listeners mention that the narrator sounds as if she has a cold. Most of them enjoyed the book anyway.
 
 ## Standard or dramatized?
 
 Every book has a second version with a full cast, music and sound effects, sold in two parts. Listeners rate it 4.8, about the same as the normal one. It is shorter, because lines such as "he said" are gone and some description with them.
 
-| | Standard | Dramatized, both parts |
-|---|---|---|
-| Fourth Wing | 22 hr 2 min | 18 hr 32 min |
-| Iron Flame | 28 hr 16 min | 21 hr 5 min |
-| Onyx Storm | 23 hr 52 min | 19 hr 58 min |
+| | Standard |
+|---|---|
+| Fourth Wing | 22 hr 2 min |
+| Iron Flame | 28 hr 16 min |
+| Onyx Storm | 23 hr 52 min |
 
 Start with the standard edition. You need one credit for it instead of two, and you get every word.
 

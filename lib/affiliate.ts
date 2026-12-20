@@ -9,6 +9,11 @@ export function directLink(slug: string | null): string | null {
   return links.find((l) => l.slug === slug && l.active && l.direct)?.destinationUrl ?? null;
 }
 
+/** True only for links that pay us: those, and only those, carry the words "affiliate link". */
+export function isAffiliateLink(slug: string | null): boolean {
+  return links.some((l) => l.slug === slug && l.active && l.isAffiliate);
+}
+
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const PLACEMENT_RE = /^[a-z_]{1,40}$/;
 

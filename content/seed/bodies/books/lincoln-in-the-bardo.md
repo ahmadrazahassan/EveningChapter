@@ -18,7 +18,7 @@ The structure is fragmented: short passages from many speakers, and lists of quo
 
 ## The footnotes are read aloud
 
-Much of the novel is made of short quotations from history books, some real and some invented, each followed by its source. On paper your eye skips the source. In the recording somebody says it every time. Thirteen of the 50 reviews we read mention it, and about half of those are complaints. One listener asked for a version with them removed.
+Much of the novel is made of short quotations from history books, some real and some invented, each followed by its source. On paper your eye skips the source. In the recording somebody says it every time. Listeners mention it often, and about half of them are complaining. One listener asked for a version with them removed.
 
 ## How to give it a fair chance
 

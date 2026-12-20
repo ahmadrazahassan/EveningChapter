@@ -1,13 +1,11 @@
 [The Housemaid](/books/the-housemaid) was written as a single thriller. It sold so many copies that it became a series, and then a film with Sydney Sweeney and Amanda Seyfried. Millie is in all of them.
 
-| | Audiobook | Read by | Length | Listeners |
-|---|---|---|---|---|
-| 1 | [The Housemaid](/books/the-housemaid) | Lauryn Allman | 9 hr 46 min | 4.6 |
-| 2 | The Housemaid's Secret | Lauryn Allman | 9 hr 44 min | 4.6 |
-| 3 | The Housemaid Is Watching | Lauryn Allman and Ina Marie Smith | 11 hr 42 min | 4.4 |
-| Short story | The Housemaid's Wedding | Lauryn Allman and Edoardo Ballerini | 1 hr 44 min | 4.4 |
-
-The last column is the average rating on Audible, copied on December 18, 2026.
+| | Audiobook | Read by | Length |
+|---|---|---|---|
+| 1 | [The Housemaid](/books/the-housemaid) | Lauryn Allman | 9 hr 46 min |
+| 2 | The Housemaid's Secret | Lauryn Allman | 9 hr 44 min |
+| 3 | The Housemaid Is Watching | Lauryn Allman and Ina Marie Smith | 11 hr 42 min |
+| Short story | The Housemaid's Wedding | Lauryn Allman and Edoardo Ballerini | 1 hr 44 min |
 
 ## When to play the wedding story
 

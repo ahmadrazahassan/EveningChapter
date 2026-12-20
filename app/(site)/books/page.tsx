@@ -19,7 +19,7 @@ export const metadata = pageMeta({
 const PER_PAGE = 12;
 const sorts = [
   { id: 'newest', label: 'Newest' },
-  { id: 'score', label: 'Listener rating' },
+  { id: 'longest', label: 'Longest' },
   { id: 'shortest', label: 'Shortest' },
 ] as const;
 type SortId = (typeof sorts)[number]['id'];

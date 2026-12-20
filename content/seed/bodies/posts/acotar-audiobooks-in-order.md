@@ -16,7 +16,7 @@ In May 2025 the first five books were recorded again with a single narrator, Eli
 
 The new set is faster too. The five books take about 83 hours against 97 for the originals. Both sets are sold as unabridged, so the difference is her pace.
 
-Ratings favor it as well. Books one, two, three and five each score a little higher in the anniversary version, and only the fourth scores a little lower. Far fewer people have rated the new set, so do not read too much into a tenth of a point.
+Early listeners seem to prefer it as well, though far fewer people have heard the new set, so do not read too much into early opinion.
 
 ## The third option
 
@@ -24,7 +24,7 @@ There is also a dramatized version with a full cast, music and sound, sold in tw
 
 ## Can you skip number four?
 
-A Court of Frost and Starlight is a short holiday story and the lowest rated of the series. It sets up the fifth book, though, and it is only six hours long. Play it while you cook.
+A Court of Frost and Starlight is a short holiday story and the least loved of the series. It sets up the fifth book, though, and it is only six hours long. Play it while you cook.
 
 ## A word about age
 

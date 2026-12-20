@@ -11,7 +11,7 @@ const legal = [
   { href: '/contact', label: 'Contact' },
 ];
 
-export function MobileMenu({ items, cta }: { items: { href: string; label: string }[]; cta?: ReactNode }) {
+export function MobileMenu({ items, cta, newsletter = true }: { items: { href: string; label: string }[]; cta?: ReactNode; newsletter?: boolean }) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
   useEffect(() => {
@@ -59,9 +59,11 @@ export function MobileMenu({ items, cta }: { items: { href: string; label: strin
             </nav>
             <div className="mt-auto space-y-5 pt-6">
               {cta && <div>{cta}</div>}
-              <a href="#newsletter" onClick={() => setOpen(false)} className="btn btn-dark w-full">
-                <EnvelopeSimple size={18} aria-hidden /> Get the newsletter
-              </a>
+              {newsletter && (
+                <a href="#newsletter" onClick={() => setOpen(false)} className="btn btn-dark w-full">
+                  <EnvelopeSimple size={18} aria-hidden /> Get the newsletter
+                </a>
+              )}
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 {legal.map((l) => (
                   <li key={l.href}><Link href={l.href} onClick={close} className="t-micro text-muted">{l.label}</Link></li>

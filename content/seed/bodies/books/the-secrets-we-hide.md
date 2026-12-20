@@ -16,7 +16,7 @@ She has narrated Karin Slaughter for years, and for many fans the two names belo
 
 ## How it lands
 
-Of the 50 most helpful reviews on Audible, 45 gave it five stars. Unhappy readers are mostly long time fans of Slaughter's Will Trent books, who find Emmy harder to like and the plot more predictable.
+Listeners are close to unanimous in its favor. Unhappy readers are mostly long time fans of Slaughter's Will Trent books, who find Emmy harder to like and the plot more predictable.
 
 ## Content
 

@@ -12,7 +12,7 @@ Brown also has fun with his editor, Jason Kaufman, who appears lightly disguised
 
 ## Twenty two hours and 50 minutes
 
-The length is the most common complaint. Of the 50 most helpful reviews on Audible, 22 gave it three stars or fewer. They mention repetition, a familiar kind of villain and science they did not believe. One person found its treatment of religion offensive and stopped.
+The length is the most common complaint. Unhappy listeners also mention repetition, a familiar kind of villain and science they did not believe. One person found its treatment of religion offensive and stopped.
 
 On the other side is a listener who did not pause for two days.
 

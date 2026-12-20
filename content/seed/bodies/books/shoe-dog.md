@@ -18,13 +18,13 @@ The book stops in 1980, so it says almost nothing about Nike as a global brand o
 
 ## What is left out
 
-Air Jordan, the swoosh on every field, the factory scandals of the 1990s: almost none of it is here. Six of the 36 positive reviews we read say they loved the book and wanted the next twenty years. Knight gives those decades a few pages at the end. So think of it as the story of a small company before anybody knew its name.
+Air Jordan, the swoosh on every field, the factory scandals of the 1990s: almost none of it is here. Several listeners say they loved the book and wanted the next twenty years. Knight gives those decades a few pages at the end. So think of it as the story of a small company before anybody knew its name.
 
 ## Is he honest?
 
 One critic calls him insincere and hears boasting behind the modesty. Most people say the reverse, that he admits to being a distant father and a poor communicator. We lean toward the second group, with one reservation. He is hard on himself about feelings and vague about business decisions that hurt others.
 
-Norbert Leo Butz has won two Tony Awards, and you can tell. His narration is rated 4.8.
+Norbert Leo Butz has won two Tony Awards, and you can tell. Listeners like his narration.
 
 ## Who should listen
 

@@ -16,9 +16,9 @@ The childhood chapters are especially vivid, and her portrait of her parents is 
 
 At 19 hours it is long, and readers wanting political inside detail or policy discussion will find little. Some sections, especially later ones, are more polished than revealing.
 
-## Reading the ratings
+## Why opinions split
 
-The numbers look contradictory. The average is 4.9 from almost 184,000 ratings, which is as good as it gets. Yet of the 50 reviews voted most helpful, 39 give three stars or fewer. People who loved it clicked five stars and moved on. People who did not wrote essays.
+It looks like a contradiction. Most listeners adore this book, yet many of the long, detailed reviews are critical. People who loved it said so in a line and moved on. People who did not wrote essays.
 
 What those essays say is worth knowing. Seventeen call it slow or boring. Some feel that her childhood, which she describes as modest, was happier than they were led to expect. Only a handful are about politics, and one of the warmest reviews comes from a listener who opposed her husband through all eight years and changed their mind about her.
 

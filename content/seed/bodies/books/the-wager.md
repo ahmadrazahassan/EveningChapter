@@ -18,9 +18,9 @@ Naval details and the large cast take a little patience at the start. Readers wa
 
 ## Dion Graham's breath
 
-Graham is an admired narrator, but people argue about this recording. Fourteen of the 26 critical reviews we read describe the same thing. He gasps. Sentences rush up to a peak, stop for air and start again. People who love the book say he keeps you on the ship. People who gave up say that when every line is a crisis, none of them is.
+Graham is an admired narrator, but people argue about this recording. Unhappy listeners keep describing the same thing. He gasps. Sentences rush up to a peak, stop for air and start again. People who love the book say he keeps you on the ship. People who gave up say that when every line is a crisis, none of them is.
 
-The narration averages 4.4. This is one to sample for at least five minutes. If you cannot bear it, Grann's book works very well in print, with maps that help.
+This is one to sample for at least five minutes. If you cannot bear it, Grann's book works very well in print, with maps that help.
 
 ## The middle of the story
 

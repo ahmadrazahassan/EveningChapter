@@ -18,7 +18,7 @@ Some readers find the romance melodramatic and Kya's achievements hard to believ
 
 ## Listen to the sample first
 
-Cassandra Campbell's narration is rated 4.7, and fans say her accents add to the book. But 22 of the 38 critical reviews we read are about the voices. They call the Southern accent fake, and several dislike the way Kya sounds as a child. One listener from the North Carolina coast found the dialect insulting.
+Many listeners love Cassandra Campbell's narration, and fans say her accents add to the book. But the voices are the most common subject of the unhappy reviews. They call the Southern accent fake, and several dislike the way Kya sounds as a child. One listener from the North Carolina coast found the dialect insulting.
 
 Kya speaks in this voice for twelve hours, so a five minute sample will tell you more than any review, ours included.
 

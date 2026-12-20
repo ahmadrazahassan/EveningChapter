@@ -16,7 +16,7 @@ It depends on how closely you followed it. A longtime fan said they heard little
 
 ## Six hours in her company
 
-Franklyn narrates, and the voice decides everything. Nine of the 50 most helpful Audible reviews gave one star, and several of those complain about her cadence or slow pace. Thirty eight gave five, and call it raw and honest.
+Franklyn narrates, and the voice decides everything. Unhappy listeners complain about her cadence or slow pace. The larger group calls it raw and honest.
 
 It was published in November 2026 and went straight to number one on the New York Times list. It was also among the most played titles on Audiobooks.com that month.
 

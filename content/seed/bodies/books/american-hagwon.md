@@ -12,11 +12,11 @@ Min Jin Lee takes her time between books, and this is a big one. Kirkus admired 
 
 It runs for 22 hours and 55 minutes. Listeners who came straight from Pachinko were sometimes disappointed. They describe flat characters, repetition and a plot turn they could see coming. One of them called it a Korean soap opera.
 
-The larger group loved it: 40 of the 50 most helpful Audible reviews gave it four or five stars.
+Most listeners loved it.
 
 ## Yerin Ha
 
-The actor, who played the lead in the fourth season of Bridgerton, reads all of it alone. Even the three star reviews stop to praise her. In a novel with so many people, one listener said she made it easy to know who was speaking.
+The actor, who played the lead in the fourth season of Bridgerton, reads all of it alone. Even listeners who were cool on the book stop to praise her. In a novel with so many people, one listener said she made it easy to know who was speaking.
 
 ## A use for a credit
 

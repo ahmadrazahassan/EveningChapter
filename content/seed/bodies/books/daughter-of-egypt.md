@@ -14,7 +14,7 @@ Kirkus enjoyed the book thoroughly and found both Indiana Jones and Miss Marple 
 
 Bessie Carter and Suehyla El-Attar share the reading, over 11 hours and 47 minutes. Kirkus, which reviewed the audio edition separately, liked both. Listeners were tougher. Several found the ancient chapters overacted, and one thought the main voices sounded haughty, which you could argue is accurate for an earl's daughter.
 
-The average sits a little above four. The other repeated criticism is that the switching between periods gets tiring.
+The other repeated criticism is that the switching between periods gets tiring.
 
 ## History or invention
 

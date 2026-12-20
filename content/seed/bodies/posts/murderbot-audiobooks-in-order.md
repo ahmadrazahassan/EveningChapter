@@ -1,18 +1,16 @@
 Martha Wells writes short. Five of the eight main Murderbot books are under five hours, which is lovely for an evening and painful if you pay a full credit for each.
 
-| | Audiobook | Read by | Length | Listeners |
-|---|---|---|---|---|
-| 1 | [All Systems Red](/books/all-systems-red) | Kevin R. Free | 3 hr 17 min | 4.5 |
-| 2 | Artificial Condition | Kevin R. Free | 3 hr 21 min | 4.7 |
-| 2.5 | Rapport | Kevin R. Free | 53 min | 4.0 |
-| 3 | Rogue Protocol | Kevin R. Free | 3 hr 46 min | 4.7 |
-| 4 | Exit Strategy | Kevin R. Free | 3 hr 46 min | 4.8 |
-| 5 | Network Effect | Kevin R. Free | 12 hr 47 min | 4.7 |
-| 6 | Fugitive Telemetry | Kevin R. Free | 4 hr 24 min | 4.7 |
-| 7 | System Collapse | Kevin R. Free | 6 hr 36 min | 4.7 |
-| 8 | Platform Decay | Kevin R. Free | 5 hr 45 min | 4.6 |
-
-The last column is the average rating on Audible, copied on December 18, 2026.
+| | Audiobook | Read by | Length |
+|---|---|---|---|
+| 1 | [All Systems Red](/books/all-systems-red) | Kevin R. Free | 3 hr 17 min |
+| 2 | Artificial Condition | Kevin R. Free | 3 hr 21 min |
+| 2.5 | Rapport | Kevin R. Free | 53 min |
+| 3 | Rogue Protocol | Kevin R. Free | 3 hr 46 min |
+| 4 | Exit Strategy | Kevin R. Free | 3 hr 46 min |
+| 5 | Network Effect | Kevin R. Free | 12 hr 47 min |
+| 6 | Fugitive Telemetry | Kevin R. Free | 4 hr 24 min |
+| 7 | System Collapse | Kevin R. Free | 6 hr 36 min |
+| 8 | Platform Decay | Kevin R. Free | 5 hr 45 min |
 
 ## The trap in the order
 

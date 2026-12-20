@@ -18,7 +18,7 @@ It is long, and the second half, focused on addiction, is very hard to hear. Chi
 
 ## Charlie Thurston
 
-None of the 11 critical reviews we read complains about the narrator. Twenty one of the 39 positive ones bring up his performance, and more than one listener asks whether he is an actor. He is. Some admit they were disappointed at first that Kingsolver was not reading it herself, and got over it quickly.
+Even listeners who disliked the book rarely complain about the narrator. Those who loved it bring up his performance often, and more than one asks whether he is an actor. He is. Some admit they were disappointed at first that Kingsolver was not reading it herself, and got over it quickly.
 
 ## What makes people stop
 

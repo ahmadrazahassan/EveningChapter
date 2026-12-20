@@ -19,7 +19,7 @@ export function Markdown({ children, vars = {}, className = 'prose-site' }: { ch
         components={{
           a: ({ href = '', children: c }) =>
             href.startsWith('/') ? (
-              <Link href={href} prefetch={href.startsWith('/go/') ? false : undefined} rel={href.startsWith('/go/') ? 'sponsored nofollow noopener' : undefined}>
+              <Link href={href} prefetch={href.startsWith('/go/') ? false : undefined} rel={href.startsWith('/go/') ? 'nofollow noopener' : undefined}>
                 {c}
               </Link>
             ) : (

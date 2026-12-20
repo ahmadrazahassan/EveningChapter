@@ -20,12 +20,9 @@ export async function PersonPage({ person }: { person: PersonWithBooks }) {
   const [abc, others] = await Promise.all([getServiceBySlug('audiobooks-com'), getPeople(person.role)]);
   const plan = abc ? await getHeadlinePlan(abc.id) : null;
   const hours = Math.round(person.books.reduce((n, b) => n + (b.runtimeMinutes ?? 0), 0) / 60);
-  const rated = person.books.filter((b) => b.listenerRating?.narration);
-  const average = rated.length ? rated.reduce((n, b) => n + b.listenerRating!.narration!, 0) / rated.length : null;
   const facts: [string, string][] = [
     ['Reviewed here', `${person.books.length} audiobooks`],
     ['Listening time', `${hours} hours`],
-    ...(average ? [['Average narration rating', `${average.toFixed(1)} out of 5 on Audible`] as [string, string]] : []),
   ];
   const start = person.books.find((b) => b.slug === person.startWith);
   return (

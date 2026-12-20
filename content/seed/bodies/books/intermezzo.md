@@ -18,11 +18,11 @@ Peter's sections are written in short, broken sentences that mimic his anxious m
 
 ## Why this one may be better on audio
 
-Rooney leaves out quotation marks, and Peter's chapters are written in fragments. On the page you have to work out who is speaking and what has been left unsaid. Éanna Hardwicke does that for you. His narration is rated 4.6 against 4.3 for the book, and one listener who gave the story three stars gave him five.
+Rooney leaves out quotation marks, and Peter's chapters are written in fragments. On the page you have to work out who is speaking and what has been left unsaid. Éanna Hardwicke does that for you. Listeners tend to praise him more than the book, and one who was lukewarm about the story was full of praise for him.
 
 ## Fair warning about the first hours
 
-Both brothers are introduced through their relationships, and there is a lot of sex early on. A couple of reviewers thought it was there to hook people. The grief for their father comes into focus later, and that is the real subject. One five star review admits that the book felt like a slog until they saw how well it describes the way a death knocks you off balance.
+Both brothers are introduced through their relationships, and there is a lot of sex early on. A couple of reviewers thought it was there to hook people. The grief for their father comes into focus later, and that is the real subject. One admirer admits that the book felt like a slog until they saw how well it describes the way a death knocks you off balance.
 
 There is less chess than you may expect.
 

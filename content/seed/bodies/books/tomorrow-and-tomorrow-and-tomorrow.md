@@ -18,7 +18,7 @@ The novel is long and covers a lot of time, so some sections drag. A few structu
 
 ## Two warnings about the audio
 
-Thirteen of the 25 critical reviews we read bring up the narration. Several call it flat or robotic, and one begs people not to choose the audiobook at all. A couple liked the reading more than the book. The narration averages 4.5. Jennifer Kim reads almost everything, and Julian Cihi appears only for one section, so do not expect a conversation between two actors.
+Unhappy listeners often bring up the narration. Several call it flat or robotic, and one begs people not to choose the audiobook at all. A couple liked the reading more than the book. Jennifer Kim reads almost everything, and Julian Cihi appears only for one section, so do not expect a conversation between two actors.
 
 ## You do not need to play games
 

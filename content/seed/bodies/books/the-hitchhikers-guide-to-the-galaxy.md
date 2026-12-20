@@ -22,7 +22,7 @@ The joke is often in the last four words of a long sentence. One listener who dr
 
 ## Fry and Freeman
 
-Stephen Fry reads only the first book. Martin Freeman, who played Arthur Dent in the 2005 film, takes over from The Restaurant at the End of the Universe. Of the 40 positive reviews we read, 18 name Fry, and even a two star review said he was great.
+Stephen Fry reads only the first book. Martin Freeman, who played Arthur Dent in the 2005 film, takes over from The Restaurant at the End of the Universe. Admirers often name Fry, and even listeners who disliked the book said he was great.
 
 There is also the original BBC radio series, which came before the novel. It is a full cast production with different scenes, and Adams fans tend to say you should know both.
 

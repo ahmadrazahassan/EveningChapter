@@ -12,7 +12,7 @@ Courtney's half is a more familiar thriller, in which everyone is hiding somethi
 
 ## A warning about the narration
 
-We rarely say this, but consider print for this one. Of the 50 most helpful reviews on Audible, 28 gave it three stars, and a large share blame the performance rather than the plot. They describe the reader for Courtney as overwrought. One said it became bearable at 1.2x, and another called the story excellent and the narration horrible in the same headline.
+We rarely say this, but consider print for this one. Many listeners came away disappointed, and a large share blame the performance rather than the plot. They describe the reader for Courtney as overwrought. One said it became bearable at 1.2x, and another called the story excellent and the narration horrible in the same headline.
 
 Jennifer Jill Araya, Brittany Pressley and Gary Tiedemann share the 11 hours. Others enjoyed all three. Two minutes of the sample will settle it for you.
 

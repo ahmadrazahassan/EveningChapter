@@ -10,7 +10,7 @@ Bonnie Garmus had one of the biggest debuts of the decade, and this is the follo
 
 ## A difficult second listen
 
-Audible listeners are split almost down the middle. Of the 50 most helpful reviews, 28 gave three stars or fewer and 22 gave four or five. Some blame the length, some the silliness, and several the voice Seth Numrich gives to one of the Pecks, who seems to shout. One skipped chapters to avoid him.
+Listeners are split almost down the middle. Some blame the length, some the silliness, and several the voice Seth Numrich gives to one of the Pecks, who seems to shout. One skipped chapters to avoid him.
 
 People who enjoyed the book often praise the same performance for its energy. They also say it took a while to win them over.
 

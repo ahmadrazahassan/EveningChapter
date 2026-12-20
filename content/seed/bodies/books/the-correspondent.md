@@ -12,7 +12,7 @@ She is blunt, funny and wrong about quite a lot. That is why people love her.
 
 ## The slow success
 
-It was published in spring 2025 and kept selling by word of mouth, past two million copies according to the publisher. It won the Women's Prize for Fiction, and a film is in development. More than 34,000 Audible listeners have rated it, and the average is 4.8.
+It was published in spring 2025 and kept selling by word of mouth, past two million copies according to the publisher. It won the Women's Prize for Fiction, and a film is in development. Listeners have embraced it in large numbers.
 
 ## Why audio suits it
 
@@ -20,6 +20,6 @@ Maggi-Meg Reed leads a large cast, so the letter writers have voices of their ow
 
 ## Small warnings
 
-The opening is quiet. One listener had to stop several times, because grief and dying are never far off. A couple of the rare low ratings object to Sybil's politics.
+The opening is quiet. One listener had to stop several times, because grief and dying are never far off. A couple of the rare unhappy listeners object to Sybil's politics.
 
 It takes eight hours and 36 minutes. If you have not written to somebody in a while, you may do so afterward. Follow it with [Whistler](/books/whistler).

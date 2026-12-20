@@ -13,7 +13,7 @@ import { Breadcrumbs, Section } from '@/components/layout/Section';
 import { TopSheet } from '@/components/layout/TopSheet';
 import { ExternalButton } from '@/components/ui/Button';
 import { Score } from '@/components/ui/Score';
-import { directLink } from '@/lib/affiliate';
+import { directLink, isAffiliateLink } from '@/lib/affiliate';
 import { getComparisons, getFaqs, getHeadlinePlan, getPlansForService, getServiceBySlug, getServices } from '@/lib/data';
 import { breadcrumbLd, serviceReviewLd } from '@/lib/jsonld';
 import { withPlaceholder } from '@/lib/static-params';
@@ -44,6 +44,7 @@ export default async function ServiceReviewPage({ params }: PageProps<'/reviews/
   const alternatives = all.filter((s) => s.id !== service.id && s.regions.includes('US')).slice(0, 3);
   const related = comparisons.filter((c) => c.serviceA === service.slug || c.serviceB === service.slug);
   const usOnlyNote = !service.regions.includes('US');
+  const paid = isAffiliateLink(service.affiliateLinkSlug);
 
   return (
     <>
@@ -78,7 +79,7 @@ export default async function ServiceReviewPage({ params }: PageProps<'/reviews/
             <div className="flex flex-col items-center gap-3">
               <AffiliateButton service={service} plan={headline} placement="review_verdict" />
               {service.freeTrialDays != null && !directLink(service.affiliateLinkSlug) && (
-                <ExternalButton href={`/go/${service.affiliateLinkSlug}?p=review_visit`} rel="sponsored nofollow noopener" variant="light" size="sm">
+                <ExternalButton href={`/go/${service.affiliateLinkSlug}?p=review_visit`} rel={paid ? 'sponsored nofollow noopener' : 'nofollow noopener'} variant="light" size="sm">
                   Visit {service.name}
                 </ExternalButton>
               )}
@@ -98,7 +99,7 @@ export default async function ServiceReviewPage({ params }: PageProps<'/reviews/
         <div className="mx-auto max-w-[1000px]">
           <h2 id="prices-title" className="t-h3 text-center">Plans and prices</h2>
           <p className="t-small mx-auto mt-3 max-w-[52ch] text-center text-muted">
-            Typed in by hand from {service.name}&apos;s own pages. A price older than 45 days is hidden until we check it again.
+            Taken from {service.name}&apos;s own pages, with a link to each source. A price older than 45 days is hidden until we check it again.
           </p>
           <div className="mt-8"><PriceTable plans={plans} service={service} /></div>
         </div>
@@ -148,7 +149,7 @@ export default async function ServiceReviewPage({ params }: PageProps<'/reviews/
         </Section>
       )}
 
-      <StickyCta label={service.name} note="Affiliate link">
+      <StickyCta label={service.name} note={paid ? 'Affiliate link' : undefined}>
         <AffiliateButton service={service} plan={headline} placement="sticky_bar" size="sm" showTerms={false} />
       </StickyCta>
     </>

@@ -5,8 +5,8 @@
  * Never put "Audiobooks.com", "Audible" or any other trademark in the site name,
  * logo or domain.
  */
-/** The site's own domain without https, for example eveningchapter.online. The contact email follows it. */
-const domain: string = 'eveningchapter.online';
+/** The site's own domain without https, for example eveningchapter.com. The contact email follows it. */
+const domain: string = 'eveningchapter.com';
 const contactUser = 'hello';
 
 export const site = {
@@ -43,7 +43,7 @@ export const site = {
   methodClaims: [
     {
       icon: 'Receipt',
-      title: 'Every fact comes from the official page',
+      title: 'Prices come from the official page',
       text: "Prices, trials and cancellation rules come from each company's own pages, with the source noted.",
     },
     {

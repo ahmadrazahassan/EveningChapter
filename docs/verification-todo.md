@@ -1,5 +1,15 @@
 # What the owner still needs to provide or check
 
+## Before any affiliate manager looks (added 2026-12-21)
+
+- [ ] **eveningchapter.com shows a hosting "under construction" page.** The site itself is on Vercel (evening-chapter.vercel.app). In Vercel, add eveningchapter.com and www.eveningchapter.com to the project, then change the DNS records at your domain company to the ones Vercel shows. Keep the MX records, or email to hello@ stops.
+- [ ] Check that the hello@eveningchapter.com mailbox receives mail.
+- [ ] Contact form and newsletter stay hidden until Vercel has RESEND_API_KEY and EMAIL_FROM (form) plus TOKEN_SIGNING_SECRET and RESEND_AUDIENCE_ID (newsletter). Visitors see the email address instead.
+- [ ] Write a short bio in your own words and add a real photo (About page and `site.config.ts`). A named person with a face is what reviewers look for first.
+- [ ] Make the GitHub repository private. It is public, and its README and docs say the site was built to qualify for affiliate programs.
+- [ ] The editorial policy promises that a person checks every page before it goes live. Read the pages, or change that sentence.
+- [ ] Never show star ratings or customer reviews from Audible or Amazon (Associates policy, Participation Requirements (t)). `listenerRating` in books.json is kept only as notes; no page shows it.
+
 `npm run preflight` prints the live version of this list.
 
 All 7 service reviews, 116 book reviews, 16 guides and lists, 21 blog posts, 24 narrator and author pages and 5 comparisons are published. The reviews are based on official pages, catalog data, critics and listener reviews, not on hands on trials or full listens, and the How we review and Editorial policy pages say so. Read every page once before launch: the editorial policy promises that a person reviews each page.
@@ -7,15 +17,15 @@ All 7 service reviews, 116 book reviews, 16 guides and lists, 21 blog posts, 24 
 ## 1. Your details (site.config.ts)
 
 - [x] `name`: Evening Chapter (chosen by the owner on 2026-12-18, replaces Good Listens)
-- [x] `domain`: eveningchapter.online
+- [x] `domain`: eveningchapter.com
 - [ ] Buy the domain. It was not registered yet on 2026-12-18.
-- [ ] Set up the hello@eveningchapter.online mailbox. The site already shows that address.
+- [ ] Set up the hello@eveningchapter.com mailbox. The site already shows that address.
 - [ ] `mailingAddress`: now "Texas, USA". Before sending any newsletter, add the full address with street or PO box, city, state and ZIP (US email law).
 - [x] `author.name`: Muhammad Ilyas
 - [ ] `author.bio` and `author.photo` (a real photo, never an AI face)
 - [ ] `newsletterSchedule` and `replyTime`
 - [x] `affiliatePrograms`: Amazon Associates (Audible). Add Audiobooks.com once you are accepted.
-- [ ] Add eveningchapter.online to the website list in your Amazon Associates account. The tag in the link is `pageturnaudio-20`.
+- [ ] Add eveningchapter.com to the website list in your Amazon Associates account. The tag in the link is `pageturnaudio-20`.
 - [ ] `content/pages/about.md`: add a paragraph in your own words about who you are and why you started the site
 
 ## 2. Prices (checked 2026-12-07)

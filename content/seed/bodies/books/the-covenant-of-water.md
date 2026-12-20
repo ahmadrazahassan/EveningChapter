@@ -24,7 +24,7 @@ If you have small children, know that the losses in this family include a child.
 
 ## Should an author read his own novel?
 
-Usually we would say no. Verghese is the exception most reviewers agree on: 25 of the 39 positive ones mention his narration, and it averages 4.7. He does the Indian and Scottish voices well. One admirer asks us all to forgive him the American preacher.
+Usually we would say no. Verghese is the exception most listeners agree on, and the ones who loved the book often mention his narration. He does the Indian and Scottish voices well. One admirer asks us all to forgive him the American preacher.
 
 ## Who should listen
 

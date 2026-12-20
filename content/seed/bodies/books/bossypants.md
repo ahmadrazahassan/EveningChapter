@@ -22,7 +22,7 @@ Fey throws lines away. On television that works, because a microphone is close. 
 
 ## Why the top reviews are so harsh
 
-Only eight of the 50 most helpful reviews are positive, while the average from 61,000 ratings is 4.5. Sixteen critics say it bored them or did not make them laugh. Many expected stand up comedy and got a book about work.
+Most listeners enjoy it, but the detailed reviews are much harsher, and a common complaint is that it bored people or did not make them laugh. Many expected stand up comedy and got a book about work.
 
 Judge it as that and it does well. The chapter on improvisation has been borrowed by a thousand office workshops, and the pages about being photographed for a magazine are still the best thing written on the subject. The funniest review we read is from somebody who laughed so hard they scraped their new car along a highway divider.
 

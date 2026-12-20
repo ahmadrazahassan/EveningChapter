@@ -18,11 +18,11 @@ The violence is graphic and frequent. The setup borrows from The Hunger Games an
 
 ## The voices carry the class system
 
-Tim Gerard Reynolds gives the Reds an Irish accent and the Golds an upper class English one. Since Darrow is a Red pretending to be a Gold, you can hear him slip between the two in his own head. It is a clever reading of the book, and the narration is rated 4.8.
+Tim Gerard Reynolds gives the Reds an Irish accent and the Golds an upper class English one. Since Darrow is a Red pretending to be a Gold, you can hear him slip between the two in his own head. It is a clever reading of the book, and listeners love the narration.
 
 ## The Hunger Games comparison
 
-Half of the 50 reviews we read make it, and most mean it kindly. Both have poor children, rich overlords and a deadly contest. The difference is size. Darrow commands armies, takes castles and does things that Katniss would not forgive.
+Listeners make it all the time, and most mean it kindly. Both have poor children, rich overlords and a deadly contest. The difference is size. Darrow commands armies, takes castles and does things that Katniss would not forgive.
 
 The violence includes sexual violence, mostly offstage. One person gave up two hours from the end because of how bitter it felt.
 

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { ArrowRight, Plus } from '@phosphor-icons/react/dist/ssr';
 import { Blob } from '@/components/illustrations/Blob';
 import { GenreShape } from '@/components/illustrations/GenreShape';
@@ -15,6 +16,8 @@ const shapes = ['hexagon', 'roundsquare', 'flower', 'doublecircle', 'pill', 'sta
 
 /** Hidden component gallery: buttons on every surface, colors, type, shapes and characters. */
 export default function Styleguide() {
+  // A design tool for local work only. Visitors to the live site get a normal 404.
+  if (process.env.NODE_ENV === 'production') notFound();
   return (
     <div className="space-y-4 p-3 md:p-4">
       <section className="sheet p-8 md:p-12">

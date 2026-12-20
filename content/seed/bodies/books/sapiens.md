@@ -18,7 +18,7 @@ Specialists have criticized some of the book's broad claims and speculation, and
 
 ## The argument listeners have with it
 
-Nineteen of the 28 critical reviews we read make the same point: Harari states guesses as facts. Many of them enjoyed the early chapters, on the other human species and the spread of language, and lost patience when he reached farming, empire and capitalism.
+Unhappy listeners keep making the same point: Harari states guesses as facts. Many of them enjoyed the early chapters, on the other human species and the spread of language, and lost patience when he reached farming, empire and capitalism.
 
 Academic reviewers have said similar things, so it is a fair objection. It does not make the book useless. Treat it as a long, clever essay by one historian, and argue back.
 

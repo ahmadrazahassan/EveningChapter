@@ -16,7 +16,7 @@ The recording includes six new performances by the pianist Han Chen, of Chopin, 
 
 ## After Demon Copperhead
 
-Expectations are the problem. Many listeners arrived straight from [Demon Copperhead](/books/demon-copperhead) wanting that voice and that fury, and 16 of the 50 most helpful Audible reviews gave this three stars or fewer. They found it slow, sad and full of musical terms.
+Expectations are the problem. Many listeners arrived straight from [Demon Copperhead](/books/demon-copperhead) wanting that voice and that fury, and a good number came away disappointed. They found it slow, sad and full of musical terms.
 
 Others thought it was among her best. The people who love it tend to mention music, or a first love they never quite explained to anybody.
 

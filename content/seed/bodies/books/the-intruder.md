@@ -16,7 +16,7 @@ Joe Hempel, Patricia Santomasso and Tina Wolstencroft divide the recording, whic
 
 ## For and against
 
-With almost 12,000 ratings on Audible the average is about four and a half. The lowest reviews call it childish or say the plot repeats earlier books. One devoted reader ranked it last among all her novels, while another called the ending one of her best.
+Most listeners enjoy it. The harshest reviews call it childish or say the plot repeats earlier books. One devoted reader ranked it last among all her novels, while another called the ending one of her best.
 
 A child is abused and neglected here, and the scenes are direct. If that is a line for you, choose [The Housemaid](/books/the-housemaid), where the cruelty is between adults.
 

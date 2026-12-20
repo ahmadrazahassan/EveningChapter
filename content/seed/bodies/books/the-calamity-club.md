@@ -10,7 +10,7 @@ Kirkus notes that all of this, including an adoption and a mother who turns up d
 
 This is the audiobook of the year by popular vote. It won the audiobook category at the 2026 Goodreads Choice Awards with 118,604 votes, and historical fiction with 289,010.
 
-Jenna Lamia and January LaVoy share the reading. Lamia was also one of the voices on the audio edition of The Help. Listener reviews are close to unanimous. Of the 50 most helpful on Audible, 46 gave it five stars, and one person who had already read it in print said the audio was a different experience because of the performance of Meg.
+Jenna Lamia and January LaVoy share the reading. Lamia was also one of the voices on the audio edition of The Help. Listener reviews are close to unanimous, and one person who had already read it in print said the audio was a different experience because of the performance of Meg.
 
 ## The critics were cooler
 

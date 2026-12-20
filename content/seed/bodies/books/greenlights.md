@@ -18,11 +18,11 @@ The life lessons can feel like a motivational speech, and some readers find them
 
 ## How he reads it
 
-McConaughey acts the book. He whispers, he growls, he shouts. Two of the reviews we read complain that you turn it up to catch a murmur and then get yelled at, and one of them spilled coffee. That makes it a poor choice for late nights and an entertaining one for a long drive.
+McConaughey acts the book. He whispers, he growls, he shouts. Some listeners complain that you turn it up to catch a murmur and then get yelled at, and one of them spilled coffee. That makes it a poor choice for late nights and an entertaining one for a long drive.
 
 ## The same quality, loved and hated
 
-Nine of the 32 critical reviews use words like arrogant or narcissistic. Others doubt that the stories happened the way he tells them. The fans describe the same man and call him honest and funny. There is an easy way to find out which side you are on, because the first twenty minutes sound exactly like the rest.
+Unhappy listeners often use words like arrogant or narcissistic. Others doubt that the stories happened the way he tells them. The fans describe the same man and call him honest and funny. There is an easy way to find out which side you are on, because the first twenty minutes sound exactly like the rest.
 
 The violence between his parents is played for laughs, and not everybody laughs.
 

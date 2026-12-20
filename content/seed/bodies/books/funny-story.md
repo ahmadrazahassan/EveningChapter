@@ -18,7 +18,7 @@ If you do not enjoy romance tropes, this will not convert you. The plot follows 
 
 ## How explicit is it?
 
-More than the cartoon cover suggests. Five of the 20 critical reviews we read are about sex or swearing, and one gave up over it. There are several open door scenes, mostly in the second half. Miles and Daphne talk as much as they do anything else, and those conversations are what fans remember.
+More than the cartoon cover suggests. Some unhappy listeners object to the sex or the swearing, and one gave up over it. There are several open door scenes, mostly in the second half. Miles and Daphne talk as much as they do anything else, and those conversations are what fans remember.
 
 ## Where it sits among Emily Henry's books
 

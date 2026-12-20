@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { EnvelopeSimple, MagnifyingGlass } from '@phosphor-icons/react/dist/ssr';
 import { AudibleButton, AudibleNote } from '@/components/content/AudibleCta';
 import { LogoMark } from '@/components/illustrations/Logo';
+import { newsletterReady } from '@/lib/env';
 import { siteName } from '@/site.config';
 import { MobileMenu } from './MobileMenu';
 import { NavLinks } from './NavLinks';
@@ -31,11 +32,14 @@ function Actions() {
       <Link href="/search" className="icon-btn" aria-label="Search">
         <MagnifyingGlass size={18} />
       </Link>
-      <a href="#newsletter" className="btn btn-light btn-sm hidden min-[900px]:inline-flex">
-        <EnvelopeSimple size={17} aria-hidden /> Newsletter
-      </a>
+      {newsletterReady && (
+        <a href="#newsletter" className="btn btn-light btn-sm hidden min-[900px]:inline-flex">
+          <EnvelopeSimple size={17} aria-hidden /> Newsletter
+        </a>
+      )}
       <MobileMenu
         items={navItems}
+        newsletter={newsletterReady}
         cta={<><AudibleButton placement="menu" className="w-full" /><AudibleNote className="mt-2 text-center text-muted" /></>}
       />
     </div>

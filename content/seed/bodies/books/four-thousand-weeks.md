@@ -18,7 +18,7 @@ If you want a step by step system, the book deliberately refuses to give one. So
 
 ## It says time management on the cover
 
-That causes trouble. Some people wanted a method and got a philosopher telling them that the method is the problem. Of the 50 reviews we read, 14 give one star and 28 give five, with very few in the middle.
+That causes trouble. Some people wanted a method and got a philosopher telling them that the method is the problem. Listeners tend to love it or reject it, with very few in the middle.
 
 If you are unsure, go to the end first. The appendix has ten practical suggestions, such as keeping two lists, one of them deliberately endless, and deciding in advance what to fail at. If those make you smile, you will like the rest.
 

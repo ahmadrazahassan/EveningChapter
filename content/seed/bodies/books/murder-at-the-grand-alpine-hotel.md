@@ -16,7 +16,7 @@ Hayley Atwell, Lucy Boynton, Adeel Akhtar and Mara Wilson lead the performance o
 
 ## The arguments
 
-Only 28 of the 50 most helpful Audible reviews gave it four stars or more, and the disagreement is easy to sum up. People who wanted Agatha Christie got Lucy Foley. They object to the coarse details and the modern attitudes, and say a plot turn around halfway stretches belief. People who wanted a snowbound mystery with good actors enjoyed themselves.
+Listeners are divided, and the disagreement is easy to sum up. People who wanted Agatha Christie got Lucy Foley. They object to the coarse details and the modern attitudes, and say a plot turn around halfway stretches belief. People who wanted a snowbound mystery with good actors enjoyed themselves.
 
 ## Our suggestion
 

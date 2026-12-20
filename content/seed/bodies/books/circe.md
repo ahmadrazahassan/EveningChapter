@@ -18,9 +18,9 @@ The structure is episodic, moving from one mythic encounter to the next, so the 
 
 ## The volume problem
 
-Perdita Weeks has one of the highest narration scores on our site, 4.9 out of 5. Of the 36 positive reviews we read, 25 bring up her performance, and one listener admired the way she moves between male and female voices.
+Perdita Weeks is one of the most praised narrators on our site. Listeners who loved the book bring up her performance again and again, and one admired the way she moves between male and female voices.
 
-There is a catch. She drops to a whisper in the quiet scenes, and at least four listeners, including one who gave it five stars, had trouble hearing them. In a car or on a train you may be turning the volume up and down. Headphones at home are the better choice.
+There is a catch. She drops to a whisper in the quiet scenes, and several listeners, including people who loved the book, had trouble hearing them. In a car or on a train you may be turning the volume up and down. Headphones at home are the better choice.
 
 ## Do you need to know the myths?
 

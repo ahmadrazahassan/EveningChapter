@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Headphones } from '@phosphor-icons/react/dist/ssr';
 import { Cover, pastelForBook } from '@/components/content/Cover';
 import { formatRuntime, listJoin } from '@/lib/format';
 import type { BookWithReview } from '@/lib/schemas';
@@ -19,13 +18,6 @@ export function BookMini({ book, headingLevel = 'h3' }: { book: BookWithReview; 
       </H>
       <p className="mt-1 line-clamp-1 text-[13px] text-muted">{listJoin(book.authors)}</p>
       <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[13px] text-ink-2">
-        {book.listenerRating && (
-          <span className="inline-flex items-center gap-1">
-            <Headphones size={14} className="text-ink" aria-hidden />
-            <span className="sr-only">Listener average </span>
-            <span className="font-semibold text-ink">{book.listenerRating.average.toFixed(1)}</span>
-          </span>
-        )}
         {book.runtimeMinutes && <span>{formatRuntime(book.runtimeMinutes)}</span>}
       </p>
     </article>

@@ -18,7 +18,7 @@ The tone is confident and sometimes macho, and the book oversells how often thes
 
 ## What is missing from the audio version
 
-Voss keeps referring to a worksheet. In the printed book it is at the back, under the name Negotiation One Sheet. Five of the 50 reviews we read miss it, or ask for a PDF. If you plan to use the method, borrow the print edition for an afternoon and copy that page.
+Voss keeps referring to a worksheet. In the printed book it is at the back, under the name Negotiation One Sheet. Listeners keep missing it, or asking for a PDF. If you plan to use the method, borrow the print edition for an afternoon and copy that page.
 
 ## Does it work?
 

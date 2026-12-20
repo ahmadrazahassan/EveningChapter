@@ -18,13 +18,13 @@ Some coincidences are convenient, and Cameron's storyline is less compelling tha
 
 ## Not enough octopus
 
-Marcellus is on the cover and in every recommendation, but his chapters are few and only a minute or two long. Six of the ten critical reviews we read are from people who came for him and got a human story. One sent the book back a third of the way through. Think of him as the narrator who knows the answer, and Tova as the main character, and you will be happier.
+Marcellus is on the cover and in every recommendation, but his chapters are few and only a minute or two long. Most of the unhappy reviews come from people who came for him and got a human story. One sent the book back a third of the way through. Think of him as the narrator who knows the answer, and Tova as the main character, and you will be happier.
 
 Cameron is the other sticking point. He is thirty and behaves as if he were fifteen. He grows up, slowly.
 
 ## Marin Ireland
 
-She has a following of her own. One listener found the book by searching for her name. Fourteen of the 40 positive reviews talk about the narration, and it is rated 4.9.
+She has a following of her own. One listener found the book by searching for her name. Admirers talk about the narration a lot, and it is widely praised.
 
 ## Who should listen
 

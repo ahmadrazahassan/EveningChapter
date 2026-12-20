@@ -22,7 +22,7 @@ Hai uses pills and lies about it, and the book stays close to him when he does. 
 
 ## How much does beauty count?
 
-Fifteen of the 31 positive reviews we read talk about the language. One simply says that this is the best book of our time. Among the 19 critics, the word for the same thing is description: it goes on, and the story does not. Twelve people settled on three stars, which is unusual. Most books here get loved or hated.
+Admirers talk most about the language. One simply says that this is the best book of our time. Among the critics, the word for the same thing is description: it goes on, and the story does not. A lot of people land in the middle, which is unusual. Most books here get loved or hated.
 
 James Aaron Oh gives the minor characters broad accents, including a New England one that two listeners did not believe. Hai himself is read simply.
 

@@ -11,7 +11,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<'/authors/[slug]'>): Promise<Metadata> {
   const p = await getPersonBySlug('author', (await params).slug);
-  return p ? pageMeta({ title: `${p.name} audiobooks: where to start`, description: `${p.headline} ${p.books.length} audiobooks reviewed, with lengths, listener ratings and the one to hear first.`, path: `/authors/${p.slug}` }) : {};
+  return p ? pageMeta({ title: `${p.name} audiobooks: where to start`, description: `${p.headline} ${p.books.length} audiobooks reviewed, with lengths and narrators.`, path: `/authors/${p.slug}` }) : {};
 }
 
 export default async function Page({ params }: PageProps<'/authors/[slug]'>) {

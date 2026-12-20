@@ -32,7 +32,7 @@ Several listeners got lost in the first hour, when all ten guests arrive at once
 
 ## Dan Stevens and the volume knob
 
-Thirty of the 42 positive reviews we read praise his reading, and people who like it really like it. The handful who do not say that he goes from a boom to a mumble. One family gave up on a car trip because they kept adjusting the sound. If you listen while driving, try Hugh Fraser's recording.
+Many listeners single out his reading, and people who like it really like it. The handful who do not say that he goes from a boom to a mumble. One family gave up on a car trip because they kept adjusting the sound. If you listen while driving, try Hugh Fraser's recording.
 
 ## Who should listen
 

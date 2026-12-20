@@ -18,7 +18,7 @@ The homecoming half is long and heavy, with addiction, loss and a romance plot t
 
 ## What veterans and their families say
 
-This is a book people review with their own lives. Twenty six of the 43 positive reviews we read mention the war, nurses or somebody who served. One woman of 73 wrote that she remembered it all. A daughter whose father did three tours said it helped her understand him.
+This is a book people review with their own lives. Many of the people who loved it mention the war, nurses or somebody who served. One woman of 73 wrote that she remembered it all. A daughter whose father did three tours said it helped her understand him.
 
 The minority view is just as firm. One critic, who knew men who fought there, caught Frankie's friends using phrases nobody said in the 1970s. Others found Frankie spoiled and the romance borrowed from a soap opera.
 

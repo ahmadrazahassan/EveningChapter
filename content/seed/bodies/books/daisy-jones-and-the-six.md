@@ -24,7 +24,7 @@ The songs exist now. The lyrics are printed at the end of the novel, and when th
 
 ## Who is speaking?
 
-Each line starts with a name in print. On audio you learn the voices, and it takes about half an hour. Jennifer Beals is Daisy and Pablo Schreiber is Billy. The cast gets a 4.9 for performance, higher than the book, and one listener who usually dislikes this format said it was the only way they could imagine this story.
+Each line starts with a name in print. On audio you learn the voices, and it takes about half an hour. Jennifer Beals is Daisy and Pablo Schreiber is Billy. Listeners praise the cast even more than the book, and one listener who usually dislikes this format said it was the only way they could imagine this story.
 
 ## Who should listen
 

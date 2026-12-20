@@ -16,9 +16,9 @@ It is a rare memoir that makes you laugh out loud and also teaches you a great d
 
 The structure is loose, with chapters that jump in time. If you want a celebrity memoir about The Daily Show, look elsewhere: this ends before his career in America.
 
-## Forty nine out of fifty
+## Almost nobody dislikes it
 
-That is how many of the reviews we read give it five stars, more than any other book here. The last one gives four. We looked for a serious complaint and found one person noting that there is some bad language.
+Few books on this site are as widely loved. We looked for a serious complaint and found one person noting that there is some bad language.
 
 People say the same three things. They laughed, they learned something about South Africa, and they think about his mother.
 

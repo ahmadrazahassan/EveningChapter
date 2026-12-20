@@ -18,13 +18,13 @@ This is the busiest book in the series. Plot threads multiply, and the pace can 
 
 ## Where did Teddy Hamilton go?
 
-He is in the credits, but he reads far less here than he did in the first two books, and fans noticed. One three star review says half the story is missing without him, and a five star review asks plainly for him to come back. Most of Xaden's lines are now read by a woman.
+He is in the credits, but he reads far less here than he did in the first two books, and fans noticed. One lukewarm listener says half the story is missing without him, and a delighted one asks plainly for him to come back. Most of Xaden's lines are now read by a woman.
 
 ## Do this before you start
 
-Relisten to the end of Iron Flame, or find a good recap. The critical reviews complain of too many people and places, and even a four star listener called the first quarter a jumble. Yarros explains very little of what happened before.
+Relisten to the end of Iron Flame, or find a good recap. The critical reviews complain of too many people and places, and even a listener who liked it called the first quarter a jumble. Yarros explains very little of what happened before.
 
-The reviews split as sharply as any on our site: 20 of the 50 most helpful give one or two stars and 28 give four or five. The overall average from more than 40,000 ratings is 4.7.
+The detailed reviews split as sharply as any on our site, though most listeners still love it.
 
 ## Who should listen
 

@@ -14,7 +14,7 @@ The tone shifts a lot. One listener came in expecting romance, another called it
 
 Time loop stories repeat by design, and the writer's job is to make each lap different. Kirkus thought Harrison found some neat twists but that the repeats began to drag, and judged the book less ambitious than Play Nice, her novel from 2025. Listeners split almost evenly. Critics of the book say Willa is too helpless for too long and that the plot goes off the rails once the mask comes in. One fan wanted a couple more loops before the rules broke down.
 
-The listener average sits around four out of five, below most books we cover. It still won the horror category at the 2026 Goodreads Choice Awards.
+Listeners are cooler on it than on most books we cover. It still won the horror category at the 2026 Goodreads Choice Awards.
 
 ## The audio edition
 

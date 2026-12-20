@@ -18,7 +18,7 @@ The early chapters move slowly as the world is set up. The horror elements later
 
 ## If you have seen The Expanse
 
-Eleven of the 50 reviews we read mention the television series. Some came to the book from the show and were sorry to know the answers already. The plot is close to the first season and part of the second. What the book adds is Miller from the inside, and he is worse off than he looks on screen.
+Many listeners mention the television series. Some came to the book from the show and were sorry to know the answers already. The plot is close to the first season and part of the second. What the book adds is Miller from the inside, and he is worse off than he looks on screen.
 
 ## How long to give it
 
@@ -26,7 +26,7 @@ One unhappy listener had heard that it gets going after 15 hours and quit well b
 
 ## The narrator
 
-Jefferson Mays is a stage actor with a precise way of speaking. One five star reviewer found his clipped delivery annoying at first and then stopped noticing. He reads the other books in the series too, so it is worth getting used to him.
+Jefferson Mays is a stage actor with a precise way of speaking. One admirer found his clipped delivery annoying at first and then stopped noticing. He reads the other books in the series too, so it is worth getting used to him.
 
 ## Who should listen
 

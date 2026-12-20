@@ -10,7 +10,7 @@ Horror has a long tradition of films that should not be watched. Hailey Piper, w
 
 ## How much we can tell you
 
-This is the least tested book on our site. The audiobook came out in September 2026, and when we checked it had no listener ratings on Audible and no review in Kirkus. What we can give you is the premise, the author's record and the facts of the recording. There is no rating on this page, and we will add one when there is something to base it on.
+This is the least tested book on our site. The audiobook came out in September 2026, and when we checked it had almost no listener reviews and no review in Kirkus. What we can give you is the premise, the author's record and the facts of the recording. There is no rating on this page, and we will add one when there is something to base it on.
 
 ## The edition
 

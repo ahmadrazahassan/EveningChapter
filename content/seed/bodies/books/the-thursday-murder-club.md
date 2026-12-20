@@ -18,7 +18,7 @@ There are many viewpoints and a lot of characters, so the plot can feel scattere
 
 ## Where the audio helps and where it does not
 
-Lesley Manville's narration is rated 4.6, higher than the book's own 4.4. The trouble is practical. The novel has more than a hundred very short chapters, and one fan of the book complained that the sound level changes between them. Seven of the critical reviews say there are too many people to keep straight, and Osman does introduce residents, police officers, developers and a priest within the first few hours.
+Listeners praise Lesley Manville's narration more than the book itself. The trouble is practical. The novel has more than a hundred very short chapters, and one fan of the book complained that the sound level changes between them. Unhappy listeners often say there are too many people to keep straight, and Osman does introduce residents, police officers, developers and a priest within the first few hours.
 
 ## The rest of the series
 

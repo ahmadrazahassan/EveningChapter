@@ -18,7 +18,7 @@ The writing is plain and the characters are broad. Some plot turns stretch belie
 
 ## What you are paying for
 
-Nobody praises the prose. Seven of the 19 critical reviews we read mention the writing, and one compares it with a high school assignment. The people who gave it five stars do not argue. They say they finished it in a day or four, and that the second half surprised them.
+Nobody praises the prose. Unhappy listeners often mention the writing, and one compares it with a high school assignment. The fans do not argue. They say they finished it in a day or four, and that the second half surprised them.
 
 That is an honest trade. Keep this for a flight, a migraine or a weekend of cleaning your own house.
 

@@ -24,7 +24,7 @@ export default async function GenrePage({ params }: PageProps<'/genres/[slug]'>)
   const { slug } = await params;
   const genre = await getGenreBySlug(slug);
   if (!genre || genre.count === 0) notFound();
-  const books = await getBooks({ genre: genre.slug, sort: 'score' });
+  const books = await getBooks({ genre: genre.slug });
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Books', path: '/books' }, { name: genre.name, path: `/genres/${genre.slug}` }])} />

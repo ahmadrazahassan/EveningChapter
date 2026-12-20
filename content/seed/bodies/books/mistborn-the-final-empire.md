@@ -18,7 +18,7 @@ The noble society chapters, where Vin learns to pass as a lady at balls, slow th
 
 ## Speed it up a little
 
-Michael Kramer reads at a measured pace. Nine of the 17 critical reviews we read mention him, with words like flat and slow, and one person used 1.25 speed for the first time in their life. At that speed the book drops from almost 25 hours to about 20. The narration is still rated 4.8, so most people are happy to leave it alone.
+Michael Kramer reads at a measured pace. Unhappy listeners often mention him, with words like flat and slow, and one person used 1.25 speed for the first time in their life. At that speed the book drops from almost 25 hours to about 20. Most people are happy to leave it alone.
 
 ## Learning the metals
 

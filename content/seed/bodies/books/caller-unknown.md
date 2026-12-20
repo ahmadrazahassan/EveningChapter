@@ -12,7 +12,7 @@ It is a thriller about a child leaving home, with guns.
 
 ## Why the numbers are low
 
-Gillian McAllister wrote Wrong Place Wrong Time, which many people adored, and several came here hoping for another. The average on Audible is 3.9, the lowest of any new thriller we cover. More than half of the 50 most helpful reviews gave it three stars or fewer.
+Gillian McAllister wrote Wrong Place Wrong Time, which many people adored, and several came here hoping for another. Listeners are cooler on it than on any other new thriller we cover, and many of the detailed reviews are lukewarm.
 
 They name two problems. The first half is slow, with a lot of Simone's thoughts repeated. And the Texas of the book did not convince people who live there, which is not helped by British actor Juliet Rylance having to do the accents.
 

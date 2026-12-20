@@ -13,7 +13,8 @@ We also review services we have no relationship with, because a fair comparison 
 ## How you can tell
 
 - Affiliate buttons are marked with the words "affiliate link" right beside or under them.
-- Audible buttons open Amazon directly, so you can see where they lead. Other service buttons go through a short address on this site that starts with /go/.
+- Audible buttons open Amazon directly, so you can see where they lead.
+- Buttons for services we have no affiliate agreement with carry no such label, because those links pay us nothing. They go through a short address on this site that starts with /go/, which sends you straight on and records nothing.
 - We place a short disclosure near our recommendations and at the bottom of every page.
 
 ## What commissions do not change

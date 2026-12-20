@@ -18,7 +18,7 @@ The pace is deliberate. Many chapters step back in time just as the present day 
 
 ## Who is who
 
-Ten of the 26 critical reviews we read complain of getting lost, and a couple of fans admit to it too. One listener counted about 30 characters, five of them with the same surname. This should help:
+Unhappy listeners often complain of getting lost, and a couple of fans admit to it too. One listener counted about 30 characters, five of them with the same surname. This should help:
 
 - Barbara Van Laar is the girl who disappears in 1975. Bear is the brother who disappeared in 1961.
 - Alice is their mother, and Peter is their father. His own father is also called Peter.

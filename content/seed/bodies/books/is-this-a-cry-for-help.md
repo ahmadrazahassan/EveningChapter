@@ -16,6 +16,6 @@ Kirkus did note that everything goes wrong for Darcy at the same moment, and tha
 
 ## What we know about the audio
 
-Natalie Naudus reads it in seven hours and 19 minutes. It has been rated by only 25 people on Audible, so take the 4.4 average lightly. One of the two written reviews comes from somebody who heard two librarian novels in two days and preferred this one by far.
+Natalie Naudus reads it in seven hours and 19 minutes. Very few listeners have reviewed it so far. One of them heard two librarian novels in two days and preferred this one by far.
 
 It appears among the Staff Picks at Audiobooks.com. If you want the library as a magic door, choose [The Astral Library](/books/the-astral-library). If you want it as a workplace, this is the better book.

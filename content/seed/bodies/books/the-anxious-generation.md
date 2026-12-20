@@ -18,7 +18,7 @@ Some researchers argue that the evidence linking social media to mental illness 
 
 ## Teachers and parents recognize it
 
-Thirty nine of the 50 reviews we read give five stars, and 33 of the positive ones mention children or parents. High school teachers say he describes their classrooms. A counselor says it matches what they hear at work.
+Most listeners love it, and the people who praise it usually mention children or parents. High school teachers say he describes their classrooms. A counselor says it matches what they hear at work.
 
 That is strong testimony, but it is not proof, and the thoughtful critics say so. Rising phone use and rising anxiety happened together, and whether one caused the other is still being argued in the journals. Haidt answers some of these objections on his website and has changed details since publication.
 

@@ -6,7 +6,7 @@ She does not flatter herself. Among the things she admits is hitting her husband
 
 ## A split you should know about
 
-The overall average on Audible is extremely high, 4.9 from more than 8,000 ratings. The written reviews tell you why it is not for everyone. Of the 50 marked most helpful, 27 gave five stars and 23 gave one. There is nothing in between.
+Most listeners love it. The written reviews tell you why it is not for everyone: people either adore it or hate it, with nothing in between.
 
 Fans praise her honesty and say it made them braver about their own past. People who hated it usually stopped early, and the reason they give is the explicit sexual detail and the swearing. A few question how anyone could remember being a toddler so clearly, or think parts of the story do not add up.
 

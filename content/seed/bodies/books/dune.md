@@ -20,7 +20,7 @@ The opening hours are dense with invented terms and politics, and you may want a
 
 This is the thing to know before you buy. Some chapters are acted by the cast, with music. Others are read by a single narrator who does every voice, and the change can come in the middle of a scene. A character may therefore sound like two different people within ten minutes.
 
-Of the 50 reviews we read, 22 mention it. Plenty of those are still positive, and the edition averages 4.7 from more than 127,000 ratings, so most people get used to it. Listen to a sample first if this kind of thing bothers you.
+Many listeners mention it. Plenty of them still enjoyed the recording, and most people get used to it. Listen to a sample first if this kind of thing bothers you.
 
 ## Getting through the opening
 

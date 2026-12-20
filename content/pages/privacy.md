@@ -1,5 +1,3 @@
-*This policy is written in plain English. Have it reviewed by a qualified professional before launch.*
-
 ## Who we are
 
 {{siteName}} ({{domain}}) is run by {{authorName}}. Contact: {{contactEmail}}. Postal address: {{mailingAddress}}.
@@ -29,7 +27,7 @@
 
 ## Who we share it with
 
-We share data only with services that help us run the site: our hosting provider and our email delivery provider. When you click an affiliate link you leave our site; the partner's own privacy policy then applies, and it may set cookies to credit the referral.
+We share data only with services that help us run the site: our hosting provider, Vercel, and our email delivery provider, Resend. When you click an affiliate link you leave our site; the partner's own privacy policy then applies, and it may set cookies to credit the referral.
 
 ## How long we keep it
 

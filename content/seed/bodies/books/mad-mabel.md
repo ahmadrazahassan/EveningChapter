@@ -12,7 +12,7 @@ Hannah Fredericksen and Jenny Seedsman divide the narration, which keeps old Els
 
 ## Reception
 
-Readers voted it best mystery and thriller of 2026 at the Goodreads Choice Awards, with 204,601 votes. It also appears on the Audiobooks.com Best of 2026 list, and nearly 25,000 Audible listeners have rated it, with a very high average.
+Readers voted it best mystery and thriller of 2026 at the Goodreads Choice Awards, with 204,601 votes. It also appears on the Audiobooks.com Best of 2026 list, and listeners have taken to it in large numbers.
 
 Kirkus was fond of it with a caveat. The grumpy loner softened by a charming child is a setup you have met before. The reviewer thought the older storyline had the fresher characters, especially a couple named Cess and Ness.
 

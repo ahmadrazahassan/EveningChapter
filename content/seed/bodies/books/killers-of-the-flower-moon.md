@@ -18,7 +18,7 @@ There are many names to track, and the structure moves between the human story a
 
 ## The three narrators
 
-Listeners cannot agree on any of them. One thinks Will Patton is the highlight and the other two are dull. Another thinks Ann Marie Lee is excellent and that Patton sounds like a comedian doing a bad detective. A third says Patton ruined it. Thirty one of the 50 reviews we read have something to say about the narration, and the narration averages 4.4, low for a book this good.
+Listeners cannot agree on any of them. One thinks Will Patton is the highlight and the other two are dull. Another thinks Ann Marie Lee is excellent and that Patton sounds like a comedian doing a bad detective. A third says Patton ruined it. Most listener reviews have something to say about the narration, and it is the main reason the recording is less loved than the book.
 
 Ann Marie Lee reads the first part, about the murders. Patton takes over for the investigation. Danny Campbell reads Grann's own search in the present. The switch from Lee to Patton is abrupt, so give him half an hour.
 

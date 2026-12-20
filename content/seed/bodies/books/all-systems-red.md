@@ -18,7 +18,7 @@ It is short, and the world building is kept to what the story needs. If you want
 
 ## Three hours for a full credit
 
-This is the main complaint, and it is fair. Twenty five of the 50 reviews we read mention the length or the cost. One listener worked out that four credits buys about 12 hours across the first four novellas, which is the length of a single normal audiobook.
+This is the main complaint, and it is fair. It is the complaint listeners raise most often. One listener worked out that four credits buys about 12 hours across the first four novellas, which is the length of a single normal audiobook.
 
 So do not use a credit. Look at the cash price, which is often lower for novellas, or borrow it through your library. If you love it, save your credit for Network Effect, the first full length novel in the series.
 

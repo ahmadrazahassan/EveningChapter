@@ -18,7 +18,7 @@ This is the second Falling For book. People who heard the first one say this is 
 
 Teddy Hamilton, who is also part of the cast on the Empyrean books, shares the recording with Samantha Brentmoor. It lasts eight hours and 17 minutes.
 
-The average on Audible is 4.7, from 112 ratings, which probably means that most of them come from people who already like this author. None of the 16 written reviews we found was lower than four stars.
+Only a small number of listeners have reviewed it so far, probably most of them people who already like this author, and they are warm.
 
 ## Should you?
 

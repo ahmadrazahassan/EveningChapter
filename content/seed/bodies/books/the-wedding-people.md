@@ -18,13 +18,13 @@ The premise will be too painful for some listeners. The humor occasionally under
 
 ## Know this first
 
-Phoebe has come to the hotel to end her life, and she is calm about it. The book says so in its first pages, but the official description is coy, and one kind five star reviewer wrote their review only to warn people. It is handled with care. It is also described plainly.
+Phoebe has come to the hotel to end her life, and she is calm about it. The book says so in its first pages, but the official description is coy, and one kind listener who loved it wrote a review only to warn people. It is handled with care. It is also described plainly.
 
 ## The language
 
-Seven of the 14 critical reviews we read object to sex and swearing. There is a running joke involving a car that one listener could not forgive. The humor is bawdy in the way that weddings are, and it sits right beside grief. If that mixture sounds wrong to you, trust the feeling.
+Many of the unhappy reviews object to sex and swearing. There is a running joke involving a car that one listener could not forgive. The humor is bawdy in the way that weddings are, and it sits right beside grief. If that mixture sounds wrong to you, trust the feeling.
 
-Helen Laser's narration is rated 4.6, and ten fans single her out.
+Listeners like Helen Laser's narration, and fans single her out.
 
 ## Who should listen
 

@@ -158,7 +158,7 @@ export default async function HomePage() {
           {[
             { title: 'Read by the author', text: 'Memoirs and big ideas in the voice of the person who wrote them.', books: shelves.byAuthor, href: '/lists/audiobooks-read-by-the-author', link: 'All author read picks' },
             { title: 'Finished in a weekend', text: 'Under eight hours, so one good walk and a few chores will do it.', books: shelves.short, href: '/lists/short-audiobooks', link: 'More short audiobooks' },
-            { title: 'Loved by listeners', text: 'The highest averages on this site, from tens of thousands of ratings.', books: shelves.loved, href: '/books?sort=score', link: 'Sort every book by rating' },
+            { title: 'Worth a whole credit', text: 'Over 20 hours each, so one credit buys a lot of listening.', books: shelves.long, href: '/lists/long-audiobooks-worth-a-credit', link: 'More long audiobooks' },
           ].map((s) => (
             <div key={s.title}>
               <div className="mb-7 flex flex-col items-center gap-2 text-center">
@@ -250,7 +250,7 @@ export default async function HomePage() {
 
       {/* 7.9 Blog */}
       <Section labelledBy="blog-title">
-        <SectionHeader id="blog-title" title="From the blog" intro="News, series in the right order and what we learned from 5,460 listener reviews." />
+        <SectionHeader id="blog-title" title="From the blog" intro="News, award winners and every big series in the right order." />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {posts.map((p, i) => <Reveal key={p.id} delay={i * 60}><ArticleCard guide={p} /></Reveal>)}
         </div>

@@ -22,7 +22,7 @@ Westover does something unusual for a memoir. Where her brothers remember an acc
 
 ## Why some listeners finish angry
 
-More than half of the 50 reviews we read mention abuse or violence. The frustrated ones share a complaint: nobody is ever held to account, and the ending offers distance in place of justice. Others compare it with The Glass Castle and prefer one or the other. If you need to see somebody pay, this book will not give you that.
+Many listener reviews mention abuse or violence. The frustrated ones share a complaint: nobody is ever held to account, and the ending offers distance in place of justice. Others compare it with The Glass Castle and prefer one or the other. If you need to see somebody pay, this book will not give you that.
 
 ## Who should listen
 

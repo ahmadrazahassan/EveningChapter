@@ -18,7 +18,7 @@ The series is unfinished. The second book, The Wise Man's Fear, came out in 2011
 
 ## The case against Kvothe
 
-This book splits people more than its 4.7 average suggests. Of the 50 most helpful reviews, 28 give three stars or fewer. One calls him a mix of Sherlock Holmes, Harry Potter and Aragorn. He is the best musician, the quickest student and the cleverest liar in every room.
+This book splits people more than its reputation suggests, and the detailed reviews are often critical. One calls him a mix of Sherlock Holmes, Harry Potter and Aragorn. He is the best musician, the quickest student and the cleverest liar in every room.
 
 The defense is that Kvothe is telling the story himself. He is a performer with a reputation to protect, sitting in an empty inn with his powers apparently gone. How much of it you believe is up to you, and fans have spent years on that question.
 

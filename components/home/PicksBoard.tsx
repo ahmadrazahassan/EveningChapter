@@ -5,6 +5,7 @@ import { ServiceLogo } from '@/components/content/Cards';
 import { Illustration } from '@/components/illustrations/Illustration';
 import { ButtonLink } from '@/components/ui/Button';
 import { Score } from '@/components/ui/Score';
+import { isAffiliateLink } from '@/lib/affiliate';
 import { formatDate, formatMoney, periodLabel } from '@/lib/format';
 import type { PlanView, Service } from '@/lib/schemas';
 
@@ -132,8 +133,10 @@ function FeaturedTile({ row }: { row: Row }) {
           </div>
           <p className="mt-2.5 text-[12px] leading-snug text-ink-2">
             {thenPrice}
-            <Link href="/affiliate-disclosure" prefetch={false} className="underline underline-offset-2 hover:text-ink">Affiliate link</Link>
-            . Trial terms are set by {service.name}.
+            {isAffiliateLink(service.affiliateLinkSlug)
+              ? <><Link href="/affiliate-disclosure" prefetch={false} className="underline underline-offset-2 hover:text-ink">Affiliate link</Link>. </>
+              : `Opens ${service.name}. `}
+            Trial terms are set by {service.name}.
           </p>
         </div>
       </div>

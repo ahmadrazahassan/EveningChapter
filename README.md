@@ -1,6 +1,6 @@
 # Audiobook review site
 
-An independent audiobook app and book review site built to qualify for the Audiobooks.com affiliate program. Next.js 16 (App Router, Cache Components) and Tailwind CSS 4. There is no database: all content lives in this repository as JSON and Markdown, and the newsletter and contact form work through email.
+An independent audiobook app and book review site. Next.js 16 (App Router, Cache Components) and Tailwind CSS 4. There is no database: all content lives in this repository as JSON and Markdown, and the newsletter and contact form work through email.
 
 ## Run it
 

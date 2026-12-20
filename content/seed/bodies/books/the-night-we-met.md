@@ -16,6 +16,6 @@ The story alternates between Larissa and Chris, with one narrator each, over jus
 
 ## Where opinions differ
 
-It won the romance category at the 2026 Goodreads Choice Awards, and it also drew an unusual number of one star reviews from her own fans. Ten of the 50 most helpful on Audible gave it one star. They say the plot moves too slowly and that falling for your best friend's girlfriend felt wrong to them. If love triangles make you impatient, know that this one runs for most of the book.
+It won the romance category at the 2026 Goodreads Choice Awards, and it also drew unusually harsh reviews from her own fans. They say the plot moves too slowly and that falling for your best friend's girlfriend felt wrong to them. If love triangles make you impatient, know that this one runs for most of the book.
 
 For Jimenez newcomers it is a good starting point. If you would rather laugh than ache, [Funny Story](/books/funny-story) is lighter on its feet.

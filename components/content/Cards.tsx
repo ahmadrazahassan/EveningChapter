@@ -4,7 +4,6 @@ import { Illustration } from '@/components/illustrations/Illustration';
 import { Score } from '@/components/ui/Score';
 import { formatRuntime, listJoin, narratorLine } from '@/lib/format';
 import type { BookWithReview, Service } from '@/lib/schemas';
-import { ListenerRating } from './BookFacts';
 import { CoverTile, pastelForBook } from './Cover';
 
 const serviceFallback: Record<string, Parameters<typeof Illustration>[0]['fallback']> = {
@@ -88,10 +87,7 @@ export function BookCard({ book, headingLevel = 'h3', priority = false }: { book
           <span className="text-muted">Narrated by {narratorLine(book.narrators)}</span>
         </p>
         {book.runtimeMinutes && <p className="t-micro mt-3 text-muted">{formatRuntime(book.runtimeMinutes)}</p>}
-        <div className="mt-4 space-y-2">
-          {review?.overallScore != null && <Score value={review.overallScore} size="sm" />}
-          <ListenerRating book={book} compact />
-        </div>
+        {review?.overallScore != null && <div className="mt-4"><Score value={review.overallScore} size="sm" /></div>}
         {review?.verdict && <p className="t-small mt-3 line-clamp-3 text-ink-2">{review.verdict}</p>}
         <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-semibold text-ink">
           Read review <ArrowRight size={16} weight="bold" className="transition-transform group-hover:translate-x-0.5" aria-hidden />

@@ -22,7 +22,7 @@ It was published for young adults in 2015 and is sold as an adult book now. Maas
 
 ## Jennifer Ikeda
 
-She scores 4.7, and one critic who gave the story three stars said she was a large part of why they finished. The opposite view exists too: one listener compared her with a robot. She does not read every book in the series, so you will meet other voices if you go on.
+Listeners praise her reading, and one who was lukewarm about the story said she was a large part of why they finished. The opposite view exists too: one listener compared her with a robot. She does not read every book in the series, so you will meet other voices if you go on.
 
 ## The order
 

@@ -19,6 +19,6 @@ export function pageVars(): Record<string, string> {
     domain: show(site.domain, 'domain'),
     replyTime: isPlaceholder(site.replyTime) ? 'within a few working days' : site.replyTime,
     programs: site.affiliatePrograms.length ? site.affiliatePrograms.join(', ') : 'none yet. We will list each program here as soon as we join it',
-    lastUpdated: formatDate('2026-12-18'),
+    lastUpdated: formatDate('2026-12-21'),
   };
 }

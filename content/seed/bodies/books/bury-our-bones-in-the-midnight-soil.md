@@ -18,7 +18,7 @@ It is long and slow. Large parts of the book are about mood and inner life rathe
 
 ## Yes, it is about vampires
 
-The official description hints at it and never says so. Some people bought it for the author's name or for Julia Whelan and felt tricked. That accounts for most of the unhappy reviews. Of the 50 we read, 42 give five stars, one of the best results here.
+The official description hints at it and never says so. Some people bought it for the author's name or for Julia Whelan and felt tricked. That accounts for most of the unhappy reviews. Everyone else is close to unanimous in its favor.
 
 ## Three narrators, three centuries
 

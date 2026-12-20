@@ -12,13 +12,13 @@ It is also an Oprah's Book Club pick and one of the New York Times top ten books
 
 ## Two voices
 
-Angel Pean and Ashley J. Hobbs read the alternating chapters over 13 hours. Listener reviews rarely mention one without the other, and the rating for the narration is higher than the rating for the book. Independent booksellers also ranked it among the year's bestselling audiobooks.
+Angel Pean and Ashley J. Hobbs read the alternating chapters over 13 hours. Listener reviews rarely mention one without the other, and the narration draws even more praise than the book. Independent booksellers also ranked it among the year's bestselling audiobooks.
 
 ## Pace and content
 
 This is a patient novel. The friends spend long stretches apart before the plot tightens, so if you listen mainly for twists it may feel slow in the middle.
 
-It is also sad. The one low rating in the sample of reviews we read called it relentlessly depressing. The other 49 gave it four or five stars, and the word that comes up most is beautiful.
+It is also sad. The rare unhappy listener calls it relentlessly depressing. Almost everyone else loves it, and the word that comes up most is beautiful.
 
 ## In short
 

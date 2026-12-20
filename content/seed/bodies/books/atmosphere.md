@@ -18,7 +18,7 @@ This is a romance first and a space story second. Readers hoping for the problem
 
 ## Why the reviews look so odd
 
-Audible's average for Atmosphere is 4.7 from more than 25,000 ratings. Among the 50 reviews voted most helpful, 25 give it one star. More than half of the critical ones object to the love story because it is between two women, or say they were not warned about it. Now you have been.
+Most listeners love Atmosphere, but a loud minority do not, and many of them object to the love story because it is between two women, or say they were not warned about it. Now you have been.
 
 Take those out and the remaining complaints are milder. Some people found it slow, and several hoped for more about the space program.
 

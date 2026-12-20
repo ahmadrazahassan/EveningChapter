@@ -18,13 +18,13 @@ The tone swings between whimsy and darkness, including a sexual assault early on
 
 ## What divides people
 
-We read 19 critical reviews, and six of them bring up the way the book treats religion. Elizabeth is an outspoken atheist, and the church figures in the story come off badly. If that would spoil it for you, this is better learned now than six hours in.
+Among unhappy listeners, a recurring complaint is the way the book treats religion. Elizabeth is an outspoken atheist, and the church figures in the story come off badly. If that would spoil it for you, this is better learned now than six hours in.
 
 The other argument is about the dog. Six Thirty has his own chapters and understands several hundred words of English. Readers who accept that early on usually love the book, and readers who do not tend to give up.
 
 ## A British voice in California
 
-Miranda Raison is English and the story is American. One irritated listener caught her saying "been" the British way. Her narration is still rated 4.8, so it seems to bother very few people.
+Miranda Raison is English and the story is American. One irritated listener caught her saying "been" the British way. Her narration is still widely praised, so it seems to bother very few people.
 
 ## Who should listen
 

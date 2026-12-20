@@ -71,7 +71,7 @@ function visibleBooks(b: ContentBundle): BookWithReview[] {
     .filter((book) => book.review && (previewMode || reviewPublishable(book.review)));
 }
 
-type BookSort = 'newest' | 'score' | 'shortest';
+type BookSort = 'newest' | 'longest' | 'shortest';
 
 /** When the book came out. A new recording of an old book keeps the year the book first appeared. */
 export function releaseKey(b: Pick<BookWithReview, 'audioReleaseDate' | 'releaseYear'>): string {
@@ -92,10 +92,7 @@ export async function getBooks(
   if (opts.year) books = books.filter((b) => releaseKey(b).startsWith(String(opts.year)));
   const sort = opts.sort ?? 'newest';
   books.sort((a, b) => {
-    if (sort === 'score') {
-      // Listener averages, the one number every book shares. More ratings break a tie.
-      return (b.listenerRating?.average ?? -1) - (a.listenerRating?.average ?? -1) || (b.listenerRating?.count ?? 0) - (a.listenerRating?.count ?? 0);
-    }
+    if (sort === 'longest') return (b.runtimeMinutes ?? -1) - (a.runtimeMinutes ?? -1);
     if (sort === 'shortest') return (a.runtimeMinutes ?? 1e9) - (b.runtimeMinutes ?? 1e9);
     return releaseKey(b).localeCompare(releaseKey(a));
   });
@@ -130,16 +127,16 @@ export async function getHomeShelves() {
     }
     return out;
   };
-  const rating = (b: BookWithReview) => b.listenerRating?.average ?? 0;
-  const byRating = [...pool].sort((a, b) => rating(b) - rating(a) || (b.listenerRating?.count ?? 0) - (a.listenerRating?.count ?? 0));
+  // Newest first. Store ratings are never used to rank books (see BookFacts.tsx).
+  const byDate = pool;
   // This year's strongest titles first, then everything else that is new.
   const fresh = take([...pool.filter((b) => b.review?.featured), ...pool], 18);
-  const selfRead = byRating.filter((b) => b.authors.includes(b.narrators[0]));
+  const selfRead = byDate.filter((b) => b.authors.includes(b.narrators[0]));
   return {
     fresh,
     byAuthor: take(selfRead, 6),
-    short: take(byRating.filter((b) => (b.runtimeMinutes ?? 1e9) < 480), 6),
-    loved: take(byRating, 6),
+    short: take(byDate.filter((b) => (b.runtimeMinutes ?? 1e9) < 480), 6),
+    long: take(byDate.filter((b) => (b.runtimeMinutes ?? 0) >= 1200), 6),
   };
 }
 

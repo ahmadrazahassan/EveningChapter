@@ -1,7 +1,7 @@
 import { NewsletterSection } from '@/components/content/NewsletterSection';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
-import { previewMode } from '@/lib/env';
+import { newsletterReady, previewMode } from '@/lib/env';
 
 export default function SiteLayout({ children }: LayoutProps<'/'>) {
   return (
@@ -13,7 +13,7 @@ export default function SiteLayout({ children }: LayoutProps<'/'>) {
       )}
       <Header />
       <main id="main">{children}</main>
-      <NewsletterSection />
+      {newsletterReady && <NewsletterSection />}
       <Footer />
     </div>
   );

@@ -18,11 +18,11 @@ This is not a place to start. Without the earlier four books, very little will m
 
 ## The angriest reviews on our site
 
-These are long time fans. Of the 50 most helpful reviews, 30 give one star and only one gives five. You should know why before you spend a credit.
+These are long time fans. The detailed reviews are overwhelmingly negative. You should know why before you spend a credit.
 
 Nineteen of the critics say the book pushes a social agenda, and mean its same sex romance and its treatment of identity. A second group has a complaint about craft. They say the characters now talk like patients and therapists, that modern phrases break the spell, and that a ten day story did not need 63 hours. We take the second complaint seriously. The first will matter to you or it will not.
 
-Set against that are more than 23,000 ratings with an average of 4.6, and 4.8 for the narration.
+Set against that, the wider body of listeners is far happier, and the narration is widely praised.
 
 ## If you are close to giving up
 

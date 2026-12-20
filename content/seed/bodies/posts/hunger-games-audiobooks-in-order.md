@@ -18,13 +18,7 @@ Once you know the series, the other order is a fine way to hear it again: Ballad
 
 Carolyn McCormick read it first. Tatiana Maslany recorded all three again in 2018 and 2019.
 
-| | McCormick | Maslany |
-|---|---|---|
-| The Hunger Games | 4.6 | 4.9 |
-| Catching Fire | 4.5 | 4.9 |
-| Mockingjay | 4.4 | 4.9 |
-
-Those are Audible averages. Some listeners who grew up with McCormick will not hear of anybody else, and a few bought the new version by mistake. If you have no history with either, choose Maslany.
+Most listeners prefer Maslany's recording of all three books. Some listeners who grew up with McCormick will not hear of anybody else, and a few bought the new version by mistake. If you have no history with either, choose Maslany.
 
 ## The prize winner
 

@@ -41,7 +41,8 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
     e: email.toLowerCase(), n: firstName, t: Date.now(), s: safeInternalPath(parsed.data.sourcePath),
   });
   const confirmUrl = `${siteUrl}/newsletter/confirm?token=${token}`;
-  await sendEmail({
+  try {
+    await sendEmail({
     to: email,
     subject: `Confirm your ${siteName} subscription`,
     text: `Hi ${firstName}, please confirm your subscription: ${confirmUrl}\nIf you did not sign up, ignore this email.`,
@@ -51,7 +52,11 @@ export async function subscribe(_prev: FormState, formData: FormData): Promise<F
       button: { label: 'Confirm my subscription', url: confirmUrl },
       footerReason: `You are receiving this because someone entered this address on ${siteName}. ${CONSENT_TEXT}`,
     }),
-  });
+    });
+  } catch (e) {
+    console.error('[newsletter] confirmation email failed', e);
+    return { ok: false, message: 'We could not send the confirmation email just now. Please try again later.' };
+  }
   redirect('/newsletter/check-email');
 }
 

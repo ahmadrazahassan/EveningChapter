@@ -18,9 +18,9 @@ This is an argument, not a balanced survey. Listeners who are optimistic about A
 
 ## Two complaints to weigh
 
-Of the 50 reviews we read, 34 give three stars or fewer. Thirteen of them say it is political, and they are right that Hao has a view. She thinks the industry exploits people, and she says so from the first chapter. A fan answered them by calling it thoughtful and well researched, and was sorry to see the score.
+Listeners are split. Many of the unhappy ones say it is political, and they are right that Hao has a view. She thinks the industry exploits people, and she says so from the first chapter. A fan answered them by calling it thoughtful and well researched, and was sorry to see it dismissed.
 
-The second complaint is the reading. Eleven critics mention her voice or her pace. Some think she is too fast, others that she performs too much. The narration averages 4.3.
+The second complaint is the reading. Several listeners mention her voice or her pace. Some think she is too fast, others that she performs too much.
 
 ## How to listen
 

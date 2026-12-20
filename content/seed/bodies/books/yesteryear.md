@@ -8,13 +8,13 @@ Then a new producer named Shannon starts to notice the gap between the Natalie o
 
 This was the most voted for novel in the 2026 Goodreads Choice Awards. It took the fiction category with 331,481 votes and the debut category as well, and Kirkus counted 28 weeks on the New York Times bestseller list this year.
 
-Yet its listener average on Audible is far below what you would expect from those numbers. The gap tells you a lot about the book. Natalie is vain, cruel and very funny, and Caro Claire Burke never asks you to like her. Kirkus admired exactly that, calling out how the satire cuts at online culture and at politics while asking real questions about ambition and performance.
+Yet listeners are far cooler on it than those numbers would suggest. The gap tells you a lot about the book. Natalie is vain, cruel and very funny, and Caro Claire Burke never asks you to like her. Kirkus admired exactly that, calling out how the satire cuts at online culture and at politics while asking real questions about ambition and performance.
 
-We read 50 of the most helpful listener reviews on Audible, and 18 of them gave it three stars. The same complaint comes up over and over: there is nobody to root for. Others found it hard by ear to tell what Natalie says aloud from what she only thinks. Fans keep telling new listeners to push through the first hours, because the book they thought they were getting turns into a different one.
+Among unhappy listeners, the same complaint comes up over and over: there is nobody to root for. Others found it hard by ear to tell what Natalie says aloud from what she only thinks. Fans keep telling new listeners to push through the first hours, because the book they thought they were getting turns into a different one.
 
 ## The recording
 
-Rebecca Lowman reads all 13 hours and 47 minutes. Ratings for her performance run well above ratings for the story, so the production is not what divides people.
+Rebecca Lowman reads all 13 hours and 47 minutes. Listeners praise her performance far more than the story, so the production is not what divides people.
 
 ## Does it deserve a credit?
 

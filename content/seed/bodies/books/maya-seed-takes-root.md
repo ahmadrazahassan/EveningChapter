@@ -16,6 +16,6 @@ The audiobook's main attraction is its reader, known to most people as Agent Smi
 
 Expect invented words from the first minute. One listener needed half an hour to settle in and then had no trouble. Another never did, and made a fair point: the characters belong to species you have never seen, and the book seldom stops to describe them.
 
-Only ten people had rated it on Audible when we looked in December 2026, too few for an average to mean anything, so we do not show one.
+When we looked in December 2026 it had too few listener reviews to say what people make of the recording.
 
 Try it if you liked the scale of [Dune](/books/dune) and you are suspicious of your phone. Skip it if you listen while doing something else.

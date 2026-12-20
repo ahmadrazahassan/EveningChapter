@@ -20,7 +20,7 @@ The pace is leisurely, and the storytelling style, with the narrator speaking di
 
 Fans argue about this constantly. Rob Inglis made the recording many people grew up with, and it is calm and even. Andy Serkis performs the book, with a different voice for each dwarf and songs that are properly sung.
 
-Of the 42 positive reviews we read, 32 name Serkis, and two say he beats Inglis in every way. The critics hear the same thing and dislike it. One who plays The Hobbit every night to fall asleep found this version far too lively, and another gave it up as a recording for the car. So choose by use: Serkis for a family trip, Inglis for bed.
+Admirers name Serkis constantly, and some say he beats Inglis in every way. The critics hear the same thing and dislike it. One who plays The Hobbit every night to fall asleep found this version far too lively, and another gave it up as a recording for the car. So choose by use: Serkis for a family trip, Inglis for bed.
 
 Serkis went on to record all three volumes of The Lord of the Rings, so you can stay with the same voice for the whole story.
 

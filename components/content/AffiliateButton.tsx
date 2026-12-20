@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight } from '@phosphor-icons/react/dist/ssr';
-import { directLink } from '@/lib/affiliate';
+import { directLink, isAffiliateLink } from '@/lib/affiliate';
 import { formatMoney, periodLabel } from '@/lib/format';
 import type { PlanView, Service } from '@/lib/schemas';
 
@@ -27,6 +27,8 @@ export function AffiliateButton({
   const params = new URLSearchParams({ p: placement });
   if (book) params.set('b', book);
   const direct = directLink(slug);
+  // Only a link that pays us is called an affiliate link and marked sponsored.
+  const paid = isAffiliateLink(slug);
   const href = direct ?? (slug ? `/go/${slug}?${params}` : service.websiteUrl);
   // A direct link opens a shop page, not a sign up page, so it never promises a trial.
   const hasTrial = service.freeTrialDays != null && !direct;
@@ -39,7 +41,7 @@ export function AffiliateButton({
       <a
         href={href}
         target="_blank"
-        rel="sponsored nofollow noopener"
+        rel={paid ? 'sponsored nofollow noopener' : 'nofollow noopener'}
         className={`btn btn-${variant} ${size !== 'md' ? `btn-${size}` : ''}`}
         data-placement={placement}
       >
@@ -49,10 +51,17 @@ export function AffiliateButton({
       {showTerms && (
         <p className={`text-[12px] leading-snug ${muted}`}>
           {thenPrice && <span className="block">{thenPrice}</span>}
-          <Link href="/affiliate-disclosure" prefetch={false} className={`underline underline-offset-2 ${onDark ? 'hover:text-white' : 'hover:text-ink'}`}>
-            Affiliate link
-          </Link>
-          {direct && ', opens Amazon'}. {hasTrial ? `Trial terms are set by ${service.name}.` : `Prices are set by ${service.name}.`}
+          {paid ? (
+            <>
+              <Link href="/affiliate-disclosure" prefetch={false} className={`underline underline-offset-2 ${onDark ? 'hover:text-white' : 'hover:text-ink'}`}>
+                Affiliate link
+              </Link>
+              {direct ? ', opens Amazon. ' : '. '}
+            </>
+          ) : (
+            `Opens ${service.name}. `
+          )}
+          {hasTrial ? `Trial terms are set by ${service.name}.` : `Prices are set by ${service.name}.`}
         </p>
       )}
     </div>

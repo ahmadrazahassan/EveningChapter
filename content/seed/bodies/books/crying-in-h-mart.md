@@ -18,9 +18,9 @@ The detailed account of her mother's illness and death is painful to hear, espec
 
 ## A quiet reading
 
-This is where opinions part. Sixteen of the 33 critical reviews we read talk about the way Zauner reads. Flat and monotone are the usual words, and one thought she sounded as if she were reading a stranger's book. She is a singer, so people expect more color.
+This is where opinions part. Among unhappy listeners, the way Zauner reads is the most common subject. Flat and monotone are the usual words, and one thought she sounded as if she were reading a stranger's book. She is a singer, so people expect more color.
 
-The average for the narration is 4.7, which means most listeners accept it. We think the plainness suits a book about trying to hold yourself together. Try the sample. The whole recording sounds like that.
+Most listeners accept it. We think the plainness suits a book about trying to hold yourself together. Try the sample. The whole recording sounds like that.
 
 ## Who it speaks to
 

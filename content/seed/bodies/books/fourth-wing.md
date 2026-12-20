@@ -18,7 +18,7 @@ The romance follows familiar enemies to lovers beats, and the explicit scenes ar
 
 ## Why people say the narrator was ill
 
-Read a few reviews and you will meet the word congested. Eighteen of the 50 we read mention it: listeners hear Rebecca Soler swallowing, sniffing and catching her breath, and they wonder why nobody recorded it again. Thirteen of those people still gave four or five stars. The narration averages 4.6.
+Read a few reviews and you will meet the word congested. Many mention it: listeners hear Rebecca Soler swallowing, sniffing and catching her breath, and they wonder why nobody recorded it again. Most of them still enjoyed the book.
 
 Once you have been told, you will probably notice. Try the sample with headphones, because it is less obvious through a speaker.
 

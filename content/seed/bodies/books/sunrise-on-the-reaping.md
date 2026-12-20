@@ -18,7 +18,7 @@ It is a sad book. You know where Haymitch ends up, so there is no surprise rescu
 
 ## Mixed feelings about the reader
 
-Jefferson White's narration averages 4.8, yet the detailed reviews disagree. One calls him phenomenal and hopes he records more. Another, who loved the story, says he has no range and that everybody sounds alike. A third missed Tatiana Maslany. He was praised by a listener who hated the narration of the previous prequel, so if that is what kept you away, try again.
+Most listeners like Jefferson White's narration, yet the detailed reviews disagree. One calls him phenomenal and hopes he records more. Another, who loved the story, says he has no range and that everybody sounds alike. A third missed Tatiana Maslany. He was praised by a listener who hated the narration of the previous prequel, so if that is what kept you away, try again.
 
 There is a lot of verse in the book, including a poem by Poe that comes back many times. One listener wanted a reader who would sing the ballads.
 

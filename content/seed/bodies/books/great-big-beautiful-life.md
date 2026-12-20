@@ -18,13 +18,13 @@ Fans who come for rapid banter may find the pace slower and the romance quieter.
 
 ## It is sold as a romance
 
-Emily Henry's name sets an expectation, and this book does not meet it. Twelve of the 50 reviews we read talk about it, some happily and some not. The history of the Ives family takes up nearly as many hours as Alice and Hayden. A few people thought it stood too close to Evelyn Hugo: old star, young writer, secrets told in order.
+Emily Henry's name sets an expectation, and this book does not meet it. Listeners talk about it a lot, some happily and some not. The history of the Ives family takes up nearly as many hours as Alice and Hayden. A few people thought it stood too close to Evelyn Hugo: old star, young writer, secrets told in order.
 
 The last quarter divides people as well. One found the ending silly. Another went back and listened to it twice.
 
 ## Something you will hear
 
-One listener counted 59 uses of "he says" and "she says" before quitting. There is a lot of dialogue, and tags that your eye would skip are spoken aloud. Julia Whelan is rated 4.8 all the same.
+One listener counted 59 uses of "he says" and "she says" before quitting. There is a lot of dialogue, and tags that your eye would skip are spoken aloud. Listeners praise Julia Whelan all the same.
 
 ## Who should listen
 

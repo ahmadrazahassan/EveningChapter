@@ -9,7 +9,7 @@ import { pageMeta } from '@/lib/seo';
 
 export const metadata = pageMeta({
   title: 'Every audiobook review, A to Z',
-  description: 'All our audiobook reviews on one page, with the author, the narrator, the length and the listener average for each.',
+  description: 'All our audiobook reviews on one page, with the author, the narrator and the length of each recording.',
   path: '/books/a-to-z',
 });
 
@@ -24,7 +24,7 @@ export default async function BooksAtoZ() {
         <div className="mx-auto max-w-[760px] text-center">
           <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Books', href: '/books' }, { label: 'A to Z' }]} />
           <h1 className="t-h1 mt-8">Every audiobook review, A to Z</h1>
-          <p className="mx-auto mt-5 max-w-[48ch] text-[17px] text-muted md:text-lg">{books.length} audiobooks with their narrators, lengths and listener averages.</p>
+          <p className="mx-auto mt-5 max-w-[48ch] text-[17px] text-muted md:text-lg">{books.length} audiobooks with their narrators and lengths.</p>
         </div>
       </TopSheet>
       <Section tight>
@@ -33,7 +33,7 @@ export default async function BooksAtoZ() {
             <caption className="sr-only">All reviewed audiobooks in alphabetical order</caption>
             <thead>
               <tr className="border-b border-line">
-                {['Title', 'Author', 'Read by', 'Length', 'Listeners'].map((h) => <th key={h} scope="col" className="t-micro px-4 py-3 text-muted">{h}</th>)}
+                {['Title', 'Author', 'Read by', 'Length'].map((h) => <th key={h} scope="col" className="t-micro px-4 py-3 text-muted">{h}</th>)}
               </tr>
             </thead>
             <tbody>
@@ -43,7 +43,6 @@ export default async function BooksAtoZ() {
                   <td className="px-4 py-3">{listJoin(b.authors)}</td>
                   <td className="px-4 py-3">{narratorLine(b.narrators)}</td>
                   <td className="whitespace-nowrap px-4 py-3">{b.runtimeMinutes ? formatRuntime(b.runtimeMinutes) : ''}</td>
-                  <td className="px-4 py-3">{b.listenerRating ? b.listenerRating.average.toFixed(1) : ''}</td>
                 </tr>
               ))}
             </tbody>

@@ -10,9 +10,7 @@ The book opens with a plain explanation of how these systems are trained. Then i
 
 ## People who work in the field
 
-Listener reviews are worth reading here because they disagree on substance. One with three decades in AI said the book speculates and offers no data. A machine learning engineer who shares the worry was put off by the authors' certainty. Others, including an 80 year old who was surprised by how much they followed, called it essential.
-
-Forty three of the 50 most helpful gave it four or five stars.
+Listener reviews are worth reading here because they disagree on substance. One with three decades in AI said the book speculates and offers no data. A machine learning engineer who shares the worry was put off by the authors' certainty. Others, including an 80 year old who was surprised by how much they followed, called it essential. Most listeners side with them.
 
 ## The audio edition
 

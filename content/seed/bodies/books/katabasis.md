@@ -18,11 +18,11 @@ There is a lot of talk. Long stretches explain the logic of magick or debate phi
 
 ## One odd production choice
 
-Will Watt reads Peter's chapters. He also appears inside some of Alice's, where his voice has been cut in to speak Peter's lines, and not in others. A four star listener called the result baffling. The American accents got a complaint as well. The narration scores 4.5 and the book 4.2, so for most people the performance is the stronger half.
+Will Watt reads Peter's chapters. He also appears inside some of Alice's, where his voice has been cut in to speak Peter's lines, and not in others. One listener who liked the book called the result baffling. The American accents got a complaint as well. For most listeners the performance is the stronger half.
 
 ## Alice is meant to be difficult
 
-Eighteen of the 50 reviews we read talk about her. She is proud, petty and loyal to a man who treated her terribly. One listener hated both leads for half the book and was glad to have stayed. Another reached a chapter about assault and feminism and lost patience for good.
+Listeners talk about her constantly. She is proud, petty and loyal to a man who treated her terribly. One listener hated both leads for half the book and was glad to have stayed. Another reached a chapter about assault and feminism and lost patience for good.
 
 Our advice is to judge it at the midpoint. Before that it is mostly clever. After that Kuang starts asking what Alice gave up for her degree, and the cleverness begins to hurt.
 

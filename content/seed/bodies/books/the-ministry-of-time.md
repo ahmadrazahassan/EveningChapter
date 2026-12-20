@@ -18,7 +18,7 @@ The time travel rules stay vague, which will frustrate readers who like their sc
 
 ## The pauses
 
-Katie Leung reads most of the book. Opinion is divided: one three star listener called her among the best they had heard and planned to look for her other work. Five of the critical reviews complain about pace. They describe long gaps between sentences, and one person checked whether the app had stopped. Set the speed to 1.15 and the gaps close up.
+Katie Leung reads most of the book. Opinion is divided: one listener called her among the best they had heard and planned to look for her other work. Several unhappy listeners complain about pace. They describe long gaps between sentences, and one person checked whether the app had stopped. Set the speed to 1.15 and the gaps close up.
 
 ## An unnamed narrator
 

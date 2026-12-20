@@ -12,7 +12,7 @@ Kirkus made this argument well. Even a reader who arrives as one of the people w
 
 ## Eleven hours and 46 minutes of Dunham
 
-She reads it herself, and her flat, dry delivery is the main dividing line among listeners. Admirers call it honest and very funny, and one was already planning to listen again. Others found her voice grating, or so even that major events passed without weight. About a quarter of the most helpful Audible reviews gave it one or two stars, often because of Dunham herself. Play the sample before you decide, since you will know within two minutes which side you are on.
+She reads it herself, and her flat, dry delivery is the main dividing line among listeners. Admirers call it honest and very funny, and one was already planning to listen again. Others found her voice grating, or so even that major events passed without weight. A good share of the unhappy reviews blame Dunham herself. Play the sample before you decide, since you will know within two minutes which side you are on.
 
 ## Standing
 

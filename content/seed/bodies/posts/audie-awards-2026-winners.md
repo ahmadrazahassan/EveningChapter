@@ -2,9 +2,9 @@ The Audies are the closest thing audiobooks have to the Oscars. The Audio Publis
 
 ## Four winners you can read about here
 
-**Audiobook of the year: [Sunrise on the Reaping](/books/sunrise-on-the-reaping).** Suzanne Collins wrote it and Jefferson White reads it. Listeners average 4.9, though the detailed reviews argue about his range.
+**Audiobook of the year: [Sunrise on the Reaping](/books/sunrise-on-the-reaping).** Suzanne Collins wrote it and Jefferson White reads it. Listeners love it, though the detailed reviews argue about his range.
 
-**Ensemble performance: [The Correspondent](/books/the-correspondent).** Virginia Evans tells the story in letters, and a cast of 15 gives every letter writer a voice. It averages 4.8, with 4.9 for the narration.
+**Ensemble performance: [The Correspondent](/books/the-correspondent).** Virginia Evans tells the story in letters, and a cast of 15 gives every letter writer a voice. Listeners have embraced it, and the narration in particular.
 
 **Fiction: [Atmosphere](/books/atmosphere).** Taylor Jenkins Reid's novel about the first women astronauts, read by Kristen DiMercurio and Julia Whelan.
 

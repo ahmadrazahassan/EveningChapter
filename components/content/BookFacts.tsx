@@ -1,34 +1,11 @@
-import { Headphones } from '@phosphor-icons/react/dist/ssr';
 import { formatDate, formatMoney, formatRuntime, listJoin, narratorLine } from '@/lib/format';
 import type { Book, PlanView } from '@/lib/schemas';
 
-const count = (n: number) => n.toLocaleString('en-US');
-
-/** The listener average, always with its source and sample size. Never mixed into our own rating. */
-export function ListenerRating({ book, compact = false }: { book: Pick<Book, 'listenerRating'>; compact?: boolean }) {
-  const r = book.listenerRating;
-  if (!r) return null;
-  if (compact) {
-    return (
-      <p className="flex items-center gap-1.5 text-[13px] text-ink-2">
-        <Headphones size={16} className="shrink-0 text-ink" aria-hidden />
-        <span><span className="font-semibold text-ink">{r.average.toFixed(1)}</span> from {count(r.count)} listeners</span>
-      </p>
-    );
-  }
-  return (
-    <div>
-      <p className="flex items-center gap-2.5">
-        <Headphones size={24} className="shrink-0 text-ink" aria-hidden />
-        <span className="font-display text-[26px] font-semibold leading-none text-ink">{r.average.toFixed(1)}</span>
-        <span className="text-[15px] text-ink-2">listener average</span>
-      </p>
-      <p className="t-small mt-1.5 text-muted">
-        {count(r.count)} ratings on {r.source}{r.narration ? `, narration ${r.narration.toFixed(1)}` : ''}. Checked {formatDate(r.checkedAt)}.
-      </p>
-    </div>
-  );
-}
+/*
+ * Store ratings are not shown anywhere on this site. Amazon's Associates policy forbids
+ * displaying or using its customers' reviews and star ratings, and Audible is an Amazon store.
+ * The numbers stay in books.json only as research notes.
+ */
 
 /** Practical numbers worked out from the runtime and the dated credit price. Nothing here is an opinion. */
 export function ListeningMath({ book, plan, creditAt }: { book: Book; plan: PlanView | null; creditAt: string | null }) {

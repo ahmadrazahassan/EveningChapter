@@ -12,7 +12,7 @@ Much of this comes straight from the diaries she kept for decades. Hearing a tee
 
 ## Her reading
 
-Applegate narrates for eight hours and 27 minutes. One listener described it as having her sit across from you and answer questions, with her breath catching when the tears start. That rawness is not for everyone. Around a quarter of the most helpful Audible reviews gave one star, and several object to how dramatic the delivery is or to how she excuses her mother.
+Applegate narrates for eight hours and 27 minutes. One listener described it as having her sit across from you and answer questions, with her breath catching when the tears start. That rawness is not for everyone. A sizable minority of listeners dislike it, and several object to how dramatic the delivery is or to how she excuses her mother.
 
 A listener who also has MS thanked her for leaving out the inspirational lines.
 

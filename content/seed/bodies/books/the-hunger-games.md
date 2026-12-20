@@ -18,9 +18,9 @@ The premise is violent, and children die. The romance triangle that develops acr
 
 ## Maslany or McCormick?
 
-Carolyn McCormick recorded the trilogy first. Tatiana Maslany's version replaced it in 2018, and some listeners have not forgiven that. Four of the 18 critical reviews we read ask for McCormick back. One bought the wrong recording by mistake.
+Carolyn McCormick recorded the trilogy first. Tatiana Maslany's version replaced it in 2018, and some listeners have not forgiven that. Some unhappy listeners ask for McCormick back. One bought the wrong recording by mistake.
 
-On the other side, people say that Maslany sounds like an actual teenager, which McCormick never did. We agree with them in principle, since Katniss is sixteen and tells the story as it happens. Maslany is rated 4.8, and she reads all three books.
+On the other side, people say that Maslany sounds like an actual teenager, which McCormick never did. We agree with them in principle, since Katniss is sixteen and tells the story as it happens. Most listeners prefer Maslany, and she reads all three books.
 
 ## For a family car trip
 

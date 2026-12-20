@@ -41,8 +41,6 @@ We review bestsellers, so this is a picture of popular books and not of the whol
 
 - The average length is 12 hours and 16 minutes, and the median is 10 hours and 35 minutes.
 - Fantasy is the longest genre at 18.5 hours. Self improvement is the shortest at 8.4.
-- Listeners rate the narration higher than the book in 79 of 113 cases.
-- The narrator is mentioned in about three of every ten detailed reviews. The full count is in [our review study](/blog/listener-reviews-study).
 
 ## About the numbers
 

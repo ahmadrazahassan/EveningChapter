@@ -6,7 +6,7 @@ That is nearly the whole plot. Each portrait brings a new person, and each perso
 
 ## A slow rise
 
-Allen Levi first released the novel in 2023, and it spread by recommendation. The new audio edition arrived in December 2025, and since then the book has been a Read with Jenna pick, topped the New York Times list and collected more than 42,000 ratings on Audible at an average of 4.8.
+Allen Levi first released the novel in 2023, and it spread by recommendation. The new audio edition arrived in December 2025, and since then the book has been a Read with Jenna pick, topped the New York Times list and won a large and devoted audience.
 
 ## David Morse
 

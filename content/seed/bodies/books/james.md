@@ -18,13 +18,13 @@ The violence of slavery is depicted directly, and some scenes are hard to hear. 
 
 ## Should you read Huckleberry Finn first?
 
-You do not need to, but 28 of the 50 reviews we read mention Twain, and the people who went back to him got more out of it. One reread the original as preparation. If you would rather not, it is enough to know that in Twain's version Jim and Huck drift down the river, meet two con men called the Duke and the King, and that Tom Sawyer turns up near the end and makes everything worse. Everett keeps the first part and throws out the last.
+You do not need to, but many listeners mention Twain, and the people who went back to him got more out of it. One reread the original as preparation. If you would rather not, it is enough to know that in Twain's version Jim and Huck drift down the river, meet two con men called the Duke and the King, and that Tom Sawyer turns up near the end and makes everything worse. Everett keeps the first part and throws out the last.
 
 ## The final stretch
 
 Where the two books separate, James gets violent. One listener loved 85 percent of the novel and loathed the rest. Others say the ending is the reason to read it. Everett gives James something that Twain never allowed him, and it is not comfortable.
 
-Dominic Hoffman's narration is rated 4.9, slightly higher than the book.
+Listeners praise Dominic Hoffman's narration even more than the book.
 
 ## Who should listen
 

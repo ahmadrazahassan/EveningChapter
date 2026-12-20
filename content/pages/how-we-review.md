@@ -1,6 +1,6 @@
 ## The short version
 
-We read the fine print so you do not have to. Every price, trial and cancellation rule comes from each company's own pages and shows the day we checked it. Every book is checked against the Audible and Audiobooks.com catalogs, and reviewed from critics, listeners and the public record. App scores come from a fixed formula, published below, so they mean the same thing on every page.
+We read the fine print so you do not have to. Every price, trial and cancellation rule comes from each company's own pages and shows the day we checked it. Every book is checked against the Audible and Audiobooks.com catalogs, and reviewed from the book itself, professional critics, awards and the public record. App scores come from a fixed formula, published below, so they mean the same thing on every page.
 
 ## How we score audiobook apps
 
@@ -14,16 +14,10 @@ We have not listened to every book on this site from start to finish, and we do 
 
 1. **The book's own record.** Who wrote it, who reads it, how long it runs, who published the recording and when.
 2. **Professional critics.** Where a review by a critic exists, such as one from Kirkus, we read it, name it and link to it.
-3. **Listeners.** We read up to 50 detailed listener reviews per book, the good and the bad, and look for what they repeat. When we write that 20 of 37 critical reviews mention something, somebody counted.
-4. **Awards and reader votes,** with the year and the category.
+3. **Awards and reader votes,** with the year, the category and the vote count where it is published.
+4. **What listeners say.** We read what listeners say about a recording in public, the good and the bad, and look for points that keep coming up, such as a narrator who is hard to hear in a car. We describe them in our own words. We do not copy or show star ratings from any store.
 
 Then we say who the book is for and who should skip it.
-
-### The listener rating
-
-The rating beside a book is the average given by listeners on Audible, with the number of ratings and the day we copied it. It is not our opinion. We show it because it comes from thousands of people who finished the recording. Books with fewer than 20 ratings show no number at all.
-
-Be careful with it. Fans are the first to rate a book, so new titles in a popular series start high. The reviews people mark as helpful are often harsher than the average, and we tell you when the two disagree.
 
 ### Our own rating
 
@@ -39,7 +33,7 @@ When only the story is rated, the overall rating is the story rating.
 
 ### What we say about narrators
 
-We describe a narrator's performance only through people who heard it: critics, listeners and award juries. If opinion is split, we say so.
+We describe a narrator's performance only through people who heard it: critics, award juries and listeners. If opinion is split, we say so.
 
 ## How we check books
 

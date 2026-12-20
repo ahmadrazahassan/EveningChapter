@@ -6,7 +6,7 @@ A book you have read, or one you have seen as a film, frees you from following e
 
 ## 2. Or with somebody telling you about their life
 
-Memoirs read by the author are the easiest listening there is. There is one voice, one thread and no cast to learn. [Born a Crime](/books/born-a-crime) got five stars in 49 of the 50 reviews we read.
+Memoirs read by the author are the easiest listening there is. There is one voice, one thread and no cast to learn. [Born a Crime](/books/born-a-crime) is loved by almost everyone who has reviewed it.
 
 ## 3. Keep it under ten hours
 

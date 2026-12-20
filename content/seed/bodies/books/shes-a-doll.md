@@ -12,7 +12,7 @@ One listener's review begins by telling Lucy that they believe her, and says the
 
 ## A small sample
 
-It came out in September 2026, and only 90 people had rated it on Audible when we checked, at an average of 4.3. It reached Audiobooks.com on December 7. We found no review from the major trade critics, so treat the score as a first impression.
+It came out in September 2026, and few listeners had reviewed it when we checked. It reached Audiobooks.com on December 7. We found no review from the major trade critics, so treat early opinion as a first impression.
 
 ## Tegan Bourke
 

@@ -10,7 +10,7 @@ Amanda Forstrom, Gabriel Michael and MacLeod Andrews share the reading, so Rosab
 
 ## What listeners report
 
-The book won young adult fantasy and science fiction at the 2026 Goodreads Choice Awards with 73,892 votes. Audible listeners rate it highly too, though from a much smaller pool than most books here.
+The book won young adult fantasy and science fiction at the 2026 Goodreads Choice Awards with 73,892 votes. Listeners like it too, though far fewer have reviewed it than most books here.
 
 The praise is nearly all about the tension between the two leads. The complaints are consistent too: not much plot for the running time, and a lot of circling the same inner conflict. One listener who loved the book still called much of it filler. Another wanted more of Warner, the favorite from the original series. The ending has people asking for book three.
 

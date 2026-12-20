@@ -14,7 +14,7 @@ It is a small story on purpose. Two people who loved each other briefly get a se
 
 Tom Hanks read The Dutch House. Meryl Streep read Tom Lake. Patchett reads this one herself, for ten hours and 44 minutes, and it is the one point on which her fans disagree.
 
-Those who love it describe it as calm and close, like being told the story across a table. Others found it flat, with little difference between characters. All of the 50 most helpful Audible reviews still gave the book four or five stars, and the complaints are nearly always about the voice.
+Those who love it describe it as calm and close, like being told the story across a table. Others found it flat, with little difference between characters. Listeners still love the book, and the complaints are nearly always about the voice.
 
 So listen to the sample. If the reading bothers you in the first five minutes, buy the print edition and lose nothing.
 

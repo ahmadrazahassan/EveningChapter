@@ -18,7 +18,7 @@ As the first book of seven, it is the lightest and simplest. Adults coming to it
 
 ## Three recordings, three tempers
 
-Jim Dale's American recording is rated 4.9 by more than 204,000 listeners. The few who dislike it agree on why: they find his children whiny, and Hermione in particular gets singled out. Stephen Fry's British recording is the one most often named as better, but it is not sold in the United States, and one five star reviewer was annoyed about exactly that.
+Jim Dale's American recording is one of the best loved audiobooks there is. The few who dislike it agree on why: they find his children whiny, and Hermione in particular gets singled out. Stephen Fry's British recording is the one most often named as better, but it is not sold in the United States, and even fans of Dale's version have been annoyed about exactly that.
 
 Since November 2025 there is also a full cast version with music and sound, sold through Audible. Families who want one steady voice at bedtime should stay with Dale.
 

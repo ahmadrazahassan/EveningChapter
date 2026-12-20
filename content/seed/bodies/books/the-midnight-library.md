@@ -18,11 +18,11 @@ The message is clear from early on, and some readers find it too neat or sentime
 
 ## Before you press play
 
-The hardest part is the start. Nora decides to die in the early chapters, and the book stays with that decision before the library appears. We read the 50 Audible reviews other listeners found most helpful, and 10 of the 21 critical ones mention depression or suicide. One listener said the first hour was enough to make them stop. If you are in a low place yourself, ask a friend who knows the book before you begin.
+The hardest part is the start. Nora decides to die in the early chapters, and the book stays with that decision before the library appears. Among unhappy listeners, depression and suicide come up often. One listener said the first hour was enough to make them stop. If you are in a low place yourself, ask a friend who knows the book before you begin.
 
 ## Carey Mulligan's reading
 
-The narration scores 4.8 out of 5 on Audible, a little above the book itself. Even people who were bored by the story tend to praise it. The most repeated complaint is a small one, that a few words are mispronounced.
+Listeners praise the narration a little more than the book itself. Even people who were bored by the story tend to praise it. The most repeated complaint is a small one, that a few words are mispronounced.
 
 Matt Haig went back to this world in 2026 with [The Midnight Train](/books/the-midnight-train), about an old man who revisits his life and cannot change it. Start here, since this is the lighter of the two.
 

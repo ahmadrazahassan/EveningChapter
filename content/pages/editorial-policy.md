@@ -24,7 +24,7 @@ We earn commissions from some links, as explained in the [affiliate disclosure](
 
 ## Reader reviews and ratings
 
-We do not host reader reviews. Book pages show the average listener rating from Audible, always with its source, the number of ratings and the date we copied it. That number belongs to those listeners, and we never mix it into a score of our own. When we sum up what listeners wrote, we use our own words and say how many reviews we read.
+We do not host reader reviews, and we do not show star ratings from stores such as Audible or Amazon. Those ratings belong to the stores and their customers. When a review mentions what listeners say, it describes the general view in our own words. Scores on this site are ours alone and follow the published method on [How we review](/how-we-review).
 
 ## Contact
 

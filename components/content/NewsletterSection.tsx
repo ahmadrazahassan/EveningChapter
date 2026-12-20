@@ -20,7 +20,7 @@ export function NewsletterSection() {
           One good listen, every {day}.
         </h2>
         <p className="mx-auto mt-5 max-w-[44ch] text-[17px] text-muted">
-          A short email with one book we loved and any price changes we spotted. Unsubscribe with one click.
+          A short email with one audiobook worth your time and any price changes we spotted. Unsubscribe with one click.
         </p>
         <NewsletterForm />
       </div>

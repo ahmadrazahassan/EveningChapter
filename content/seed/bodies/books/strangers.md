@@ -8,7 +8,7 @@ Burden first told this story in a Modern Love essay for the New York Times. The 
 
 The setting is hard to ignore. Burden is descended from the Vanderbilts, and this is a world of inherited beach access and private clubs where membership gets negotiated in the divorce.
 
-Opinion divides here. Nine of the 50 most helpful Audible reviews gave it one star, and nearly all of them object to the privilege: a wealthy woman, a second home, a pandemic spent by the sea. Kirkus agreed that a hint of the society page never quite goes away, but argued that her privilege is part of the point. She was expected to keep quiet and make excuses for him, and she stopped.
+Opinion divides here. Its harshest critics nearly all object to the privilege: a wealthy woman, a second home, a pandemic spent by the sea. Kirkus agreed that a hint of the society page never quite goes away, but argued that her privilege is part of the point. She was expected to keep quiet and make excuses for him, and she stopped.
 
 ## Read by the author
 

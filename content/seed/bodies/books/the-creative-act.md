@@ -22,7 +22,7 @@ A gong sounds at the end of each section. There are 78 sections, most of them th
 
 ## Fortune cookies or wisdom?
 
-People rarely land in the middle: 31 of the 50 reviews we read give five stars and 14 give one. The critics wanted to know what happened in the room with Johnny Cash, and Rubin does not say. He makes general statements, and a general statement is only useful if you have a particular problem to hold it against.
+People rarely land in the middle: listeners tend to love it or dismiss it. The critics wanted to know what happened in the room with Johnny Cash, and Rubin does not say. He makes general statements, and a general statement is only useful if you have a particular problem to hold it against.
 
 So keep it for when you are stuck. Played straight through it blurs. Played one section at a time before work, it can shake something loose. One man of 45 wrote that Rubin's records were the reason he went back to college to study sound.
 

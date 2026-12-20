@@ -18,7 +18,7 @@ Eating disorders, abuse and alcoholism are described in detail. The title is pro
 
 ## Her delivery
 
-McCurdy reads quickly and without much expression. Eight of the 19 critical reviews we read call it monotone or rushed, and several asked why a trained actor would do it that way. People who love the recording, and it is rated 4.9, hear it differently: this is how somebody sounds who learned as a child to keep her face still.
+McCurdy reads quickly and without much expression. Unhappy listeners often call it monotone or rushed, and several asked why a trained actor would do it that way. The many people who love the recording hear it differently: this is how somebody sounds who learned as a child to keep her face still.
 
 Slow it to 0.9 if it feels like a race.
 

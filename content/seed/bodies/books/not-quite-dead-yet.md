@@ -18,9 +18,9 @@ At over 14 hours the middle sags a little, with some repetition as suspects are 
 
 ## The narration is a real problem
 
-We do not usually lead with this, but listeners insist. The book averages 4.0 on Audible and the narration only 3.6, the widest gap of its kind on our site. Forty five of the 50 reviews we read mention the voices, and most are unhappy.
+We do not usually lead with this, but listeners insist. No recording on our site draws more complaints about its narration. Nearly every detailed review mentions the voices, and most are unhappy.
 
-The complaints are specific. Billy, a grown man, is read in a way that made listeners take him for a little boy. Jet and her mother have a creaky, whining tone that some found unbearable. Even people who gave four stars said the recording deserves to be made again. A listener who would have liked the story more with older characters may have been reacting to the voices too.
+The complaints are specific. Billy, a grown man, is read in a way that made listeners take him for a little boy. Jet and her mother have a creaky, whining tone that some found unbearable. Even people who enjoyed the story said the recording deserves to be made again. A listener who would have liked the story more with older characters may have been reacting to the voices too.
 
 ## What we suggest
 

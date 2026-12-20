@@ -7,7 +7,7 @@ The site is built for search. What nobody can build in advance is trust in a new
 1. Set `name` and `domain` in `site.config.ts` and deploy (see `docs/deploy.md`). Until the domain is set, canonical addresses point to localhost.
 2. Run `npm run seo:check -- https://your-domain.com`. It must say "no problems found".
 3. **Google Search Console:** add the domain, put the code in `verification.google` in `site.config.ts`, deploy, verify, then submit `https://your-domain.com/sitemap.xml`.
-4. Use "Request indexing" in Search Console for about ten pages. Suggested: the home page, `/blog/acotar-audiobooks-in-order`, `/blog/new-audiobooks-january-2027`, `/blog/listener-reviews-study`, `/blog/audiobooks-com-free-trial`, `/reviews/audiobooks-com`, `/lists/best-audiobooks-of-2026`, `/books/yesteryear`, `/books/the-calamity-club`, `/narrators/julia-whelan`.
+4. Use "Request indexing" in Search Console for about ten pages. Suggested: the home page, `/blog/acotar-audiobooks-in-order`, `/blog/new-audiobooks-january-2027`, `/blog/audiobooks-com-free-trial`, `/reviews/audiobooks-com`, `/lists/best-audiobooks-of-2026`, `/books/yesteryear`, `/books/the-calamity-club`, `/narrators/julia-whelan`.
 5. **Bing Webmaster Tools:** import the site from Search Console, or use `verification.bing`.
 6. Run `npm run indexnow -- --send`. Bing, Yandex, Seznam and Naver hear about every page within minutes. Google does not take part.
 
@@ -26,7 +26,7 @@ The site is built for search. What nobody can build in advance is trust in a new
 
 ## Links from other sites
 
-Search engines judge a new site mostly by who links to it. The two pages worth telling people about are `/blog/listener-reviews-study` (original data from 5,460 reviews) and `/blog/audiobook-statistics-2026` (sourced figures). Send them to book bloggers, librarians and newsletters that write about audiobooks. Never buy links: it can get a site removed from Google.
+Search engines judge a new site mostly by who links to it. The page most worth telling people about is `/blog/audiobook-statistics-2026` (sourced figures). The old review study is unpublished: it was built from collected Audible reviews, which Amazon's Associates policy forbids using. Send them to book bloggers, librarians and newsletters that write about audiobooks. Never buy links: it can get a site removed from Google.
 
 ## What is already in place
 

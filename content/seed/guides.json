@@ -4,7 +4,7 @@
     "slug": "best-audiobooks-of-2026",
     "kind": "list",
     "title": "The best audiobooks of 2026",
-    "dek": "Fifteen new releases, picked from award results, critics and listener ratings, with a warning wherever people disagree.",
+    "dek": "Fifteen new releases, picked from award results, critics and what listeners say, with a warning wherever people disagree.",
     "category": "Lists",
     "pastel": "butter",
     "illustrationPath": "/images/listen-unlimited.png",
@@ -251,7 +251,7 @@
     "listItems": [
       {
         "bookSlug": "born-a-crime",
-        "blurb": "Trevor Noah moves between the languages he grew up with, which is something the printed page cannot do. Forty nine of the 50 listener reviews we read give it five stars."
+        "blurb": "Trevor Noah moves between the languages he grew up with, which is something the printed page cannot do."
       },
       {
         "bookSlug": "becoming",
@@ -263,7 +263,7 @@
       },
       {
         "bookSlug": "im-glad-my-mom-died",
-        "blurb": "Jennette McCurdy reads quickly and keeps her voice level, which makes the worst moments worse. It averages 4.9."
+        "blurb": "Jennette McCurdy reads quickly and keeps her voice level, which makes the worst moments worse."
       },
       {
         "bookSlug": "london-falling",
@@ -446,7 +446,7 @@
       },
       {
         "bookSlug": "the-calamity-club",
-        "blurb": "Kathryn Stockett's Mississippi in 1933, rated 4.9 for both the book and the voices. Our first choice on this page."
+        "blurb": "Kathryn Stockett's Mississippi in 1933, loved for both the book and the voices. Our first choice on this page."
       },
       {
         "bookSlug": "the-name-of-the-wind",
@@ -690,7 +690,7 @@
     "listItems": [
       {
         "bookSlug": "harry-potter-and-the-sorcerers-stone",
-        "blurb": "Jim Dale, eight hours, and a rating of 4.9 from more than 200,000 listeners."
+        "blurb": "Jim Dale, eight hours, and one of the best loved recordings there is."
       },
       {
         "bookSlug": "the-hobbit",
@@ -755,7 +755,7 @@
       },
       {
         "bookSlug": "remarkably-bright-creatures",
-        "blurb": "A widow, a young man and an octopus who knows too much. Marin Ireland reads it, and it averages 4.8."
+        "blurb": "A widow, a young man and an octopus who knows too much. Marin Ireland reads it."
       },
       {
         "bookSlug": "and-then-there-were-none",

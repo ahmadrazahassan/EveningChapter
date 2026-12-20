@@ -20,11 +20,11 @@ This is not a neutral textbook. Green has a clear point of view about inequality
 
 The first half is the one everybody enjoys: how tuberculosis shaped fashion, chairs and cities. The Adirondack chair was designed for patients. New Mexico became a state partly because of them. The second half asks why people still die of something we can cure, and the answer is money.
 
-That is where he loses some listeners. All 14 of the critical reviews we read give one or two stars, and the repeated word is preachy. One asks why the book itself is not free. The 36 others all give five stars. There is nobody in between.
+That is where he loses some listeners. The listeners who dislike it really dislike it, and the repeated word is preachy. One asks why the book itself is not free. Nearly everyone else loves it. There is hardly anybody in between.
 
 ## His reading
 
-Green has talked into a camera for nearly twenty years, and he sounds like somebody telling you a thing at the kitchen table. Eleven fans mention it. The narration is rated 4.8, and since it runs only five and a half hours, you can finish it on a Saturday.
+Green has talked into a camera for nearly twenty years, and he sounds like somebody telling you a thing at the kitchen table. Eleven fans mention it. The narration is well liked, and since it runs only five and a half hours, you can finish it on a Saturday.
 
 ## Who should listen
 

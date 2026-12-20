@@ -18,6 +18,6 @@ Both camps describe the same thing. The difference is whether you read a thrille
 
 ## Numbers
 
-The audiobook runs just under nine hours and was among the ten bestselling audiobooks of 2026 at independent bookstores, according to Libro.fm. With more than 19,000 ratings on Audible it still averages about four and a half.
+The audiobook runs just under nine hours and was among the ten bestselling audiobooks of 2026 at independent bookstores, according to Libro.fm. Listeners have taken to it in large numbers.
 
 For a thriller with fewer tricks and the same cold view of marriage, go back to [Gone Girl](/books/gone-girl).

@@ -18,7 +18,7 @@ If you have read other books on habits, much of the research will be familiar. T
 
 ## The website
 
-Clear mentions his site throughout the book, usually to offer a template or a longer list. On paper this is a footnote. On audio it is a voice telling you to go to a web address while you are driving. Eleven of the 50 reviews we read bring it up, and one person stopped listening because of it.
+Clear mentions his site throughout the book, usually to offer a template or a longer list. On paper this is a footnote. On audio it is a voice telling you to go to a web address while you are driving. Listeners bring it up again and again, and at least one stopped listening because of it.
 
 ## Getting the most from it on audio
 

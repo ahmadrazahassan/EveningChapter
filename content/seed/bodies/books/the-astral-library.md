@@ -12,7 +12,7 @@ The chase runs through Regency parlors and other borrowed worlds, with the owner
 
 ## Idea against execution
 
-Nearly everyone likes the premise. Where listeners part ways is in what Quinn does with it. Of the 50 most helpful Audible reviews, 19 gave three stars, and they say similar things: the book worlds go by too quickly, Alix spends more time on her feelings than on the adventure, and the arguments about censorship and libraries are made too directly. One suspected the best part was wondering which book she would choose for herself.
+Nearly everyone likes the premise. Where listeners part ways is in what Quinn does with it. The lukewarm reviews say similar things: the book worlds go by too quickly, Alix spends more time on her feelings than on the adventure, and the arguments about censorship and libraries are made too directly. One suspected the best part was wondering which book she would choose for herself.
 
 Others called it exactly the escape they needed.
 

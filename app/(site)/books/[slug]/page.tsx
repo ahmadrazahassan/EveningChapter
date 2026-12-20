@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { AffiliateButton } from '@/components/content/AffiliateButton';
 import { AudibleButton, AudibleNote } from '@/components/content/AudibleCta';
 import { BookCard, genreLabel } from '@/components/content/Cards';
-import { ListenerRating, ListeningMath, QuickAnswers } from '@/components/content/BookFacts';
+import { ListeningMath, QuickAnswers } from '@/components/content/BookFacts';
 import { ArticleCard } from '@/components/content/ArticleCard';
 import { CoverTile, pastelForBook } from '@/components/content/Cover';
 import { JsonLd } from '@/components/content/JsonLd';
@@ -90,7 +90,6 @@ export default async function BookReviewPage({ params }: PageProps<'/books/[slug
                 </dl>
               )}
               {parts.length === 1 && <p className="t-small -mt-1 text-muted">Our rating of the book itself, out of 5</p>}
-              <ListenerRating book={book} />
             </div>
             {linked.length > 0 && (
               <p className="t-small mt-5 text-ink-2">

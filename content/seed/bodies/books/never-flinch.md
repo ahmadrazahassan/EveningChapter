@@ -18,11 +18,11 @@ There is nothing supernatural here, which will disappoint fans of King's horror.
 
 ## What critics are really reviewing
 
-Kate McKay, the speaker Holly protects, campaigns for abortion rights, and the people hunting her do not. Twenty of the 37 critical reviews we read are about politics. Some of the rest call it ordinary King, predictable and low on fear. Both can be true. If a character's views would ruin your week, skip this one. If they would not, remember that the 4.1 average includes people who never got past them.
+Kate McKay, the speaker Holly protects, campaigns for abortion rights, and the people hunting her do not. Most of the unhappy reviews are about politics. Some of the rest call it ordinary King, predictable and low on fear. Both can be true. If a character's views would ruin your week, skip this one. If they would not, remember that many of the angriest reviews come from people who never got past them.
 
 ## A new voice for Holly
 
-Jessie Mueller is new to Holly, and at least one listener begged for Will Patton to come back. Another said she gives Holly too much force. She is rated 4.4, higher than the book.
+Jessie Mueller is new to Holly, and at least one listener begged for Will Patton to come back. Another said she gives Holly too much force. Listeners like her more than the book.
 
 ## The order of the Holly books
 

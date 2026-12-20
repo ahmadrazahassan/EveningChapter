@@ -18,11 +18,11 @@ Monique's present day story is thinner than Evelyn's. The final reveal is guessa
 
 ## The love story nobody mentions
 
-The great love of Evelyn's life is a woman. The official description does not say so, and some of the one star reviews come from listeners who felt ambushed. It is the center of the book, so it is worth knowing.
+The great love of Evelyn's life is a woman. The official description does not say so, and some of the angriest reviews come from listeners who felt ambushed. It is the center of the book, so it is worth knowing.
 
 ## Is it well written?
 
-That is the other argument. Of the 50 most helpful reviews, 27 give one or two stars, and many call the dialogue clunky and the drama overdone. More than 100,000 ratings average 4.6. Our own view sits between the two. The sentences are plain and the structure is excellent: each husband gets a part, each part has a secret, and you always want the next one.
+That is the other argument. Many of the detailed reviews are harsh, calling the dialogue clunky and the drama overdone, even though most listeners love it. Our own view sits between the two. The sentences are plain and the structure is excellent: each husband gets a part, each part has a secret, and you always want the next one.
 
 Alma Cuervo plays Evelyn at 79, looking back, and most of the recording is hers. Julia Whelan's part is small, so do not buy it only for her.
 

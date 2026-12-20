@@ -18,7 +18,7 @@ Both main characters are hard to like, by design. Violence and manipulation are 
 
 ## About the ending
 
-Sixteen of the 50 reviews we read bring it up, and most of those are angry. Flynn does not punish anybody in the way a thriller normally would. One listener loved sixteen hours of this book and took off two stars for what came after. We think the ending is the point of the novel, and we also understand wanting to throw it across the room.
+Many listeners bring it up, and most of them are angry. Flynn does not punish anybody in the way a thriller normally would. One listener loved sixteen hours of this book and marked it down for what came after. We think the ending is the point of the novel, and we also understand wanting to throw it across the room.
 
 ## Why two voices matter here
 
