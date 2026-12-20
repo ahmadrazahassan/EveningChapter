@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { Disclosure } from '@/components/content/AffiliateButton';
 import { AudibleButton, AudibleNote } from '@/components/content/AudibleCta';
 import { Cover } from '@/components/content/Cover';
@@ -18,7 +19,7 @@ const covers = {
 const NEW_YEAR = '2026';
 
 /** A headline set like a poster: three rows where big words and real book covers share the space. */
-export function Hero({ books }: { books: BookWithReview[] }) {
+export function Hero({ books, trialCta }: { books: BookWithReview[]; trialCta?: ReactNode }) {
   const bySlug = new Map(books.map((b) => [b.slug, b]));
   const cover = (slug: string, className = '') => {
     const book = bySlug.get(slug);
@@ -55,10 +56,21 @@ export function Hero({ books }: { books: BookWithReview[] }) {
       <p className="mx-auto mt-9 max-w-[40ch] text-[17px] leading-snug text-ink md:mt-10 md:max-w-none md:text-lg">
         <strong className="font-semibold">Honest reviews</strong> of audiobooks and the apps that play them, <strong className="font-semibold">every price dated</strong>.
       </p>
-      <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-        <AudibleButton placement="home_hero" size="lg" />
-        <ButtonLink href="/compare" variant="light" size="lg">Compare audiobook apps</ButtonLink>
-      </div>
+      {trialCta ? (
+        <>
+          {/* Once the Audiobooks.com program is live, its free trial leads and Audible follows. */}
+          <div className="mt-6 flex justify-center">{trialCta}</div>
+          <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <AudibleButton placement="home_hero" variant="light" />
+            <ButtonLink href="/compare" variant="light">Compare audiobook apps</ButtonLink>
+          </div>
+        </>
+      ) : (
+        <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <AudibleButton placement="home_hero" size="lg" />
+          <ButtonLink href="/compare" variant="light" size="lg">Compare audiobook apps</ButtonLink>
+        </div>
+      )}
       <AudibleNote className="mt-4 text-muted" />
       <Disclosure className="mx-auto mt-1.5 max-w-[46ch] md:max-w-none" />
     </div>

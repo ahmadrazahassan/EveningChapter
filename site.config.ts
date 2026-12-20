@@ -9,6 +9,14 @@
 const domain: string = 'eveningchapter.com';
 const contactUser = 'hello';
 
+/**
+ * Your Audiobooks.com affiliate ID: the a_aid value in the links in your Post Affiliate Pro panel.
+ * Leave it empty until you are approved. Once it is set, every Audiobooks.com button on the site
+ * becomes a tracked affiliate link, gets the "affiliate link" label, the free trial moves to the
+ * top of the home page, and the program is added to the affiliate disclosure.
+ */
+export const audiobooksComAffiliateId: string = '';
+
 export const site = {
   /** Shown in the header, footer wordmark and page titles. */
   name: 'Evening Chapter',
@@ -26,15 +34,18 @@ export const site = {
   mailingAddress: 'Texas, USA',
   author: {
     id: 'editor',
-    name: 'Muhammad Ilyas',
-    role: 'Editor',
+    name: 'Khadija Bibi',
+    role: 'Founder and editor',
     bio: 'TODO_OWNER',
     /** Path to a real photo in /public, for example /team/editor.jpg. Never an AI face. */
     photo: null as string | null,
     links: [] as { label: string; url: string }[],
   },
   /** Only programs the site actually belongs to, for example "Audiobooks.com affiliate program". */
-  affiliatePrograms: ['the Amazon Associates program, which includes Audible'] as string[],
+  affiliatePrograms: [
+    'the Amazon Associates program, which includes Audible',
+    ...(audiobooksComAffiliateId ? ['the Audiobooks.com affiliate program'] : []),
+  ] as string[],
   /** Only accounts that exist. Each needs a label and a full URL. */
   social: [] as { label: 'Instagram' | 'X' | 'Threads' | 'YouTube' | 'Pinterest' | 'TikTok'; url: string }[],
   /**

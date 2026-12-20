@@ -8,7 +8,7 @@ So we decided to build a company that helps other listeners with exactly those q
 
 ## Who is behind {{siteName}}
 
-{{siteName}} is run by {{authorName}}, who edits every review and guide on the site. You can write to us directly at {{contactEmail}}, and a person reads every message.
+{{siteName}} was founded by {{authorName}}, who still edits every review and guide on the site. You can write to us directly at {{contactEmail}}, and a person reads every message.
 
 ## What you will find here
 

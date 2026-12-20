@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buildDestination, directLink, isAllowedUrl } from '../lib/affiliate';
+import { ABC_TRACKER, abcAffiliateId, audiobooksComDestination, buildDestination, directLink, isAllowedUrl } from '../lib/affiliate';
 import { lintText } from '../lib/copy-lint';
 import { isPriceStale, toPlanView } from '../lib/data/rules';
 import { criterionWeights, overallBookScore, overallServiceScore } from '../lib/score';
@@ -85,6 +85,28 @@ describe('affiliate redirect', () => {
     expect(buildDestination({ ...base, bookUrl: 'https://evil.example/x', deepLinkTemplate: null })).toBe(base.destinationUrl);
     expect(buildDestination({ ...base, deepLinkTemplate: 'https://evil.example/?u={url}' })).toBe(base.destinationUrl);
     expect(buildDestination({ ...base, deepLinkTemplate: 'https://track.partner.example/?u={url}' })).toContain('track.partner.example');
+  });
+});
+
+describe('Audiobooks.com links', () => {
+  const fallbackUrl = 'https://www.audiobooks.com/signup';
+  const bookUrl = 'https://www.audiobooks.com/audiobook/storm-of-swords/135994';
+  it('goes straight to the book or the trial page while there is no affiliate ID', () => {
+    expect(audiobooksComDestination({ bookUrl, fallbackUrl, affiliateId: null })).toBe(bookUrl);
+    expect(audiobooksComDestination({ bookUrl: null, fallbackUrl, affiliateId: null })).toBe(fallbackUrl);
+    expect(audiobooksComDestination({ bookUrl: 'https://evil.example/x', fallbackUrl, affiliateId: null })).toBe(fallbackUrl);
+  });
+  it('wraps the address in the Post Affiliate Pro link once an ID is set', () => {
+    const url = new URL(audiobooksComDestination({ bookUrl, fallbackUrl, affiliateId: 'abc123' }));
+    expect(`${url.origin}${url.pathname}`).toBe(ABC_TRACKER);
+    expect(url.searchParams.get('a_aid')).toBe('abc123');
+    expect(url.searchParams.get('desturl')).toBe(bookUrl);
+  });
+  it('ignores an empty or malformed ID', () => {
+    expect(abcAffiliateId('')).toBeNull();
+    expect(abcAffiliateId('  ')).toBeNull();
+    expect(abcAffiliateId('a&b=c')).toBeNull();
+    expect(abcAffiliateId(' 5f2e9a1c ')).toBe('5f2e9a1c');
   });
 });
 

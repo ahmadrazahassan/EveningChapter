@@ -21,6 +21,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import {
   getBooks, getFaqs, getGenres, getGuides, getHeadlinePlan, getListenStyles, getHomeShelves, getPosts, getServices,
 } from '@/lib/data';
+import { isAffiliateLink } from '@/lib/affiliate';
 import { formatDate, formatMoney, periodLabel } from '@/lib/format';
 import { organizationLd, websiteLd } from '@/lib/jsonld';
 import { pageMeta } from '@/lib/seo';
@@ -52,6 +53,8 @@ export default async function HomePage() {
   const abc = services.find((s) => s.slug === 'audiobooks-com');
   const audible = services.find((s) => s.slug === 'audible');
   const abcPlan = rows.find((r) => r.service.slug === 'audiobooks-com')?.plan ?? null;
+  // True only after the Audiobooks.com affiliate ID is set in site.config.ts.
+  const abcLive = Boolean(abc?.freeTrialDays) && isAffiliateLink('audiobooks-com');
 
   const listenData: ListenStyleData[] = styles.map((st) => ({
     id: st.id,
@@ -79,7 +82,12 @@ export default async function HomePage() {
 
       {/* 7.1 + 7.2: header and hero share the first sheet */}
       <TopSheet>
-        <Hero books={all} />
+        <Hero
+          books={all}
+          trialCta={abcLive && abc ? (
+            <AffiliateButton service={abc} plan={abcPlan} placement="home_hero_trial" size="lg" label="Start your 3 book free trial" />
+          ) : undefined}
+        />
       </TopSheet>
 
       {/* 7.3 Our picks */}
@@ -304,9 +312,15 @@ export default async function HomePage() {
         text="Look through new releases, classics and Audible Originals, then pick a plan only if you like what you see."
       />
 
-      <StickyCta label="Audible" note="Affiliate link">
-        <AudibleButton placement="home_sticky" size="sm" label="Browse books" />
-      </StickyCta>
+      {abcLive && abc ? (
+        <StickyCta label="30 day free trial" note="Affiliate link">
+          <AffiliateButton service={abc} plan={abcPlan} placement="home_sticky" size="sm" label="Try it free" showTerms={false} />
+        </StickyCta>
+      ) : (
+        <StickyCta label="Audible" note="Affiliate link">
+          <AudibleButton placement="home_sticky" size="sm" label="Browse books" />
+        </StickyCta>
+      )}
     </>
   );
 }

@@ -1,5 +1,5 @@
 [
-  { "slug": "audiobooks-com", "serviceSlug": "audiobooks-com", "destinationUrl": "https://www.audiobooks.com/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
+  { "slug": "audiobooks-com", "serviceSlug": "audiobooks-com", "destinationUrl": "https://www.audiobooks.com/signup", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
   { "slug": "audible", "serviceSlug": "audible", "destinationUrl": "https://amzn.to/47f7Kq4", "deepLinkTemplate": null, "isAffiliate": true, "direct": true, "active": true },
   { "slug": "spotify", "serviceSlug": "spotify", "destinationUrl": "https://www.spotify.com/us/audiobooks/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },
   { "slug": "libro-fm", "serviceSlug": "libro-fm", "destinationUrl": "https://libro.fm/", "deepLinkTemplate": null, "isAffiliate": false, "active": true },

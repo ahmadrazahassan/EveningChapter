@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server';
-import { allowedHosts, buildDestination, SLUG_RE } from '@/lib/affiliate';
+import { abcAffiliateId, allowedHosts, audiobooksComDestination, buildDestination, SLUG_RE } from '@/lib/affiliate';
 import { getAffiliateLinks, getBookBySlug } from '@/lib/data';
 import { siteUrl } from '@/site.config';
 
@@ -21,6 +21,14 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/go/[slug]'>)
 
   const bookSlug = request.nextUrl.searchParams.get('b') ?? '';
   const book = SLUG_RE.test(bookSlug) && link.serviceSlug === 'audiobooks-com' ? await getBookBySlug(bookSlug) : null;
+
+  if (link.serviceSlug === 'audiobooks-com') {
+    return redirect(audiobooksComDestination({
+      bookUrl: book?.audiobooksComUrl ?? null,
+      fallbackUrl: link.destinationUrl,
+      affiliateId: abcAffiliateId(),
+    }));
+  }
 
   return redirect(
     buildDestination({
