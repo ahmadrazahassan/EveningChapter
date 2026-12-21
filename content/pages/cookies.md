@@ -5,7 +5,7 @@
 ## What we use
 
 - **No tracking or advertising cookies.** We do not set them.
-- **No analytics cookies.** If we use analytics, it is a cookieless service.
+- **No analytics cookies.** We count page views with Vercel Web Analytics, which works without cookies.
 - **Affiliate links.** Our own links set no cookies, whether they go through /go/ or straight to Amazon. When you arrive on a partner's site, that partner may set its own cookies to credit the referral. Their cookie policy applies there.
 
 ## If this changes

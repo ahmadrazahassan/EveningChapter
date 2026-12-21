@@ -5,7 +5,7 @@
 ## The short version
 
 - We do not sell your personal information.
-- We do not run a database of visitors. Pages are served without tracking you.
+- We do not run a database of visitors. We count page views without cookies and without knowing who you are.
 - We use only essential cookies, so there is no cookie banner.
 - Affiliate partners may set their own cookies after you click through to their site.
 
@@ -17,7 +17,7 @@
 
 **Affiliate link clicks.** When you click a link to a service or a book, our server sends you on to that site. We do not record the click, and we do not set cookies.
 
-**Analytics.** If we use analytics, we use a cookieless service that does not track you across sites.
+**Analytics.** We use Vercel Web Analytics to see which pages people read. It sets no cookies and does not follow you to other sites. It records the page, the site you came from, your country and the type of device and browser. We remove search words and anything else after the page address before it is sent.
 
 ## How we use it
 

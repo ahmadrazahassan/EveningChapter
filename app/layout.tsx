@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Google_Sans, Inter } from 'next/font/google';
+import { SiteAnalytics } from '@/components/layout/SiteAnalytics';
 import { site, siteName, siteUrl } from '@/site.config';
 import './globals.css';
 
@@ -36,7 +37,10 @@ export const viewport: Viewport = { themeColor: '#F1F1F1', width: 'device-width'
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${googleSans.variable} ${inter.variable} antialiased`}>
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen">
+        {children}
+        <SiteAnalytics />
+      </body>
     </html>
   );
 }
